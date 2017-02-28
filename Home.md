@@ -1,3 +1,3 @@
-Welcome to the aboutcode wiki!
+Welcome to the AboutCode wiki!
 
 AboutCode has been accepted as a GSOC mentoring org for 2017: See https://github.com/nexB/aboutcode/wiki/GSOC-2017 for details
