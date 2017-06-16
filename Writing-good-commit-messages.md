@@ -9,7 +9,7 @@ Read these articles:
 The main style points are these:
 
 Subject:
-* Prefix the subject line with an issue number when available as in "#234"
+* Add a issue number at the end of the line when available as in "#234"
 * Limit the subject line to 50 characters
 * Capitalize the subject line
 * Do not end the subject line with a period
@@ -26,15 +26,15 @@ Body:
 
 Other comments:
 
-We like to prefix the 1st line with an issue number. If this was a trivial change it may not have one though. If it had one a you would use `#156` as a prefix to the first line.
+We like to suffix the subject line with an issue number. If this was a trivial change it may not have one though. If it had one a you would use `#156` as a suffix to the first line.
 
 We like to tell why the commit is there and use an imperative style, like if you were giving an order to the codebase with your commit:
 
 e.g rather than : `Minor fix for unnecessary operations.`
-may be `#123 Remove unnecessary operations.`
+may be `Remove unnecessary operations #123`
 or 
 ```
-#123 Remove unnecessary operations
+Remove unnecessary operations #123 
 
    * If the ts timestamp does not exist, do not compare 
      with old one.
@@ -44,7 +44,7 @@ or
 
 
 ```
-#123 Remove unnecessary operations
+Remove unnecessary operations #123 
 
    * If the ts timestamp does not exist, do not compare 
      with old one.
