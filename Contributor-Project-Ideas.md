@@ -48,46 +48,34 @@ Table of Contents
 
 
 
-## AboutCode tools are...
+## AboutCode projects are...
 
-- **ScanCode toolkit** a popular command line tool to scan code for licenses,
-copyrights and packages, used by many organizations and FOSS projects, small and
-large.
+- **ScanCode Toolkit** a popular command line tool to scan code for licenses, copyrights and packages, used by many organizations and FOSS projects, small and large.
 
-- **AboutCode manager** a JavaScript, electron-based desktop application to
-review scan results
+- **AboutCode Manager** a JavaScript, Electron-based desktop application to review scan results and document your conclusions
 
-- **AboutCode toolkit** a command line tool to document and inventory known
+- **AboutCode Toolkit** a set of command line tools to document and inventory known
 packages and licenses and generate attribution docs
 
-- DeltaCode toolkit: an emerging command line tool to compare codebases in the
-large and determine if there are material differences
+- TraceCode Toolkit: a set of command line tools to find which source code is used to create a compiled binary
 
-- TraceCode toolkit: an emerging command line tool to find which source code is
-used to create a compiled binary
+- DeltaCode Toolkit: a new command line tool to compare codebases based on scan and determine if and where there are material differences that affect licensing
 
-- VulnerableCode server: an emerging server-side application to track package
-vulnerabilities
+- VulnerableCode Server: a new server-side application to track package vulnerabilities
 
-- AboutCode server: an emerging server-side application to run and organize
-scans and ABC data (formerly ScanCode server)
+- AboutCode Server: a new server-side application to run and organize scans and ABC data (formerly ScanCode server)
 
-- Conan: an emerging command line tool to analyze the code in Docker and
-container images
+- ConAn: a command line tool to analyze the code in Docker and container images
 
-- license-expression: a library to parse and render boolean license expression
-(such as SPDX)
+- license-expression: a library to parse and render boolean license expression (such as SPDX)
 
-- Other emerging tools for source and binary code matching/search and package
-inventories.
+- Other new tools for source and binary code matching/search and package inventories.
 
 We also work closely with other orgs and projects:
 
-- purl aka. Package URLs https://github.com/package-url which is an emerging
-ways to reference software packages of all types.
+- purl aka. Package URLs https://github.com/package-url which is an emerging standard to reference software packages of all types.
 
-- SPDX.org aka. Software Package Data Exchange, a spec to document the origin
-and licensing of packages
+- SPDX.org aka. Software Package Data Exchange, a spec to document the origin and licensing of packages
 
 
 
