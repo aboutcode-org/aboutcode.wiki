@@ -1,8 +1,5 @@
 ## Welcome to AboutCode!
 
-This year AboutCode is applying again as a mentoring Organization for the Google
-Summer of Code 2018 edition.
-
 AboutCode is a project to uncover data ... about software code:
 
 - where does the code come from? which software package?
