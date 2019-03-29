@@ -32,7 +32,7 @@ Table of Contents
   * [Technology](#technology)
   * [About your project application](#about-your-project-application)
   * [Skills](#skills)
-  * [Our Project ideas](#our-project-ideas)
+  * [Our Documentation Project ideas](#our-project-ideas)
      * [Improve copyright detection accuracy and speed in ScanCode](#improve-copyright-detection-accuracy-and-speed-in-scancode)
      * [Port ScanCode to Python 3](#port-scancode-to-python-3)
      * [Improve programming language detection and classification in ScanCode](#improve-programming-language-detection-and-classification-in-scancode)
@@ -176,7 +176,7 @@ You can pick any project idea from the list below. If you have other ideas that
 are not in this list, contact the team first to make sure it makes sense.
 
 
-## Our Project ideas
+## Our Documentation Project ideas
 
 Here is a list of candidate project ideas for your consideration. Your own ideas
 are welcomed too! Please chat about them to increase your chances of success!
