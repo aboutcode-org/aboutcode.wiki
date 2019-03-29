@@ -100,6 +100,8 @@ Introduce yourself and start the discussion!
 For personal issues, you can contact the primary org admin directly:
 @pombredanne and pombredanne@gmail.com
 
+or the GSOD coordinator directly at dmclark@nexb.com
+
 Please ask questions the smart way: http://www.catb.org/~esr/faqs/smart-questions.html
 
 ## Technology
@@ -120,6 +122,7 @@ Corasick and other automata).
 
 Incoming technical writers will need the following skills:
 
+* Ability to understand and run programs from the command line in a terminal window
 * Familiarity with the four document functions described at https://www.divio.com/blog/documentation/  
 * Ability to create and edit wiki pages
 * Understanding of reStructuredText (https://en.wikipedia.org/wiki/ReStructuredText) 
