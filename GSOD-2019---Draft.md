@@ -1,6 +1,6 @@
 Draft page -- editing in progress...
 
-AboutCode is participating in the Google Season of Documents in 2019 as a mentoring org. This page contains all the information for interns and anyone else interested in helping.
+AboutCode is participating in the Google Season of Documents in 2019 as a mentoring org. This page contains all the information for technical writers and anyone else interested in helping.
 
 AboutCode is a family of FOSS projects to uncover data ... about software code:
 
@@ -118,7 +118,7 @@ Corasick and other automata).
 
 ## Skills
 
-Incoming interns will need the following skills:
+Incoming technical writers will need the following skills:
 
 * Intermediate to strong Python programming. For some projects, strong C/C++ and/or Rust is needed too. 
 * Familiarity with git as a version control system
