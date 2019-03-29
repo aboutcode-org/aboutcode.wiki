@@ -33,6 +33,7 @@ Table of Contents
   * [About your project application](#about-your-project-application)
   * [Skills](#skills)
   * [Our Documentation Project ideas](#our-documentation-project-ideas)
+  * [Tutorial ideas](#tutorial-ideas)
      * [Improve copyright detection accuracy and speed in ScanCode](#improve-copyright-detection-accuracy-and-speed-in-scancode)
      * [Port ScanCode to Python 3](#port-scancode-to-python-3)
      * [Improve programming language detection and classification in ScanCode](#improve-programming-language-detection-and-classification-in-scancode)
@@ -178,10 +179,12 @@ are not in this list, contact the team first to make sure it makes sense.
 
 ## Our Documentation Project ideas
 
-Here is a list of candidate project ideas for your consideration. Your own ideas
-are welcomed too! Please chat about them to increase your chances of success!
+Here is a list of candidate project ideas for your consideration, organized by
+documentation function: tutorial, how-to, reference, discussion.
+Your own ideas are welcome too! 
+Please chat about them to increase your chances of success!
 
-## ScanCode ideas
+## Tutorial ideas
 
 ### **Improve Copyright detection accuracy and speed in ScanCode** 
 
