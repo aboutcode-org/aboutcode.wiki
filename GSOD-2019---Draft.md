@@ -120,9 +120,9 @@ Corasick and other automata).
 
 Incoming technical writers will need the following skills:
 
-* Intermediate to strong Python programming. For some projects, strong C/C++ and/or Rust is needed too. 
-* Familiarity with git as a version control system
-* Ability to set up your own development environment
+* Familiarity with the four document functions described at https://www.divio.com/blog/documentation/  
+* Ability to create and edit wiki pages
+* Understanding of reStructuredText (https://en.wikipedia.org/wiki/ReStructuredText) 
 * An interest in FOSS licensing and software code and origin analysis
 
 We are happy to help you get up to speed, but the more you are able to demonstrate ability and skills in advance, the more likely we are to choose your application! 
