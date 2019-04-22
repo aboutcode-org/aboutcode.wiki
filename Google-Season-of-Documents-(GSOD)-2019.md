@@ -62,7 +62,7 @@ We also work closely with, contribute to and have co-started several other orgs 
 
 - [SPDX](http://SPDX.org) is the Software Package Data Exchange, a specification to document the origin and licensing of software packages.
 
-- [ClearlyDefined](ClearlyDefined.io) is a project to review FOSS sotware and help FOSS projects to improve their licensing and documentation clarity.
+- [ClearlyDefined](ClearlyDefined.io) is a project to review FOSS software and help FOSS projects to improve their licensing and documentation clarity.
 
 
 ## Contact
