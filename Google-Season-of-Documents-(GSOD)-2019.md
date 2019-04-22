@@ -118,7 +118,7 @@ Your application should be in the range of 1000 words, and should contain the fo
 Join the chat online or by IRC at https://gitter.im/aboutcode-org/discuss
 Introduce yourself and start the discussion!
 
-An excellent, competitive way to demonstrate your capability would be to submit a documentation improvement to an AboutCode project.
+An excellent, competitive way to demonstrate your capability would be to submit a documentation improvement to an AboutCode project, especially to ScanCode Toolkit or ScanCode Workbench.
 
 You can pick any project idea from the list below. You can also submit [Your Documentation Project ideas](#your-documentation-project-ideas).
 
