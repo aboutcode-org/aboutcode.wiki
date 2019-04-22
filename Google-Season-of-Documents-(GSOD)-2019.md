@@ -231,4 +231,4 @@ Feel free to propose and describe your own documentation ideas.
 
 ## Mentoring
 
-We welcome new mentors to help with the program. We require some understanding of the project domain to join as a mentor. Contact the team on Gitter.
+We welcome new mentors to help with the program. We require some understanding of the project domain to join as a mentor. Contact the team on Gitter at https://gitter.im/aboutcode-org/discuss
