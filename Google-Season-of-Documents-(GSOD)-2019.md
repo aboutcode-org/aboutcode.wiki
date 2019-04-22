@@ -1,4 +1,4 @@
-AboutCode is participating in the Google Season of Documents in 2019 as a mentoring org, and is looking for people with technical writing skills. This page contains information for technical writers and anyone else interested in helping.
+AboutCode is applying to participate in the Google Season of Documents in 2019 as a mentoring org, and is looking for people with technical writing skills. This page contains information for technical writers and anyone else interested in helping.
 
 AboutCode is a family of FOSS projects to uncover data about software code:
 
