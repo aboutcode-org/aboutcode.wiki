@@ -92,8 +92,7 @@ Incoming technical writers will need the following skills:
 * Ability to install and configure open source code from GitHub.
 * Ability to understand and run programs from the command line in a terminal window.
 * Familiarity with the four document functions described at https://www.divio.com/blog/documentation/  
-* Ability to create and edit wiki pages.
-* Understanding of reStructuredText (https://en.wikipedia.org/wiki/ReStructuredText). 
+* Ability to create and edit wiki pages with multiple markdown languages.
 * An interest in FOSS licensing and software code and origin analysis.
 
 We are happy to help you get up to speed, and the more you are able to demonstrate ability and skills in advance, the more likely we are to choose your application! 
