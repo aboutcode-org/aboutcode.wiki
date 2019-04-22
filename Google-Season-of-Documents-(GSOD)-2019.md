@@ -230,7 +230,7 @@ Discuss options and techniques to integrate ScanCode into a software development
 
 ## Your Documentation Project ideas
 
-Download and install ScanCode Toolkit and ScanCode Workbench and try them out. What are the documentation weak points? 
+Download and install ScanCode Toolkit and ScanCode Workbench and try them out. For example, you may try scanning an open source software package in a technology with which you are familiar. What are the documentation weak points? 
 
 * Is it difficult to get started? A **Tutorial** document opportunity.
 * Is it difficult to accomplish a specific objective? A **How-To** document opportunity.
