@@ -43,18 +43,7 @@ Note that the AboutCode focus for GSOD 2019 is on **ScanCode Toolkit** and **Sca
 
 - **[Scancode Workbench](https://github.com/nexB/scancode-workbench)** (formerly AboutCode Manager) is a JavaScript, Electron-based desktop application to review scan results and document your origin and license conclusions.
 
-- **[AboutCode Toolkit](https://github.com/nexB/aboutcode-toolkit)** is a command line tool to document and inventory known packages and licenses and generate attribution docs, typically using the results of analyzed
-and reviewed scans.
-
-- **[TraceCode Toolkit](https://github.com/nexB/tracecode-toolkit)** is a command line tool to find which source code file is used to create a compiled binary and trace and graph builds.
-
-- **[DeltaCode](https://github.com/nexB/deltacode)** is a command line tool to compare scans and determine if and where there are material differences that affect licensing.
-
-- **[ConAn](https://github.com/nexB/conan)** is a command line tool to analyze the code in Docker and container images
-
-- **[VulnerableCode](https://github.com/nexB/vulnerablecode)** is an emerging server-side application to collect and track known package vulnerabilities.
-
-- **[license-expression](https://github.com/nexB/license-expression/)** is a library to parse, analyze, simplify and render boolean license expression (such as SPDX)
+- Other AboutCode projects are described at https://www.aboutcode.org/ and https://github.com/nexB/aboutcode 
 
 We also work closely with, contribute to and have co-started several other orgs and projects:
 
