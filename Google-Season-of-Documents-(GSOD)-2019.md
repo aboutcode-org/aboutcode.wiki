@@ -88,28 +88,15 @@ We are happy to help you get up to speed, and the more you are able to demonstra
 
 ## About your project application
 
-Your application should be in the range of 1000 words, and should contain the following information, plus anything else that you think is relevant:
-
-* Your name and contact details
-* Title of your proposal
-* Abstract of your proposal
-
-* Description of your idea including an explanation of what it will contribute to the project, such as the software development life cycle requirements that you expect to help with the documentation improvements. 
-
-* Description of previous work, existing solutions, open-source projects, preferably with links.
-
-* Details of your academic studies and any previous internships.
-
-* Descriptions of your relevant skills.
-
-* Do you plan to have any other commitments during GSOD that may affect your work? Any vacations/holidays? Will you be available full time to work on your project? Please apply only if this is a serious full time commitment during the GSOD time frame.
+Please follow the instructions here to submit your project application: 
+https://docs.google.com/forms/d/e/1FAIpQLSdGDY4LC_7OknP2zi90JTkH0qDrCm1AQFiB6LmwXAtnTnr1rg/viewform 
 
 Join the chat online or by IRC at https://gitter.im/aboutcode-org/discuss
 Introduce yourself and start the discussion!
 
 An excellent, competitive way to demonstrate your capability would be to submit a documentation improvement to an AboutCode project, especially to ScanCode Toolkit or ScanCode Workbench.
 
-You can pick any project idea from the list below. You can also submit [Your Documentation Project ideas](#your-documentation-project-ideas).
+You can pick any project idea from the list below. You are also encouraged to submit [Your Documentation Project ideas](#your-documentation-project-ideas).
 
 ## Our Documentation Project ideas
 
