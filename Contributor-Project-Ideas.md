@@ -21,180 +21,14 @@ dependencies, and track security vulnerabilities, bugs and other important
 software package attributes. This is a suite of command line tools, web-based
 and API servers and desktop applications.
 
-Table of Contents
-=================
-
-  * [Welcome to AboutCode!](#welcome-to-aboutcode)
-  * [AboutCode tools are...](#aboutcode-tools-are)
-  * [Contact](#contact)
-  * [Technology](#technology)
-  * [About your project application](#about-your-project-application)
-  * [Our Project ideas](#our-project-ideas)
-     * [<strong>AboutCode data server</strong>](#aboutcode-data-server)
-     * [<strong>VulnerableCode Package security vulnerability data feed (and scanner)</strong>](#vulnerablecode-package-security-vulnerability-data-feed-and-scanner)
-     * [<strong>Integrate the license expression library in ScanCode (Python) and AboutCode Manager (JavaScript)</strong>](#integrate-the-license-expression-library-in-scancode-python-and-aboutcode-manager-javascript)
-     * [<strong>High volume matching automatons and data structures</strong>](#high-volume-matching-automatons-and-data-structures)
-     * [<strong>ScanCode scan deduction</strong>](#scancode-scan-deduction)
-     * [<strong>License and copyright detection benchmark</strong>](#license-and-copyright-detection-benchmark)
-     * [<strong>Improved copyright parsing and speed in ScanCode</strong>](#improved-copyright-parsing-and-speed-in-scancode)
-     * [<strong>Transparent archive extraction in ScanCode</strong>](#transparent-archive-extraction-in-scancode)
-     * [<strong>Port ScanCode to Python 3</strong>](#port-scancode-to-python-3)
-     * [<strong>Automated Docker, containers and VM images static package analysis</strong>](#automated-docker-containers-and-vm-images-static-package-analysis)
-     * [<strong>Static analysis of binaries for build tracing in TraceCode</strong>](#static-analysis-of-binaries-for-build-tracing-in-tracecode)
-     * [<strong>Create Linux distro packages for ScanCode</strong>.](#create-linux-distro-packages-for-scancode)
-     * [<strong>Package URL implementations in many programming languages</strong>](#package-url-implementations-in-many-programming-languages)
-     * [<strong>DependentCode: a mostly universal Package dependencies resolver</strong>](#dependentcode-a-mostly-universal-package-dependencies-resolver)
-
-
-
-
-## AboutCode projects are...
-
-- **ScanCode Toolkit** a popular command line tool to scan code for licenses, copyrights and packages, used by many organizations and FOSS projects, small and large.
-
-- **AboutCode Manager** a JavaScript, Electron-based desktop application to review scan results and document your conclusions
-
-- **AboutCode Toolkit** a set of command line tools to document and inventory known
-packages and licenses and generate attribution docs
-
-- TraceCode Toolkit: a set of command line tools to find which source code is used to create a compiled binary
-
-- DeltaCode Toolkit: a new command line tool to compare codebases based on scan and determine if and where there are material differences that affect licensing
-
-- VulnerableCode Server: a new server-side application to track package vulnerabilities
-
-- AboutCode Server: a new server-side application to run and organize scans and ABC data (formerly ScanCode server)
-
-- ConAn: a command line tool to analyze the code in Docker and container images
-
-- license-expression: a library to parse and render boolean license expression (such as SPDX)
-
-- Other new tools for source and binary code matching/search and package inventories.
-
-We also work closely with other orgs and projects:
-
-- purl aka. Package URLs https://github.com/package-url which is an emerging standard to reference software packages of all types.
-
-- SPDX.org aka. Software Package Data Exchange, a spec to document the origin and licensing of packages
-
-
-
 ## Contact
 
 Join the chat online or by IRC at https://gitter.im/aboutcode-org/discuss
 introduce yourself and start the discussion!
 
-For personal issues, you can contact the primary org admin directly:
-@pombredanne and pombredanne@gmail.com
-
-Please ask questions the smart way: http://www.catb.org/~esr/faqs/smart-questions.html
-
-## Technology
-
-Discovering the origin of code is a vast topic. We primarily use Python for this
-and some C/C++ (and eventually Rust) for performance sensitive code and
-Electron/JavaScript for GUI. We are open to using any other language within
-reason.
-
-Our domain includes text analysis and processing (for instance for copyrights
-and licenses), parsing (for package manifest formats), binary analysis (to
-detect the origin and license of binaries, which source code they come from,
-etc) as well as web based tools and APIs (to expose the tools and libraries as
-web services) and low-level data structures for efficient matching (such as Aho-
-Corasick and other automata)
-
-
-
-
-## About your project application
-
-We expect your application to be in the range of 1000 words. Anything less than
-that will probably not contain enough information for us to determine whether
-you are the right person for the job. Your proposal should contain at least the
-following information, plus anything you think is relevant:
-
-* Your name
-* Title of your proposal
-* Abstract of your proposal
-
-* Detailed description of your idea including explanation on why is it
-innovative and what it will contribute
-
- * hint: explain your data structures and the main processing flows in details. 
-
-* Description of previous work, existing solutions (links to prototypes,
-bibliography are more than welcome)
-
-* Mention the details of your academic studies, any previous work, internships
-
-* Relevant skills that will help you to achieve the goal (programming languages,
-frameworks)?
-
-* Any previous open-source projects (or even previous GSoC) you have contributed
-to and links.
-
-* Do you plan to have any other commitments during GSoC that may affect your
-work? Any vacations/holidays? Will you be available full time to work on your
-project? (Hint: do not bother applying if this is not a serious full time
-commitment)
-
-Join the chat online or by IRC at https://gitter.im/aboutcode-org/discuss
-introduce yourself and start the discussion!
-
-You need to understand something about open source licensing or package managers
-or code and binaries static analysis or low level data structures. The best way
-to demonstrate your capability would be to submit a small patch ahead of the
-project selection for an existing issue or a new issue. 
-
-We will **always** consider and prefer a project submissions where you have
-submitted a patch over any otherr submission without a patch.
-
-
-## Our Project ideas
-
-Here is a list of candidate project ideas for your consideration. Your own ideas
-are welcomed too! Please chat about them to increase your chances of success!
-
-Note that there is NO specific order in this list!
-
-### **AboutCode data server** 
-
-This project is to futher and evolve the ScanCode server (was started last year
-as a 2017 GSoC project) and rename it as the AboutCode server.
-
-The features of this updated server would be:
-
- * Store any ABC data including ScanCode scans See
- https://github.com/nexB/aboutcode/tree/master/aboutcode-data)
-
- * Organize the data in projects (including possibly user-private projects)
-
- * Execute selectively AboutCode tools such as ScanCode-toolkit, AboutCode-toolkit, etc.
- 
- * Integrate the storage and retrieval of scans and ABC data with the AboutCode
- Manager app through the JSON API.
- 
- * Add a Github integration to scan/run an ABC tool on commit with webhooks. 
-  * Bonus feature is to scan based on a received tweet of similar IRC or IM integration.
-
- * Add a Github integration to scan/run an ABC tool on commit with webhooks. 
-  * Bonus feature is to scan based on a received tweet or similar IRC or IM integration.
-
-  * **Tech**
-    * Python 2, Django, PostgreSQL, DRF, JavaScript, Electron
-  * **URLS**
-    * https://github.com/nexB/scancode-server
-    * https://github.com/nexB/aboutcode-manager
-    * https://github.com/nexB/aboutcode-toolkit
-    * https://github.com/nexB/scancode-toolkit
-  * **Mentors**
-    * @majurg https://github.com/majurg
-    * @tdruez https://github.com/tdruez
-
-
 ### **VulnerableCode Package security vulnerability data feed (and scanner)** 
 
-This project is to futher and evolve the VulnerableCode server and and software
+This project is to further and evolve the VulnerableCode server and and software
 package vulnerabilities data aggregator.
 
 VulnerableCode was started last year as a 2017 GSoC project. Its goal is to
@@ -390,7 +224,7 @@ Copyright detection is the slowest scanner in ScanCode. It is based on NLTK part
 of speech tagging and a copyright grammar.
 
 The goal of this project is to refactor Copyright detection for speed and
-simplicity possibly implementaing a new parser (PEG?, etc) or reimplementing
+simplicity possibly implementing a new parser (PEG?, etc) or reimplementing
 core elements in Rust with a Python binding.
 
 This would include also keeping track of line numbers and offsets where copyrights are found. 
@@ -419,18 +253,6 @@ architecture.
   * **Mentor** 
     * @pombredanne https://github.com/pombredanne
 
-
-### **Port ScanCode to Python 3** 
-
-ScanCode runs only on Python 2.7 today. The goal of this project is to port
-ScanCode to support both Python 2 and Python 3.
-
-  * **Tech**
-    * Python
-  * **URLS**
-    * https://github.com/nexB/scancode-toolkit/issues/295
-  * **Mentor** 
-    * @pombredanne https://github.com/pombredanne
 
 
 ### **Automated Docker, containers and VM images static package analysis** 
@@ -476,50 +298,10 @@ TraceCode does system call tracing only today.
     * @pombredanne https://github.com/pombredanne
 
 
-### **Create Linux distro packages for ScanCode**.
+### **Create more Linux distro packages for ScanCode**.
 
 The goal of this project is to ensure that we have proper packages for Linux
-distros for ScanCode.
-
-The first step is to debundle pre-built binaries that exist in ScanCode such
-that they come either from system-packages or pre-built Python wheels. This
-covers libarchive, libmagic and a few other native libraries.
-
-The next step is to ensure that all the dependencies from ScanCode are also available as distro packages.
-
-The last step is to create proper distro packages for RPM, Debian, Nix and GUIX,
-Alpine, Arch and Gentoo and also an AppImage.org package as well as a proper
-Docker image and eventually submit these package to the distros.
-
-As a bonus, the same could then be done for AboutCode toolkit and TraceCode.
-
-This requires a good understanding of packaging and Python.
-
-  * **Tech**
-    * Python, Linux
-  * **URLS**
-    * https://github.com/nexB/scancode-toolkit/issues/487
-    * https://github.com/nexB/scancode-toolkit/issues/469
-  * **Mentor** 
-    * @pombredanne https://github.com/pombredanne
-
-
-### **Package URL implementations in many programming languages**
-
-We have a purl implmentation in Python, Go and possibly Java today.
-
-The goal of this project is to create multiple parsers and builders in several
-programming languages:
-
- * JavaScript, Rust, R, Perl, Ruby, C/C++, Racket, etc.
- 
-  * **Tech**
-    * Many!
-  * **URLS**
-    * https://github.com/package-url
-    * https://fosdem.org/2018/schedule/event/purl/
-  * **Mentors**
-    * @pombredanne https://github.com/pombredanne
+distros for ScanCode. 
 
 
 ### **DependentCode: a mostly universal Package dependencies resolver**
