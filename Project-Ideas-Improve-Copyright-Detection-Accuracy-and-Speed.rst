@@ -17,10 +17,10 @@ Also we detect copyrights that are part of a standard license text (e.g. FSF
 copyright in a GPL text) and we should be able to filter these out. 
 
 - **Level**
-  - Advanced
+    - Advanced
 - **Tech**
-  - Python, Rust, Go?
+    - Python, Rust, Go?
 - **URLS**
-  - https://github.com/nexB/scancode-toolkit/tree/develop/src/cluecode
+    - https://github.com/nexB/scancode-toolkit/tree/develop/src/cluecode
 - **Mentors**
-  - @JonoYang https://github.com/JonoYang
+    - @JonoYang https://github.com/JonoYang
