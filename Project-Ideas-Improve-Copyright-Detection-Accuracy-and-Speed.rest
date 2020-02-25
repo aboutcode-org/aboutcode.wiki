@@ -1,7 +1,7 @@
 Improve Copyright detection accuracy and speed in ScanCode
 ==========================================================
 
-Copyright detection is reasonably good by the slowest scanner in ScanCode.
+Copyright detection is reasonably good, but it is the slowest scanner in ScanCode.
 It is based on NLTK part of speech (PoS) tagging and a copyright grammar. 
 The exact start and end lines where a copyright is found are approximate. 
 
