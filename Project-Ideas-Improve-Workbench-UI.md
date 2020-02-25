@@ -2,7 +2,7 @@
 
 The goal of this project is to improve various elements of the ScanCode Workbench UI
 that involve the retrieval and display of scan-related data, with particular emphasis
-on the Table View and the Chart View displays.
+on the Table View and the File Info Dashboard displays.
 
   * **Level**
     * Intermediate
