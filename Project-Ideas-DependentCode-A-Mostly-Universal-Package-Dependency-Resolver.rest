@@ -1,4 +1,4 @@
-DependentCode: a mostly universal Package dependencies resolver
+DependentCode: a mostly universal Package dependency resolver
 ===============================================================
 
 The goal of this project is to create a tool for a universal package
