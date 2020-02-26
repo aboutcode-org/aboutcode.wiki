@@ -1,0 +1,19 @@
+Software Heritage API Client Library
+====================================
+
+Software Heritage is an ambitious research project whose goal is to collect, preserve in 
+the very long term, and share the whole publicly accessible Free/Open Source Software 
+(FOSS) in source code form.
+
+In order to access this data effectively and efficiently, we need to create a python
+library that can access the SoftwareHeritage data via its REST API.
+  
+  * **Level**
+    * Intermediate
+  * **Tech**
+    * Python
+  * **URLS**
+    * https://www.softwareheritage.org/
+  * **Mentors** 
+    * @pombredanne https://github.com/pombredanne
+    * @majurg https://github.com/majurg
