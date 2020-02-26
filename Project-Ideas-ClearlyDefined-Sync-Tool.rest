@@ -1,0 +1,23 @@
+Build ClearlyDefined Sync Tool
+==============================
+
+ClearlyDefined is a project whose goal is to collaboratively and semi-automatically curate 
+information about Free/Open Source Software (FOSS) projects, including licensing and 
+vulnerability information. As one of its main output, ClearyDefined maintains an open 
+data knowledge-base that cross references FOSS source code artifacts found in version 
+control systems, package repositories, etc. to curated information about their licenses 
+and vulnerabilities.
+
+The goal of this AboutCode project is to create a tool that can query the ClearlyDefined
+API to receive scan results and other info that CD collects. Additionally, this tool 
+should sync new results/entries from ClearlyDefined API with a previously stored CD data set
+  
+  * **level**
+    * Intermediate
+  * **tech**
+    * Python
+  * **urls**
+    * https://github.com/nexb/scancode-workbench/issues/273
+  * **mentors** 
+    * @pombredanne https://github.com/pombredanne
+    * @majurg https://github.com/majurg
