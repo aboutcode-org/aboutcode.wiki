@@ -9,6 +9,7 @@ on the Table View and the File Info Dashboard displays.
   * **Tech**
     * NodeJS + Electron
   * **URLS**
+    * https://github.com/nexB/scancode-workbench/issues/422
     * https://github.com/nexB/scancode-workbench/issues/410
     * https://github.com/nexB/scancode-workbench/issues/386
     * https://github.com/nexB/scancode-workbench/issues/381
