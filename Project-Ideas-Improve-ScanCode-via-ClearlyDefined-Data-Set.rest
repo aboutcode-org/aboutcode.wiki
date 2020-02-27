@@ -8,3 +8,13 @@ by addressing any and all "unknown" license detections found in this data set.
 With this data, we can then create new scancode-toolkit license rules, with the hope of 
 converting a previous "unknown" detection to a valid license detection. Once the 
 straightforward cases have been handled, we can further address the rest of the "unknowns".
+
+- **Level**
+    - Intermediate
+- **Tech**
+    - Python
+- **URLS**
+    - https://github.com/nexB/scancode-toolkit/
+- **Mentors**
+    - @pombredanne https://github.com/majurg
+    - @majurg https://github.com/majurg
