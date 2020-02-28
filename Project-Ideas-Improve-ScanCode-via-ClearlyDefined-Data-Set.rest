@@ -16,5 +16,5 @@ straightforward cases have been handled, we can further address the rest of the 
 - **URLS**
     - https://github.com/nexB/scancode-toolkit/
 - **Mentors**
-    - @pombredanne https://github.com/majurg
+    - @pombredanne https://github.com/pombredanne
     - @majurg https://github.com/majurg
