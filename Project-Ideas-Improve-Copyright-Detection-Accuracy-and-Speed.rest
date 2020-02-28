@@ -11,10 +11,9 @@ core elements in Rust with a Python binding for speed or using a fork of NLTK
 or any other tool to be faster and more accurate.
 
 This would include also keeping track of line numbers and offsets where
-copyrights are found. 
+copyrights are found in a text of binary file.
 
-Also we detect copyrights that are part of a standard license text (e.g. FSF
-copyright in a GPL text) and we should be able to filter these out. 
+This requires to embrace the surprising complexity and ambiguity of parsing what looks on the surface as simple copyright statements. Luckily and to help you in your quests, we have over 3000 tests available and potentially 9M of scans that could be used as a basis to drive novel data-driven approaches.  
 
 - **Level**
     - Advanced
