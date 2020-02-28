@@ -13,6 +13,8 @@ programming language (which currently use only Pygments) and Linux "magic" file 
 is to create and implement a flexible framework of rules to automate assigning "purpose" to files, possibly
 with machine learning.
 
+What do we mean by purpose? For instance, a `Makefile` obvious purpose is a `build script`. An HTML file purpose may be for `documentation` in some cases or be part of the `core` code in some other cases. The purpose of some other files may be for tests, configuration, etc. The purpose or classification of each file is important as the license of core code may be more important than the license of test code.
+
 - **Level**
     - Intermediate to Advanced
 - **Tech**
