@@ -18,6 +18,6 @@ should sync new results/entries from ClearlyDefined API with a previously stored
     * Python
   * **urls**
     * https://github.com/nexb/scancode-workbench/issues/273
-  * **mentors** 
+  * **mentors**
     * @pombredanne https://github.com/pombredanne
     * @majurg https://github.com/majurg
