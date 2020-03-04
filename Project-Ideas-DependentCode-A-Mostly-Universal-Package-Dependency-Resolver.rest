@@ -1,7 +1,7 @@
 DependentCode: a mostly universal Package dependency resolver
 ===============================================================
 
-The goal of this project is to create a tool for a universal package dependency resolution
+The goal of this project is to create a (mostly) universal package dependency resolution tool
 that should leverage the detected packages and package dependencies from ScanCode as Package URLs
 and provide a good enough way to resolve the dependencies "transitive closure" for many system and application package formats. 
 
