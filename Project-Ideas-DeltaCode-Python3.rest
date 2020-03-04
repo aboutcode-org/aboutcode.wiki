@@ -1,22 +1,27 @@
-Support Python3 in DeltaCode
-============================
+Support Python3 in DeltaCode and other improvements
+===================================================
 
-This Project is upgrading DeltaCode to Python3. Since scancode-toolkit now has python3
-support, we need our other utilities to follow suit. The bulk of the work will be
-upgrading scancode-toolkit to the latest release. Once that is complete, DeltaCode proper
-can be migrated to python3.
+This Project is about upgrading DeltaCode to Python3. 
 
-Finally, we will impliment support for various new scancode-toolkit features, like
-license_expression, package_url and Virtual Codebases.
+Since scancode-toolkit now has python3 support, we need our other utilities to follow suit.
+The bulk of the work will be upgrading scancode-toolkit to the latest release. 
+Once that is complete, DeltaCode proper can be migrated to python3.
+
+In addition there are several other feature to implement in DeltaCode:
+- add support for license_expression
+- add support for Package URL
+- use ScanCode Virtual Codebases.
+- flag deltas as needed review based on a policy
 
 
-  * **Level**
-    * Beginner to Intermediate
-  * **Tech**
-    * Python3
-  * **URLS**
-    * https://github.com/nexB/deltacode/issues/101
-    * https://github.com/nexB/deltacode/issues/102
-    * https://github.com/nexB/deltacode/issues/131
-  * **Mentors** 
-    * @majurg https://github.com/majurg
+* **Level**
+   * Beginner to Intermediate
+* **Tech**
+   * Python3
+* **URLS**
+   * https://github.com/nexB/deltacode/issues/101
+   * https://github.com/nexB/deltacode/issues/102
+   * https://github.com/nexB/deltacode/issues/131
+* **Mentors** 
+   * @arnav-mandal1234 https://github.com/arnav-mandal1234
+   * @majurg https://github.com/majurg
