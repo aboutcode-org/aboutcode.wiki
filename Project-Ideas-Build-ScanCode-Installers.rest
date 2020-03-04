@@ -19,10 +19,10 @@ This requires a good understanding of packaging and Python.
 - **Level**
     - Intermediate to Advanced
 - **Tech**
-    - Python, Linux, C/C++ for native code
+    - Python, Windows, macOS, Linux, C/C++ for native code. Packaging 
 - **URLS**
     - https://github.com/nexB/scancode-toolkit/issues/487
     - https://github.com/nexB/scancode-toolkit/issues/469
 - **Mentor** 
-    - @pombredanne https://github.com/pombredanne
     - @majurg https://github.com/majurg
+    - @pombredanne https://github.com/pombredanne
