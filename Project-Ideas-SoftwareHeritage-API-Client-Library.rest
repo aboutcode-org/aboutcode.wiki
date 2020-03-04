@@ -8,12 +8,12 @@ the very long term, and share the whole publicly accessible Free/Open Source Sof
 In order to access this data effectively and efficiently, we need to create a python
 library that can access the SoftwareHeritage data via its REST API.
   
-  * **Level**
-    * Intermediate
-  * **Tech**
-    * Python
-  * **URLS**
-    * https://www.softwareheritage.org/
-  * **Mentors** 
-    * @pombredanne https://github.com/pombredanne
-    * @majurg https://github.com/majurg
+* **Level**
+   * Intermediate
+* **Tech**
+   * Python
+* **URLS**
+   * https://www.softwareheritage.org/
+* **Mentors** 
+   * @pombredanne https://github.com/pombredanne
+   * @majurg https://github.com/majurg
