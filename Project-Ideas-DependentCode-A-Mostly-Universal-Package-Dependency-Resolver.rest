@@ -1,11 +1,11 @@
 DependentCode: a mostly universal Package dependency resolver
-===============================================================
+=============================================================
 
 The goal of this project is to create a (mostly) universal package dependency resolution tool
 that should leverage the detected packages and package dependencies from ScanCode as Package URLs
 and provide a good enough way to resolve the dependencies "transitive closure" for many system and application package formats. 
 
-ScanCode can parse and collect first-level direct dependencies from package managers.
+ScanCode can parse and collect first-level direct dependencies from package manifests present in a codebase.
 It can also collect resolved dependencies from lock files.
 
 DependentCode would provide dependency resolution to get all other transitive dependencies either:
