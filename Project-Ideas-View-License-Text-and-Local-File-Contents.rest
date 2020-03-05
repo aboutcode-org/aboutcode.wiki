@@ -12,9 +12,9 @@ This project idea contains two parts:
    here would be to have the Workbench display file contents/data in real time. The main
    purpose of this would be so one could review ambiguous license or copyright detections.
 
-  * **Level**
-    * Intermediate
-  * **Tech**
-    * NodeJS + Electron
-  * **Mentors** 
-    * @majurg https://github.com/majurg
+* **Level**
+   * Intermediate
+* **Tech**
+   * NodeJS + Electron
+* **Mentors** 
+   * @majurg https://github.com/majurg
