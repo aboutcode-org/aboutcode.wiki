@@ -8,6 +8,7 @@ The bulk of the work will be upgrading scancode-toolkit to the latest release.
 Once that is complete, DeltaCode proper can be migrated to python3.
 
 In addition there are several other feature to implement in DeltaCode:
+
 - add support for license_expression
 - add support for Package URL
 - use ScanCode Virtual Codebases.
