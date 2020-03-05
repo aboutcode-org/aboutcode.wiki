@@ -1,2 +1,3 @@
-Add New Vulnerability Data Source and Improve Data Model
-========================================================
+See instead:
+
+* [Improve VulnerableCode Package Security Vulnerability Data and Code](Project-Ideas-Improve-VulnerableCode-Package-Security-Vulnerability-Data-and-Code)
