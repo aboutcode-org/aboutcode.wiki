@@ -1,10 +1,10 @@
 Build ScanCode Installers for Supported OSes
 ============================================
 
-The goal of this project is finsh the work done during GSoC 2019 and extend it even further. 
+The goal of this project is finish the work done during GSoC 2019(https://github.com/nexB/scancode-toolkit/pull/1636) and extend it even further. 
 See https://aboutcode.readthedocs.io/en/latest/aboutcode-docs/gsoc_2019.html#create-linux-distros-and-freebsd-packages-for-scancode
 
-The first potential steps are to create proper distro packages for RPM, Debian, FreeBSD and
+The first potential steps are to create proper distro packages for RPM, Debian(which is mostly done), FreeBSD and
 as many other distros such as Nix and GUIX, Alpine, Arch and Gentoo (and possibly
 also AppImage.org packages and Docker images) and submit these package to the distros.
 
@@ -20,14 +20,14 @@ There are quite a lot of different platforms and OS versions included in this pr
 Since Google Summer of code lasts 3 months, a project proposal would be accepted with only 
 a subset of the above items complete. That means a prospective student can focus on the 
 platforms that interest them and tailor their project proposal to a particular subset of 
-tasks of their choice. If you have any questions regarding sizing, feel free to talk to 
+tasks of their choice.If you have any questions regarding sizing, feel free to talk to 
 the Org mentors/admins.
  
 
 - **Level**
     - Intermediate to Advanced
 - **Tech**
-    - Python, Windows, macOS, Linux, C/C++ for native code. Packaging 
+    - Python, Windows, macOS, Linux, C/C++ for native code, Packaging 
 - **URLS**
     - https://github.com/nexB/scancode-toolkit/issues/487
     - https://github.com/nexB/scancode-toolkit/issues/469
