@@ -1,7 +1,8 @@
 Build ScanCode Installers for Supported OSes
 ============================================
 
-The goal of this project is finish the work done during GSoC 2019(https://github.com/nexB/scancode-toolkit/pull/1636) and extend it even further. 
+The goal of this project is finish the work done during GSoC 2019 (https://github.com/nexB/scancode-toolkit/pull/1636) and extend it even further. 
+
 See https://aboutcode.readthedocs.io/en/latest/aboutcode-docs/gsoc_2019.html#create-linux-distros-and-freebsd-packages-for-scancode
 
 The first potential steps are to create proper distro packages for RPM, Debian(which is mostly done), FreeBSD and
