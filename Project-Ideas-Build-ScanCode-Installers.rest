@@ -21,7 +21,10 @@ There are quite a lot of different platforms and OS versions included in this pr
 Since Google Summer of code lasts 3 months, a project proposal would be accepted with only 
 a subset of the above items complete. That means a prospective student can focus on the 
 platforms that interest them and tailor their project proposal to a particular subset of 
-tasks of their choice.If you have any questions regarding sizing, feel free to talk to 
+tasks of their choice.And proposal subset should exclude debian except if you're debian
+maintainer and you could publish it on debian.  
+
+If you have any questions regarding sizing, feel free to talk to 
 the Org mentors/admins.
  
 
