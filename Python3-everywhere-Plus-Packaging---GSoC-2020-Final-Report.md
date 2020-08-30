@@ -17,13 +17,15 @@ ScanCode repository. This creates some problems:
   each of the Python versions above.
 
 This creates way too many wheels that end up making ScanCode checkouts and
-tarballs too big. We need to define a new improved way to handle thrid-party
+tarballs too big. We need to define a new improved way to handle third-party
 dependencies including:
 
 1. make the build automation more prominent  
 2. ensure secured pinning of wheel versions and actual files (e.g. using checksums)
 3. do not bundle these wheels anymore.
-Basically it is an extension of previous GSoC 2019 Project [Port scancode-toolkit to Python 3](https://scancode-toolkit.readthedocs.io/en/latest/contribute/gsoc19_final_report.html)
+
+Basically it is an extension of previous **GSoC 2019** Project:
+[Port scancode-toolkit to Python 3](https://scancode-toolkit.readthedocs.io/en/latest/contribute/gsoc19_final_report.html)
 
 * **Assigned to**
    * [Abhishek Kumar](https://github.com/Abhishek-Dev09)
