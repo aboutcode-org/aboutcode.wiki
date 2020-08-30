@@ -24,6 +24,8 @@ dependencies including:
 2. Ensure secured pinning of wheel versions and actual files (e.g. using checksums)
 3. Do not bundle these wheels anymore.
 
+For more info see [Disk quota and Limitations](https://docs.github.com/en/github/managing-large-files/what-is-my-disk-quota#file-and-repository-size-limitations).
+
 Basically it is an extension of previous **GSoC 2019** Project:
 [Port scancode-toolkit to Python 3](https://scancode-toolkit.readthedocs.io/en/latest/contribute/gsoc19_final_report.html)
 
