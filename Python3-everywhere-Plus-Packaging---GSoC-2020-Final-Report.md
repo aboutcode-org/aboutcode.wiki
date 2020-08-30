@@ -23,14 +23,22 @@ dependencies including:
 1. make the build automation more prominent  
 2. ensure secured pinning of wheel versions and actual files (e.g. using checksums)
 3. do not bundle these wheels anymore.
+Basically it is an extension of previous GSoC 2019 Project [Port scancode-toolkit to Python 3](https://scancode-toolkit.readthedocs.io/en/latest/contribute/gsoc19_final_report.html)
 
-
+* **Assigned to**
+   * [Abhishek Kumar](https://github.com/Abhishek-Dev09)
 * **Level**
    * Advanced
 * **Tech**
    * Python, build scripts, packaging
 * **URLS**
    * https://github.com/nexB/scancode-toolkit/issues/295
+* **Project Board**
+   * https://github.com/nexB/scancode-toolkit/projects/8
 * **Mentors** 
    * @majurg https://github.com/majurg
    * @pombredanne https://github.com/pombredanne
+* **Commits** 
+   * [List of commits(merged)](https://github.com/nexB/scancode-toolkit/commits?author=Abhishek-Dev09)
+   * https://github.com/nexB/scancode-toolkit/pull/2184 (open)
+   * https://github.com/nexB/scancode-toolkit/pull/2167 (open)
