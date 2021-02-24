@@ -1,4 +1,4 @@
-### **Improve NPM package license detection**
+### **Improve Pypi package license detection**
 
 The goal of this project is to improve PyPI package license detection across the board.
 While scancode-toolkit's PyPI package detection is pretty good, there a few repeat cases
