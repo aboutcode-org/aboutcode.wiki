@@ -4,10 +4,15 @@ The goal of this project is to improve NPM package license detection across the 
 While scancode-toolkit's NPM package detection is pretty good, there a few repeat cases
 where license information is not properly gathered from NPM package metadata. Usually
 this is because a `declared_license` value contains things we did not expect (like a URL)
-or is improperly formed. 
+or is improperly formed.
 
-This project would be a mix of adding new license detection rules to scancode and possibly
-working with upstream maintainers to improve their license declarations.
+This project would be a mix of adding new license detection rules to scancode, creating
+new license mappings and possibly working with upstream maintainers to improve their
+license declarations. The approach should be to start with a complete data set of all
+package manifests and find patterns of license issues and establish the baseline, possibly
+with classifiers and ML.
+The end results should be a significant improvement to the license detection quality for
+the NPM packages.
 
   * **Level**
     * Intermediate
