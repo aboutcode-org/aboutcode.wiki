@@ -12,7 +12,7 @@ license declarations. The approach should be to start with a complete data set o
 package manifests and find patterns of license issues and establish the baseline, possibly
 with classifiers and ML.
 The end results should be a significant improvement to the license detection quality for
-the NPM packages.
+the PyPI packages.
 
   * **Level**
     * Intermediate
