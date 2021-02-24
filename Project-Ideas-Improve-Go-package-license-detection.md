@@ -4,7 +4,8 @@ The goal of this project is to improve Go package license detection across the b
 scancode-toolkit's Go package detection is not great because Go has no structured
 metadata and therefore no `declared_license`.
 
-This project would be a mix of adding new license detection rules to scancode, creating
+This project would be a mix of adding new license detection rules to scancode, adding
+new and improved code to handle the specific patterns of license, creating
 new license mappings and possibly working with upstream maintainers to improve their
 license declarations. The approach should be to start with a complete data set of all
 package README and license files and to find patterns of license issues and establish
