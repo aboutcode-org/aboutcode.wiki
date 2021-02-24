@@ -6,7 +6,8 @@ where license information is not properly gathered from Ruby package metadata. U
 this is because a `declared_license` value contains things we did not expect (like a URL)
 or is improperly formed.
 
-This project would be a mix of adding new license detection rules to scancode, creating
+This project would be a mix of adding new license detection rules to scancode, adding
+new and improved code to handle the specific patterns of license, creating
 new license mappings and possibly working with upstream maintainers to improve their
 license declarations. The approach should be to start with a complete data set of all
 package manifests and find patterns of license issues and establish the baseline, possibly
