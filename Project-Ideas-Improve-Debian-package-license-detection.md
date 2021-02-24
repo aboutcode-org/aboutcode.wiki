@@ -6,7 +6,7 @@ there are several cases where license information is not properly gathered from 
 copyright files. Usually this is because the file is not structured or when we do
 not detect correctly some license notice.
 
-This project would be a mix of adding new license detection rules to scancode, , adding
+This project would be a mix of adding new license detection rules to scancode, adding
 new and improved code to handle the specific patterns of license, creating
 new license mappings and possibly working with upstream maintainers to improve their
 license declarations. The approach should be to start with a complete data set of all
