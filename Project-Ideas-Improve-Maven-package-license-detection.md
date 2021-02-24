@@ -1,4 +1,4 @@
-### **Improve NPM package license detection**
+### **Improve Maven package license detection**
 
 The goal of this project is to improve Maven package license detection across the board.
 While scancode-toolkit's Maven package detection is decent, there a few repeat cases
