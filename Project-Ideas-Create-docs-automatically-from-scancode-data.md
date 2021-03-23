@@ -1,4 +1,4 @@
-# Create Docs automatically from Scancode Data
+# Create docs automatically from scancode data
 
 ## Goals
 
