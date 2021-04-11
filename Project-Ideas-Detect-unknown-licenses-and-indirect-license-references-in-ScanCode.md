@@ -22,6 +22,10 @@ first to perform some proper profiling. And then applying selective optimization
 driven by the profiling results.
 
 
+See these tickets for reference:
+ - https://github.com/nexB/scancode-toolkit/issues/1675 [RFC] Revamp "unknown" license detection: it contains detailed design directions
+ - https://github.com/nexB/scancode-toolkit/issues/2257 "Report separately unknown licenses and related non-conclusive license detections"
+
 * **Level**
    * Advanced
 * **Tech**
