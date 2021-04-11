@@ -17,6 +17,8 @@ the PyPI packages.
 
 See also https://github.com/nexB/scancode-toolkit/issues/2487
 
+This other ticket is for RPM https://github.com/nexB/scancode-toolkit/issues/2412 and details a possible approach
+
   * **Level**
     * Intermediate
   * **Tech**
