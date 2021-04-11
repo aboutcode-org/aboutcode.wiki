@@ -16,8 +16,10 @@ The end results should be a significant improvement to the license detection qua
 the Debian packages.
 As a bonus, this would be exposed upstream in the Debian PTS.
 
+This is a reasonably complex project. See also for extra details https://github.com/nexB/scancode.io/issues/103
+
   * **Level**
-    * Intermediate
+    * Advanced
   * **Tech**
     * Python
   * **URLS**
