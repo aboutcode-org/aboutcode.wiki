@@ -1,7 +1,7 @@
 ### **Improve Ruby package license detection**
 
 The goal of this project is to improve Ruby license detection across the board.
-While scancode-toolkit's Maven package detection is decent, there a few repeat cases
+While scancode-toolkit's Ruby package detection is decent, there a few repeat cases
 where license information is not properly gathered from Ruby package metadata. Usually
 this is because a `declared_license` value contains things we did not expect (like a URL)
 or is improperly formed.
