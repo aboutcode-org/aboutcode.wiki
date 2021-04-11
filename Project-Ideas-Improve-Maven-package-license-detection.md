@@ -15,6 +15,8 @@ with classifiers and ML.
 The end results should be a significant improvement to the license detection quality for
 the Maven packages.
 
+See https://github.com/nexB/scancode-toolkit/issues/2490 for details
+
   * **Level**
     * Intermediate
   * **Tech**
