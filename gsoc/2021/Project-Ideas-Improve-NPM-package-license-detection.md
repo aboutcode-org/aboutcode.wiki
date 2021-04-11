@@ -15,6 +15,9 @@ with classifiers and ML.
 The end results should be a significant improvement to the license detection quality for
 the NPM packages.
 
+
+See https://github.com/nexB/scancode-toolkit/issues/2488 for details
+
   * **Level**
     * Intermediate
   * **Tech**
