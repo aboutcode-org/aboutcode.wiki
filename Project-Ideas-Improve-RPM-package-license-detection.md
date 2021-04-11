@@ -14,6 +14,9 @@ with classifiers and ML.
 The end results should be a significant improvement to the license detection quality for
 the RPM packages.
 
+
+See this ticket for additional details: https://github.com/nexB/scancode-toolkit/issues/2412
+
   * **Level**
     * Intermediate
   * **Tech**
