@@ -2,7 +2,8 @@
 
 The goal of this project is to improve Go package license detection across the board.
 scancode-toolkit's Go package detection is not great because Go has no structured
-metadata and therefore no `declared_license`.
+metadata and therefore no `declared_license`. There are some limited license information
+in  https://pkg.go.dev/ which is detected with a simple checker
 
 This project would be a mix of adding new license detection rules to scancode, adding
 new and improved code to handle the specific patterns of license, creating
@@ -14,7 +15,7 @@ The end results should be a significant improvement to the license detection qua
 the Go packages.
 
   * **Level**
-    * Intermediate
+    * Advanced
   * **Tech**
     * Python
   * **URLS**
