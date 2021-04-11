@@ -15,6 +15,8 @@ with classifiers and ML.
 The end results should be a significant improvement to the license detection quality for
 the PyPI packages.
 
+See also https://github.com/nexB/scancode-toolkit/issues/2487
+
   * **Level**
     * Intermediate
   * **Tech**
