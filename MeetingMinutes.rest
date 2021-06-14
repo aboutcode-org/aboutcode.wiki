@@ -37,7 +37,7 @@ Akanksha:
 -------------------
 
 - Working on ScanCode TK license models changes to add "is_unknown" flag.
-  Had questions on models resolved by Ayana.
+  Had questions on models resolved by Ayan.
 
 
 Pratick:
