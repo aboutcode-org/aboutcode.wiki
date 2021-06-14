@@ -1,0 +1,97 @@
+==================================================
+AboutCode meeting - 2020-06-14 - Online on Jitsi
+==================================================
+
+Participating
+~~~~~~~~~~~~~
+
+- Avishrant @AvishrantsSh
+- Shivam @sbs2001
+- Tushar @tg1999
+- Philippe @pombredanne
+- Thomas @tdruez
+- Dennis @DennisClark
+- Pratick @pratikrocks
+- Steven @majurg
+- Akanksha @akugarg
+- Ayan Mahapatra @AyanSinhaMahapatra
+- Hritik @Hritik14
+
+
+
+Agenda
+~~~~~~~~~
+
+- GSoC projects status
+- ScanCode.io integration with VulnerableCode
+
+
+GSoC status
+~~~~~~~~~~~~~
+
+- Q: We need a project boards for each GSoC project
+- A: Philippe to send invites as GitHub commitetsr yo: Akanksha on ScanCode Toolkit, Pratick on DeltaCode, Avishrant on ScanCode.io
+
+
+Akanksha:
+-------------------
+
+- Working on ScanCode TK license models changes to add "is_unknown" flag.
+  Had questions on models resolved by Ayana.
+
+
+Pratick:
+-------------------
+
+- Made PR on CommonCode that was merged.
+- other PR for fingerprint support is pending for review. Steven will check out.
+
+
+Avishrant:
+-------------------
+
+- Discussion about options for Python integration for Go: either as a command line
+  subprocess or using a shared library integration (native, cffi or ctypes)
+
+
+Some questions:
+
+- Q: I have some issues with ScanCode.io pipelines failing
+- A: best is to enter an issue with error log
+
+- Q: Do I need to support multiple OSses? 
+- A: not needed. For your project this is only Linux 
+
+
+Hritick:
+-------------------
+
+- Working on performance for VulnerableCode with a major performance improvements
+- Working on improving tests speeds
+
+Some questions:
+
+- Q: what should be our main channels of communications?
+- A: instant discussions on chat, anything that needs to persist goes in tickets
+
+- Q: GSoC evaluations: do we need daily work log? 
+- A: Nope. The code and commits is all that's needed, but you are welcome to keep your own if you find it useful for you
+
+
+
+Projects
+~~~~~~~~~~~~~~~
+
+
+VulnerableCode
+-------------------
+
+New importers additions/questions from Shivam pending in the chat
+
+
+
+FetchCode
+-------------------
+
+Tushar: New contribution for fetching details for Alpine Docker images for https://github.com/nexB/scancode.io/issues/194
+
