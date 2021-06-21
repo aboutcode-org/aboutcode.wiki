@@ -1,4 +1,56 @@
 ==================================================
+AboutCode meeting - 2021-06-21 - Online on Jitsi
+==================================================
+
+Participating
+~~~~~~~~~~~~~
+
+- @akugarg
+- @AvishrantsSh
+- @AyanSinhaMahapatra
+- @Hritik14
+- @JonoYang
+- @pratikrocks
+
+Agenda
+~~~~~~
+
+- GSoC project updates
+
+GSoC Status
+~~~~~~~~~~~
+
+@akugarg:
+---------
+
+- Working on improving license data model definition 
+- Moving onto reporting known licenses and unknown licenses separately
+
+@pratikrocks:
+-------------
+
+- Work on virtualcodebase is ready for review
+- Working on additional test cases, documenting the changes made, remove unused dependencies from project
+
+@Hritik14:
+----------
+
+- Working on speed improvements
+- Begin adding importers, create Contributing.md file
+
+@AvishrantsSh:
+--------------
+
+- Worked on scancode.io pipeline for google license classifier
+
+Questions and Comments
+~~~~~~~~~~~~~~~~~~~~~~
+
+- @Hritik14 asked if we should also discuss documentation updates related to GSoD in the GSoC call
+- It would behoove us to combine both calls so we are on the same page regarding documentation
+- Reminder that evaluations start on 2021-07-12
+
+==================================================
 AboutCode meeting - 2020-06-14 - Online on Jitsi
 ==================================================
 
