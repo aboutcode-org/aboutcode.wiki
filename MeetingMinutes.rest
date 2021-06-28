@@ -2,6 +2,86 @@ We meet online on Mondays at 16:00 UTC, 17:00 CET, 8:00AM PST.
 Join at https://meet.jit.si/AboutCode
 
 ==================================================
+AboutCode meeting - 2021-06-28 - Online on Jitsi
+==================================================
+
+Participating
+~~~~~~~~~~~~~
+
+- @akugarg
+- @AvishrantsSh
+- @AyanSinhaMahapatra
+- @Hritik14
+- @tdruez
+- @pratikrocks
+
+Agenda
+~~~~~~
+
+- GSoC project updates
+
+GSoC Status
+~~~~~~~~~~~
+
+@AvishrantsSh:
+--------------
+
+- Have been able to make a pipeline with LicenseClassifier
+- Working on Multiprocessing and efficiency issues
+- Adding copyright detection as LicenseClassifier V2 doesn't have copyrights detected
+
+@tdruez:
+
+- It doesn not make sense to add functionalitites to the projects, we just want to create a pipeline with the project
+as it is, so no need to work on adding copyrights detection
+- Should work on documentating the process of adding the pipeline, the issues faced, about installing the package and running the pipeline
+- Making a branch on scancode.io proper for review and feedback would be better, and point to docs to install the package and run the pipeline
+- create Unit tests on running the pipeline
+
+@akugarg:
+---------
+
+- [sound issues so could not speak, posted status on discuss]
+- Hey! @/all I was having some sound issues in today's meeting .
+- I was firstly working on addition of new flag in models definition which is completed!
+- Moving on to next part i.e. Reporting Unknown licenses separately I have created a PR nexB/scancode-toolkit#2578 .
+- As ayan said instead of having a subsection in licenses itself we need to have a separate section for "unknown" ones.
+- Also I am working parallely on "Following indirect references" in files.
+- Pushed PR: https://github.com/nexB/scancode-toolkit/pull/2578 on reporting unknown licenses seperately
+
+@ayan:
+
+- The https://github.com/nexB/scancode-toolkit/pull/2548 PR is almost done, there's one tests failure but could be not related to what's added (?) I'll check this.
+- On #2578, we need to add `unknown_licenses` as a CodebaseResource, rather than adding it inside licenses.
+- Need to sync with phillipe, on the design and how to go ahead, will set up a sync meeting for tomorrow
+- Please post a status update on the Chat 
+
+
+
+
+@pratikrocks:
+-------------
+
+- Work on virtualcodebase is ready for review and comments on PR has been addressed
+- Working on documenting the changes made 
+- Also add general docs to be posted in RTD: https://github.com/nexB/deltacode/issues/133
+
+@Hritik14:
+----------
+
+- Working on test speed improvements: https://github.com/nexB/vulnerablecode/pull/490
+- General work on vulnerablecode has progressed, would focus on importers
+- Working on adding importers, will push PRs on that next 
+
+Questions and Comments
+~~~~~~~~~~~~~~~~~~~~~~
+
+@tdruez:
+
+- Please make sure you leave status updates and post regularly to keep us updated on the work, and let us know about blockers.
+- Keep status updates on the main public chat, as other would be able to see them too.
+
+==================================================
 AboutCode meeting - 2021-06-21 - Online on Jitsi
 ==================================================
 
