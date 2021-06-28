@@ -12,8 +12,8 @@ Participating
 - @AvishrantsSh
 - @AyanSinhaMahapatra
 - @Hritik14
-- @tdruez
 - @pratikrocks
+- @tdruez
 
 Agenda
 ~~~~~~
@@ -32,8 +32,7 @@ GSoC Status
 
 @tdruez:
 
-- It doesn not make sense to add functionalitites to the projects, we just want to create a pipeline with the project
-as it is, so no need to work on adding copyrights detection
+- It doesn not make sense to add functionalitites to the projects, we just want to create a pipeline with the project as it is, so no need to work on adding copyrights detection
 - Should work on documentating the process of adding the pipeline, the issues faced, about installing the package and running the pipeline
 - Making a branch on scancode.io proper for review and feedback would be better, and point to docs to install the package and run the pipeline
 - create Unit tests on running the pipeline
