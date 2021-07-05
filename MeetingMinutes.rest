@@ -1,6 +1,104 @@
 We meet online on Mondays at 16:00 UTC, 17:00 CET, 8:00AM PST.
 Join at https://meet.jit.si/AboutCode
 
+
+==================================================
+AboutCode meeting - 2021-07-05 - Online on Jitsi
+==================================================
+
+Participating
+~~~~~~~~~~~~~
+
+- @akugarg
+- @AvishrantsSh
+- @AyanSinhaMahapatra
+- @Hritik14
+- @pratikrocks
+- @tdruez
+- @TG1999
+- @pombredanne
+
+Agenda
+~~~~~~
+
+- GSoC project updates
+- Other projects 
+
+GSoC Status
+~~~~~~~~~~~
+
+@AvishrantsSh:
+--------------
+
+@ ScanCode.io
+
+- Have a working pipeline
+- Submitted upstream ticket for Go Classifier
+- Rebased modifications for Go Classifier
+- are there ways to ignorable files like binaries?
+    - best would be to have that in ScanCode.io
+- Should I use the skeleton?
+    - this can wait.
+
+TODO: we need to make a presentation on how to use the skeleton next week
+
+@tdruez:
+
+- Made some tests on the pipeline and have some issues to review
+
+
+@akugarg @ ScanCode TK unknown license 
+-----------------------------------------------------
+
+- Working on adding new data structure to license: done
+- What is next? either improve low score detection of licenses or unknown/unknown license detection
+  - @ayan and @philippe : unknown/unknown license detection
+  - @ayan and @philippe :  should be in Sancode TK
+- should "See license" be worked on next?
+    - @ayan and @philippe : unknown/unknown license detection is best first
+
+
+
+@pratikrocks @ DeltaCode
+-----------------------------------
+
+- adding extensive documentation on DeltaCode
+  - the wiki part should be best moved in the main repo docs directory
+- PR for 1st phase ready but some CI issues on Windows
+  - create a ticket as this may be a problem with an outdated skeleton configure.bat file
+
+@Hritik14 @ VulnerableCode
+---------------------------
+
+
+- Working on importers
+  - fixing mozilla importers
+  - next is openstack
+
+- Some issues:
+  - issues in the way: should I solve first or later?
+  - documentation is weak and especially at the low level of the code
+    - adopt doc standard from Linux Kernel
+
+- Timing of VulnerableCode meedting needs to be workd out
+
+Other topics
+~~~~~~~~~~~~~~~~~~~~~~
+
+@TG1999 @ FetchCode
+
+- major restructuration of the code reviewed and needs to be reviewed by a second pair of eyes
+
+@TG1999 in general: we shoudl have smaller PRs when possible. Bit ones are hard to review
+
+
+New Gitter room created for off topic discussion from @Hritik14 request
+https://gitter.im/aboutcode-org/coffee-room
+
+
+
+
+
 ==================================================
 AboutCode meeting - 2021-06-28 - Online on Jitsi
 ==================================================
