@@ -3,6 +3,45 @@ Join at https://meet.jit.si/AboutCode
 
 
 ==================================================
+AboutCode meeting - 2021-07-12 - Online on Jitsi
+==================================================
+
+Agenda:
+- GSOC status
+  Evaluation for Phase 1
+- Output format changes in SCTK
+
+
+Pratik
+- test CLI
+- work on Documentation
+- large PR ready to merge
+- TODO: have a session to work on fingerprints formats
+
+
+Akanksha:
+- working on PR work unknowns
+- will update to have a single
+
+
+Avishrant:
+- rebased on google licenseclassifier upstream
+- working on mapping for license
+- working on test cases for the module and now for the pipeline
+
+
+Hritik:
+- Fixing mattermost and mozilla importers
+- Found new JSON API to get all mozilla products versions
+
+
+Philippe:
+- discussion of versioning the JSON format of SCTK
+- Proposal: 
+ - add a new top level version format attribute
+ 
+
+==================================================
 AboutCode meeting - 2021-07-05 - Online on Jitsi
 ==================================================
 
