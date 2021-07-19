@@ -1,10 +1,88 @@
 We meet online on Mondays at 16:00 UTC, 17:00 CET, 8:00AM PST.
 Join at https://meet.jit.si/AboutCode
 
+==================================================
+AboutCode meeting - 2021-07-19 - Online on Jitsi
+==================================================
+
+Participating
+~~~~~~~~~~~~~
+
+- @akugarg
+- @AvishrantsSh
+- @AyanSinhaMahapatra
+- @Hritik14
+- @majurg
+- @pratikrocks
+- @tdruez
+- @pombredanne
+
+Agenda:
+- GSOC status
+
+Akanksha:
+- working on PR unknown-unknowns, adding unknowns matches where there are none based on n-grams (some blockers, will continue discussion)
+- also working on following license references to another file
+
+ Ayan:
+ - It would make sense for now to follow [this comment](https://github.com/nexB/scancode-toolkit/issues/1364#issuecomment-869995820) but just
+   for file references in the same directory and implement it in a post processing step in license scan plugin
+   (process_codebase function) instead of in a seperate post-scan plugin.
+
+
+Pratik
+
+- PRs merged and more in review
+- work on Documentation
+
+ Steven:
+ - Will add more issues on the specific tasks.
+ Ayan:
+ - Updated project board to have only ToDo, In Progress and Done columns, arrange tickets accordingly.
+
+
+Avishrant:
+
+- rebased on google licenseclassifier upstream
+- working on mapping for license (glc handles notices and headers differently than scancode)
+- working on fixing bug that is caused by filestreams opened
+
+ Phillipe:
+ - We need to focus on having the format conversion and not on modifying tool behaviour
+ - Binary files/files larger than a size could be ignored
+ - Open ticket in google licenseclassifierwith the problem
+
+
+Hritik:
+- Fixing mattermost and mozilla importers
+- Rate Limiters
+- Opened https://github.com/nexB/vulnerablecode/issues/506
+
+ Phillipe:
+ - Open ticket on API rate limiters politely
+
+
+Philippe:
+- working on versioning the JSON format of SCTK
+- accepting @tdruez's suggestion on having that as an experimental feature and will not be a default change, will be made default in later versions
+- Presented at UCSC's CROSS, on Open Source Compliance License Tools. Link - https://www.crowdcast.io/e/open-source-compliance
+
 
 ==================================================
 AboutCode meeting - 2021-07-12 - Online on Jitsi
 ==================================================
+
+Participating
+~~~~~~~~~~~~~
+
+- @akugarg
+- @AvishrantsSh
+- @AyanSinhaMahapatra
+- @Hritik14
+- @pratikrocks
+- @tdruez
+- @pombredanne
+
 
 Agenda:
 - GSOC status
@@ -52,6 +130,7 @@ Participating
 - @AvishrantsSh
 - @AyanSinhaMahapatra
 - @Hritik14
+- @majurg
 - @pratikrocks
 - @tdruez
 - @TG1999
