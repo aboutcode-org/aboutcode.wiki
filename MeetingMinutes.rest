@@ -26,7 +26,6 @@ Avishrant:
 
 - will work on memory issues in go side (at conversions)
 - documentation on the pipeline
-- 
 
  Phillipe:
  - important to fix the bugs but more important to finish first
