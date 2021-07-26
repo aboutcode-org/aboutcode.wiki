@@ -32,7 +32,7 @@ Avishrant:
  - create a ticket on that and postpone that
 
  Thomas:
- - Have published a repo for the glc pipeline, link
+ - Have published a repo for the glc pipeline, https://github.com/nexB/scancodeio.io-pipeline-glc_scan
 
 
 Pratik
