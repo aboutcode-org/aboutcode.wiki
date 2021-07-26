@@ -2,6 +2,86 @@ We meet online on Mondays at 16:00 UTC, 17:00 CET, 8:00AM PST.
 Join at https://meet.jit.si/AboutCode
 
 ==================================================
+AboutCode meeting - 2021-07-26 - Online on Jitsi
+==================================================
+
+Participating
+~~~~~~~~~~~~~
+
+- @AvishrantsSh
+- @AyanSinhaMahapatra
+- @Hritik14
+- @pratikrocks
+- @tdruez
+- @TG1999
+- @pombredanne
+
+
+Agenda:
+- GSOC status
+- fetchcode
+- scancode-toolkit updates
+
+Avishrant:
+
+- will work on memory issues in go side (at conversions)
+- documentation on the pipeline
+- 
+
+ Phillipe:
+ - important to fix the bugs but more important to finish first
+ - create a ticket on that and postpone that
+
+ Thomas:
+ - Have published a repo for the glc pipeline, link
+
+
+Pratik
+
+- having scancode options in deltacode results
+- issues pointed by steven (on removing redundant models)
+- work on Documentation
+
+ Phillipe:
+ - Ping for session, some planning on the fingerprints side
+
+
+Hritik:
+
+- implemented rate limiters
+- have to restructure importers and make it easier to contribute importers
+- sorting imports and tests
+- docker bug fix (review needed)
+- subversion http webdab
+
+ Phillipe:
+ - we want to design an aunthentication service which could be common with scancode.io
+ - make subversion as a requirement and use xml output
+ - discussion on subversion
+ - PR for nixOS packaging was submitted. CI being brittle because of that
+
+Akanksha:
+
+- (by text) could not join today not feeling well
+
+Philippe:
+
+- refactoring in fetchcode
+- working on alpine apkbuild parsers
+- project versioning (semver vs calver) https://github.com/nexB/scancode-toolkit/issues/2601
+
+Jono:
+
+- Extractcode bug replacing spaces with underscore, added fixes for that
+- update package detection for miu files
+- new releases for commoncode, extractcode
+
+Ayan:
+
+- working on parsers for cocoapod lockfiles (getting dependencies of xcode projects and link to their specs json)
+- getting package objects for parsing podspec.jsons which are present in Cocoapods/Specs
+
+==================================================
 AboutCode meeting - 2021-07-19 - Online on Jitsi
 ==================================================
 
