@@ -14,6 +14,7 @@ Participating
 - @pratikrocks
 - @tdruez
 - @TG1999
+- @JonoYang
 - @pombredanne
 
 
