@@ -1,6 +1,78 @@
 We meet online on Mondays at 16:00 UTC, 17:00 CET, 8:00AM PST.
 Join at https://meet.jit.si/AboutCode
 
+================================================
+AboutCode meeting - 2021-08-09 - Online on Jitsi
+================================================
+
+Participating
+~~~~~~~~~~~~~
+
+- @akugarg
+- @AvishrantsSh
+- @AyanSinhaMahapatra
+- @Hritik14
+- @pratikrocks
+- @JonoYang
+- @pombredanne
+- @TG1999
+
+
+Agenda:
+- GSOC status
+
+Akanksha:
+
+- Following file references to other files in licensedcode 
+- Added PR for adding referenced_filenames to API, working on feedback that it should be in matched_rule and not
+  resource_attribute
+- Added new licenses which were not detected
+
+Avishrant:
+
+- working on adding documentation for the GLC pipeline
+
+Hritik:
+
+- working on importer resturcturing (some problems with Oval based importers, looking into them)
+- added configure files for documentation 
+
+ Ayan:
+ - Will follow up on adding RTD page for vulnarablecode
+
+Pratik
+
+- fixing the deltacode documentation , and adding additional documentation for the use of docker image
+
+Ayan:
+
+- We need to review PR https://github.com/nexB/fetchcode/pull/54 
+
+ Tushar:
+ - Mostly ready to relase as a package
+ - Will look into issues and ping for discussion
+ 
+ Phillipe:
+ - Will review scancode.io PR which depends on this
+
+Avishrant:
+
+- Recieved a mail from google on writing reports, where should it belong
+ 
+ Ayan:
+
+ - Will share GSoC reports from previous years
+ - It is good to have them in RTD or wikis, instead of having blogs/docs present elsewhere, as they are
+   more permanent links. Benificial for the project, the participant to link to, and for future participants.
+ - Would be nice, but not mandatory, if there are blogs/other documentation on experience and POV, link to those
+
+Some Previous Reports:
+
+- https://github.com/nexB/aboutcode/blob/master/docs/source/gsoc/gsoc19_final_report.rst
+- https://scancode-toolkit.readthedocs.io/en/latest/contribute/gsoc19_final_report.html
+- https://scancode-toolkit.readthedocs.io/en/latest/contribute/gsoc17_final_report.html
+- https://gist.github.com/sbs2001/26d42784e738c078a97e3904e8833fc6 
+
 ==================================================
 AboutCode meeting - 2021-08-02 - Online on Jitsi
 ==================================================
