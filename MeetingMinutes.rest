@@ -2,6 +2,76 @@ We meet online on Mondays at 16:00 UTC, 17:00 CET, 8:00AM PST.
 Join at https://meet.jit.si/AboutCode
 
 ==================================================
+AboutCode meeting - 2021-08-02 - Online on Jitsi
+==================================================
+
+Participating
+~~~~~~~~~~~~~
+
+- @akugarg
+- @AvishrantsSh
+- @AyanSinhaMahapatra
+- @Hritik14
+- @pratikrocks
+- @JonoYang
+- @pombredanne
+
+
+Agenda:
+- GSOC status
+
+Akanksha:
+
+- Working on following file references to other files
+- Question on whether existing unknown matches should be replaced with new resolved ones
+
+ Phillipe:
+ - There are two cases
+   1. when added to the license plugin, matches should not be replaced, just new match added
+   2. in packagedcode, in specific package manifests (like npm), they can be replaced as this are
+      official specification for declaring license
+
+
+Avishrant:
+
+- the glc-pipeline repo is generated from skeleton
+- working on packaging the pipeline, problems on adding scancode.io as a requirement have tried extra_requires, installing from git
+- adding test cases 
+
+ Phillipe:
+ - There are various solutions
+   1. make scancode.io available in pypi and have then have it in dependencies
+   2. install scancode.io locally as wheel (should do this to test now anyway)
+   3. have a installation script
+
+Hritik:
+
+- changing the structure of importer (did it for one importer)
+- added basic files for documentation
+- which distros are/should be supported and how to mention that in docs
+
+ Phillipe:
+ - we need to run tests on CI to support distros
+
+ Ayan:
+ - Will add config and other files for basic RTD setup
+
+Pratik
+
+- Adding CSV output option in the deltacode CLI from script 
+- https://github.com/nexB/deltacode/issues/179 added later
+
+ Phillipe:
+ - Usually a good idea to create a ticket first
+
+
+Philippe:
+
+- new scancode released
+- Would make python 3.7-3.9 default as 3.6 nears EOL
+
+
+==================================================
 AboutCode meeting - 2021-07-26 - Online on Jitsi
 ==================================================
 
