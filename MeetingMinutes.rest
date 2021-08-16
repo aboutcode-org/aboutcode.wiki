@@ -2,6 +2,75 @@ We meet online on Mondays at 16:00 UTC, 17:00 CET, 8:00AM PST.
 Join at https://meet.jit.si/AboutCode
 
 ================================================
+AboutCode meeting - 2021-08-16 - Online on Jitsi
+================================================
+
+Participating
+~~~~~~~~~~~~~
+
+- @akugarg
+- @AvishrantsSh
+- @AyanSinhaMahapatra
+- @Hritik14
+- @pratikrocks
+- @JonoYang
+- @pombredanne
+- @tdruez
+- @TG1999
+
+Agenda:
+- GSOC status
+
+Akanksha:
+
+- Following file references to other files in licensedcode 
+- Now, just in same dir, should whole codebase be done
+ 
+ Phillipe:
+ - Look only in current is fine and should cover most cases
+ - The other case is see license in root and this is complex because finding root is complicated and depends on context
+ - need to create ticket for package ecosystem specific referenced file checks
+
+Avishrant:
+
+- working on making all the tests work for the GLC pipeline
+- documentation on adding a new pipeline
+- Is it okay to have the final report just as a .rst file instead of RTD
+
+ Phillipe:
+ - Yes perfectly okay as there is no RTD for the 
+
+Hritik:
+
+- working on inference
+- Not sure about having different confidence levels, would be inference if not full confidence
+
+ Phillipe:
+ - Not sure on the naming of inference, needs refinement
+ - Would discuss in details in the vulnerablecode meeting tomorrow
+
+Pratik
+
+- Working on documentation, and final report
+- Asked if it was okay to have the final report in the wiki
+
+ Phillipe:
+ - having it as .rst files in RTD is best because there are tests and better than seperate wiki
+
+ Ayan:
+ - need to remove the old wiki contents and link to corresponding RTD sites in deltacode
+
+Ayan:
+
+- GSoC evaluation forms will open today/tomorrow, deadline on 23rd for students.
+
+Phillipe:
+
+ - have pushed a release prep on fetchcode
+ - added some issues with fetchcode, on better tracing and other problems
+ - monorepo vs manyrepo, should have a discussion on this next week
+
+================================================
 AboutCode meeting - 2021-08-09 - Online on Jitsi
 ================================================
 
