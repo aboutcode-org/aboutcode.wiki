@@ -63,6 +63,7 @@ Pratik
 Ayan:
 
 - GSoC evaluation forms will open today/tomorrow, deadline on 23rd for students.
+- Will follow up on activating RTD for vulnerablecode and deltacode
 
 Phillipe:
 
