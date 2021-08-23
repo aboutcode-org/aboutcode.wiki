@@ -18,6 +18,7 @@ Participating
 - @tdruez
 
 Agenda:
+
 - GSOC wrap-up
 - Data Versionning in ScanCode Toolkit: discussing https://github.com/nexB/scancode-toolkit/issues/2653
 - FetchCode session with Samsung: reporting on the discussion
@@ -27,13 +28,13 @@ For next week, we will have a 10/15 minutes session on each GSoC project as a wr
 
 GSoC:
  
- - AvishrantsSh: Wrapping GSoC things up , submitted the final version of evaluation and released a new version of the plugin on PyPI.
+- AvishrantsSh: Wrapping GSoC things up , submitted the final version of evaluation and released a new version of the plugin on PyPI.
 
- - Akanksha: Submitted the final version of evaluation, need help to wrap the LicenseMatch for unknown license detection.
+- Akanksha: Submitted the final version of evaluation, need help to wrap the LicenseMatch for unknown license detection.
 
- - Hritik: Working on the new improver design for VulnerableCode and project documentation. Discussed imports
+- Hritik: Working on the new improver design for VulnerableCode and project documentation. Discussed imports
 
-
+- (Pratik could not join)
 ================================================
 AboutCode meeting - 2021-08-16 - Online on Jitsi
 ================================================
