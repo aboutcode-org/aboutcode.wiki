@@ -6,8 +6,73 @@ This is for now:
 - 8:00AM PST e.g. California
 - 20:30 IST, e.g. India
 
-.
+
 Join at https://meet.jit.si/AboutCode
+
+================================================
+AboutCode meeting - 2021-09-06 - Online on Jitsi
+================================================
+
+Participating
+~~~~~~~~~~~~~
+
+- @aalexanderr
+- @AyanSinhaMahapatra
+- @pombredanne
+
+Agenda:
+
+- PR to FetchCode that is ready to merge
+- Versioning data format on ScanCode toolkit
+- Design update on package ScanCode models
+- Misc: Debian package formats updates
+- Adding image id to package model
+- pip updates questions
+
+Discussion:
+
+Alexander:
+- What remains to be done on pip attribution
+- https://github.com/nexB/fetchcode/pull/70/files
+
+ Phillipe:
+ - Add a SPDX license identifier tag for files would be straightforward
+
+Alexander:
+- Should we support typing in fetchcode
+
+ Phillipe:
+ - It should be enforced and universally applied for it to be useful
+ - Don't have to change if typing already added
+
+Alexander:
+- DCO check failing on two commits as they are code from pip didn't add signoffs
+
+ Phillipe:
+ - It doesn't have to be your code for you to signoff, you just need to have rights to push that
+
+Alexander:
+- adding image ID to scancode IO package model
+
+ Phillipe:
+ - we should not have anything to our model that is specific to the pipeline, but this would be important
+ - let's put this in a ticket and also discuss next week with @tdruez
+
+Phillipe:
+- Debian copyright scanning for structured files now don't have line numbers. To add this changes has to be added
+to debian-inspector, replacing `email` module with a new parser with line tracking capabilities.
+
+Alexander:
+- Connection alive bug and one ONAP image scanning failed in scancode.io
+
+ Phillipe:
+ - These are bugs and issues should be opened
+
+Ayan:
+- Versioning the Output Data Format for scancode introduced. --future-format flag now removed as it's hard
+to implement two supported versions.
+- Changes to the package format planned, with new top-level packages (instances) and file level package metadata reporting.
+See https://github.com/nexB/scancode-toolkit/projects/10 for more details.
 
 ================================================
 AboutCode meeting - 2021-08-23 - Online on Jitsi
