@@ -44,14 +44,15 @@ Alexander will create a ticket for this.
 Will also enter a ticket to avoid re-scan already scans based on checksums.
 
 
-* Alpine WIP with maintainers on clarity of package managers
+Alpine WIP with maintainers on clarity of package managers
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
 * Given a binary Alpine package, it is not possible to get to the corresponding source package directly. 
 Each of community, main, non-free, scripts, testing, unmaintained needs to be tried in turn until the package name is found. This is problematic.
 * Alexander will get in touch with Alpine maintainers... Mateuz has a pending patch on apktools to fix this.
 
 
-* Debian license improvement campaign, possibly also on alpine
+Debian license improvement campaign, possibly also on alpine
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
  * The idea of these projects is to organize campaigns to massively improve licensing documentation quality and contribute this upstream.
