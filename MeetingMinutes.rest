@@ -641,13 +641,13 @@ Participating
 - @pombredanne
 
 Agenda
-~~~~~~
+------
 
 - GSoC project updates
 - Other projects 
 
 GSoC Status
-~~~~~~~~~~~
+-----------
 
 @AvishrantsSh:
 --------------
@@ -705,7 +705,7 @@ TODO: we need to make a presentation on how to use the skeleton next week
 - Timing of VulnerableCode meedting needs to be workd out
 
 Other topics
--------------------------------~~~~~~~~~
+----------------------------------------
 
 @TG1999 @ FetchCode
 
@@ -736,12 +736,12 @@ Participating
 - @tdruez
 
 Agenda
-~~~~~~
+------
 
 - GSoC project updates
 
 GSoC Status
-~~~~~~~~~~~
+-----------
 
 @AvishrantsSh:
 --------------
@@ -793,7 +793,7 @@ GSoC Status
 - Working on adding importers, will push PRs on that next 
 
 Questions and Comments
--------------------------------~~~~~~~~~
+----------------------------------------
 
 @tdruez:
 
@@ -815,12 +815,12 @@ Participating
 - @pratikrocks
 
 Agenda
-~~~~~~
+------
 
 - GSoC project updates
 
 GSoC Status
-~~~~~~~~~~~
+-----------
 
 @akugarg:
 ---------
@@ -846,7 +846,7 @@ GSoC Status
 - Worked on scancode.io pipeline for google license classifier
 
 Questions and Comments
--------------------------------~~~~~~~~~
+----------------------------------------
 
 - @Hritik14 asked if we should also discuss documentation updates related to GSoD in the GSoC call
 - It would behoove us to combine both calls so we are on the same page regarding documentation
@@ -874,7 +874,7 @@ Participating
 
 
 Agenda
-~~~~~~~~~
+---------
 
 - GSoC projects status
 - ScanCode.io integration with VulnerableCode
@@ -934,7 +934,7 @@ Some questions:
 
 
 Projects
--------------------------------~~
+---------------------------------
 
 
 VulnerableCode
