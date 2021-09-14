@@ -10,6 +10,66 @@ This is for now:
 Join at https://meet.jit.si/AboutCode
 
 ================================================
+AboutCode meeting - 2021-09-13 - Online on Jitsi
+================================================
+
+Participating
+~~~~~~~~~~~~~
+
+- @aalexanderr
+- @pombredanne
+- @Hritik14
+- @JonoYang
+- @TG1999
+
+
+Agenda 
+~~~~~~~~~~~~~~~
+
+* versioning scancode toolkit
+* Debian license improvement campaign, possibly also on alpine
+* alpine WIP with maintainers on clarity of package managers
+* docker/container model in SCIO
+
+* docker/container model in SCIO
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+There is a need to create a graph with dot the dependencies of container images.
+
+- there is a need for both new data structure
+- ... and new data to support these
+
+Alexander will create a ticket for this. 
+
+Will also enter a ticket to avoid re-scan already scans based on checksums.
+
+
+* Alpine WIP with maintainers on clarity of package managers
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+* Given a binary Alpine package, it is not possible to get to the corresponding source package directly. 
+Each of community, main, non-free, scripts, testing, unmaintained needs to be tried in turn until the package name is found. This is problematic.
+* Alexander will get in touch with Alpine maintainers... Mateuz has a pending patch on apktools to fix this.
+
+
+* Debian license improvement campaign, possibly also on alpine
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+ * The idea of these projects is to organize campaigns to massively improve licensing documentation quality and contribute this upstream.
+ * first targets are Debian and Alpine. 
+ * This will need some serious sponsoring: TBD with LF projects and other sponsors
+ * next step: Philippe to draft one pager so we can start engaging possible sponsors.
+
+Other
+~~~~~~~~~~~~
+ * Alexander will be speaking  on OSPO conference and on Open kubernetes and will mention ScanCode.io!
+
+
+Versioning scancode toolkit
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ * calver is not super useful. We are switching back to plain semver. We can start at 22.0.0
+ * Alexander suggested why not just 30.0.0 instead? This will separate it from calver and make a nice round basis for next semver compatible releases.
+
+================================================
 AboutCode meeting - 2021-09-06 - Online on Jitsi
 ================================================
 
