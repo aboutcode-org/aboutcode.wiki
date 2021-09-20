@@ -21,16 +21,56 @@ AboutCode meeting - 2021-09-20 - Online on Jitsi
 Agenda 
 ----------------------------
 
-* Presentation of the ONAP project
-* Debian license improvement campaign, possibly also on alpine
-
-
+* planning process
+* scancode TK format changes
+* ONAP presentation
+* license scanning campaign (Debian and Alpine)
 
 Participating
 ----------------------------
 
 - @aalexanderr
 - @pombredanne
+- @kopasiak
+- @AyanSinhaMahapatra
+
+
+scancode improvement
+--------------------
+
+@pombredanne:
+
+- Would recognize package manifests
+- multiple manifests contribute to making a package
+
+
+ONAP Presentation
+------------------
+
+@kopasiak:
+
+- ONAP is a comprehensive platform for management and automation of network and telco services for easy scaling and monitoring
+
+See https://docs.onap.org/en/latest/guides/onap-developer/architecture/onap-architecture.html#onap-architecture for more docs.
+
+- License compliance is important to ONAP 
+- Virtual CPE
+
+
+license scanning campaign 
+--------------------------
+
+@kopasiak:
+
+- have some openstack infrastructure which can be used to scan packages
+- which versions to scan
+- an estimate would be needed before starting
+- whether CPU/RAM/DISK bound
+
+@pombredanne:
+
+- mostly CPU bound
+
 
 ================================================
 AboutCode meeting - 2021-09-13 - Online on Jitsi
