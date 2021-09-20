@@ -33,7 +33,17 @@ Participating
 - @pombredanne
 - @kopasiak
 - @AyanSinhaMahapatra
+- @tdruez
+- @Hritik14
+- @JonoYang
 
+
+planning process
+-----------------
+
+The idea would be to add a simple ROADMAP.rst to each repo. And ensure that
+each project gets its time in turns in the spotlight during the weekly call 
+so that we can review and update the roadmaps, focusing on one at a time.
 
 scancode improvement
 --------------------
@@ -42,7 +52,13 @@ scancode improvement
 
 - Would recognize package manifests
 - multiple manifests contribute to making a package
+- generally the plan is to decouple low level scan/detections that are tied to a file and/or positions within a file, and conflate several of these in a single reported value still keeping the details of the per-file and per lien matches. 
 
+For instance:
+
+ - multiple package manifests form one package and its files
+ - multiple license detections form one inferred license expression in a given file
+ - multiple copyright statements may refer to one copyright holder
 
 ONAP Presentation
 ------------------
@@ -53,8 +69,8 @@ ONAP Presentation
 
 See https://docs.onap.org/en/latest/guides/onap-developer/architecture/onap-architecture.html#onap-architecture for more docs.
 
-- License compliance is important to ONAP 
-- Virtual CPE
+- License compliance is important to ONAP. The project is deployed using 100's of container images, mostly using Alpine Linux.
+- Using ScanCode.io will help ensure that compliant and vetted images are used
 
 
 license scanning campaign 
@@ -63,13 +79,13 @@ license scanning campaign
 @kopasiak:
 
 - have some openstack infrastructure which can be used to scan packages
-- which versions to scan
-- an estimate would be needed before starting
+- for Alpine, which versions to scan?
+- an estimate of the machine resource needed would be needed before starting
 - whether CPU/RAM/DISK bound
 
 @pombredanne:
 
-- mostly CPU bound
+- scanning is mostly CPU bound
 
 
 ================================================
