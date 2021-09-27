@@ -13,6 +13,53 @@ Join us at https://meet.jit.si/AboutCode
 
 Here are the running meeting notes:
 
+==================================================
+AboutCode meeting - 2021-09-27 - Online on Jitsi
+==================================================
+
+Agenda 
+----------------------------
+
+* changes in package/package-manifests reporting
+* scancode TK output format documentation with diffs between versions
+
+Participating
+----------------------------
+
+- @AyanSinhaMahapatra
+- @JonoYang
+- @tdruez
+
+
+scancode TK output format documentation with diffs between versions
+-------------------------------------------------------------------
+
+@AyanSinhaMahapatra:
+
+Some documentation on how the scancode output data changes across versions is needed as there are upcoming changes 
+on both the package and license data struture. So it would be nice to have a collection of sample codebase to scan
+for, and perform diffs with sphinx and hosted, in order for adopters to make sense of the changes easily. So is there
+some thing we can use, scanning which would cover/show most scancode features in the data.
+
+changes in package/package-manifests reporting
+----------------------------------------------
+
+@AyanSinhaMahapatra:
+
+Working on reporting package instances at top-level with data from possibly multiple package manifests and
+with the files present under that package. 
+Design Doc at: https://docs.google.com/document/d/1cHAxXZ_VxwEDxRF4BcOXTSSjGp3-_tYLVxXTx2X8oC4/edit?usp=sharing
+
+@JonoYang:
+
+It would be useful to have:
+
+- npm manifests and node_modules directories
+- different python manifests in a same directory
+
+to check these features of having package instances and one instance being created from multiple package manifests data. 
+These should also be there in the samples part to effectively document and show diffs.
+
 
 ==================================================
 AboutCode meeting - 2021-09-20 - Online on Jitsi
