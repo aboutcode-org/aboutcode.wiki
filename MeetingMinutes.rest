@@ -14,6 +14,90 @@ Join us at https://meet.jit.si/AboutCode
 Here are the running meeting notes:
 
 ==================================================
+AboutCode meeting - 2021-10-04 - Online on Jitsi
+==================================================
+
+Agenda 
+-------------------------------
+
+- Hacktoberfest: from @Hritik
+- ScanCode.io homepage content
+- Package URL for RPM and debs.
+- FetchCode pending PRs
+- ScanCode.io Keycloak PR
+- Recent events presentations
+
+
+
+Participants:
+--------------
+
+- Jono @JonoYang
+- Tom @tdruez
+- Philippe @pombredanne
+- Tushar @TG1999
+- Alexander @aalexanderr
+- Ayan @AyanSinhaMahapatra
+
+
+
+Hacktoberfest:
+----------------
+
+- need just to tag issues with Hacktoberfest for beginners 
+- Tushar will look into and sync Hritik and report back
+
+
+ScanCode.io homepage content. 
+----------------------------------
+
+- Philippe to work on draft content
+
+Package URL 
+-----------------------
+
+- https://github.com/package-url/packageurl-python/issues/62
+- could be a great hacktoberfest and there could some minimal sponsoring available too
+- Package URL for RPM and debs.
+
+
+FetchCode pending PRs
+-----------------------
+
+- https://github.com/nexB/fetchcode/pull/71 : ready to merge and merged
+- https://github.com/nexB/fetchcode/pull/70
+- https://github.com/nexB/fetchcode/pull/54 
+- https://github.com/nexB/fetchcode/pull/56
+
+Using CLI tools like wget or curl vs. the standard library needs to be discussed in a ticket.
+See https://github.com/nexB/fetchcode/issues/72
+
+This may be useful or needed for large files with multipart data.
+
+
+ScanCode.io Keycloak PR
+-------------------------
+
+Alexander is trying to deploy SCIO on a public cloud and want it to gate by some login through of using openid connect: now with GH, and later using LF as an identify provider.
+
+Auth should be mostly configuration and not for only one specific auth server.
+
+
+Recent events presentations
+-----------------------------------
+
+At the LF OSS Summit, we had two presentations that talked of ScanCode.io:
+
+- Alexander and Krzysztof: https://osselc21.sched.com/event/lAR7/virtual-emerging-automated-license-compliance-for-containers-alexander-mazuruk-krzysztof-opasiak-samsung-rd-institute-poland?iframe=no
+
+- Philippe: https://osselc21.sched.com/event/lAMB/virtual-software-composition-analysis-with-free-tools-philippe-ombredanne-aboutcodeorg-and-nexb-inc?iframe=no
+
+Alexander  and Krzysztof will also present to the Open Networking Edge + Kubernetes on October 11th: https://events.linuxfoundation.org/open-networking-edge-summit-north-america/program/schedule/
+
+
+
+
+==================================================
 AboutCode meeting - 2021-09-27 - Online on Jitsi
 ==================================================
 
