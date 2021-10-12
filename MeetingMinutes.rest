@@ -2,16 +2,112 @@ We meet online on Mondays at 15:00 UTC as a reference.
 
 See https://www.timeanddate.com/worldclock/meetingdetails.html?year=2021&month=8&day=29&hour=15&min=0&sec=0&p1=48&p2=224&p3=176&p4=201&p5=102&p6=179&p7=262&p8=235
 
-This is for now:
+This is for now at this time.
 
-- 17:00 CEST e.g. Europe,
 - 8:00AM PST e.g. California
+- 11:00AM EST e.g. New-York
+- 17:00 CEST e.g. Europe
 - 20:30 IST, e.g. India
 
 Join us at https://meet.jit.si/AboutCode
 
 
 Here are the running meeting notes:
+
+==================================================
+AboutCode meeting - 2021-10-04 - Online on Jitsi
+==================================================
+
+Agenda 
+-------------------------------
+
+- Summarization and data aggregation: should it be in SCTK vs. SCIO. Or can we use a VirtualCodebase and SCTK plugins across the board?
+- Drop Python 3.6 and Ubuntu 16 support
+- How to deal with optimized build of Docker images such that lower layers are not rebuilt with each code changes. We need a ticket for this
+- project statuses
+- hacktoberfest
+- we said we would put one project on deck for planning discussion each week... which one this week?: VulnerableCode
+
+
+Participants:
+--------------
+
+- Jono @JonoYang
+- Tom @tdruez
+- Philippe @pombredanne
+- Tushar @TG1999
+- Ayan @AyanSinhaMahapatra
+- Hritik @Hritik14 
+- Avishrant @AvishrantsSh
+
+
+Sumarization and data aggregation
+---------------------------------------
+
+- Should it be in SCTK vs. SCIO? Or can we use a VirtualCodebase and SCTK plugins across the board?
+- The VirtualCodebase can be useful to walk a filesystem tree in a specific tree order
+- Is it worth keeping consolidation SCTK plugins in SCTK? the Codebase model is not great when there is no DB.
+- in particular the package pipeline in SCIO would need such features
+
+There was no conclusion yet from the discussion, and ideally we would like to to keep summry functions in both.
+But the programming model for data aggregation in SCTK is really problematic.
+For instance to find a file or directory resource that has a certain attribute in a VirtualCodebase, the whole codebase needs to be walked and all resources of the codebase checked. Basically we are badly missing the ability to do queries, something that a DB is failrly good at. 
+
+So unless we can find a clean way to get the code working cleanly in both cases, we may deprecate aggregation in SCTK and update its migrated code in SCIO to leverage the DB. 
+
+Note, that the issue is not so much the performance (which is poor in SCTK for these features) but rather the programming model that is really painful.
+
+
+Drop Python 3.6 and Ubuntu 16 support
+-------------------------------------------- 
+
+- Eveyone is A-OK to drop support 3.6 which is EOL by the end of the year
+- We will adopt likely 3.8 as a minimum version number, which is the mininum version that Django will move to too.
+- Ubuntu 16 is being dropped from Azure and has long been out of maintenance. SCTK and SCIO are now on Ubuntu 20 for core tests, and other Ubuntu 18 and other OS for smoke tests 
+- We will use Ubuntu 20 or Debian buster as needed as a base OS for core tests.
+
+How to deal with optimized build of Docker images?
+------------------------------------------------------
+
+-... such that lower layers are not rebuilt with each code changes. 
+- for now the way we build most docker images where we first copy a project then install it creates a layer for dependencies that is rebuilt each time the core code changes. In development this means constant rebuilds of everything
+- we want smaller images, faster builds and a way to publish pre-built Docker images 
+
+We need a ticket for this: Tom to create this in SCIO
+
+Project updates
+--------------------
+
+- VulnerableCode : 
+  - Hritik: working on refactoring of with improvers
+  - Hritik: how to share data efficiently decentralized: bit-torrent?
+  - Philippe: still working on deployment
+  - TODO: add Azure pipelines to CI for tests
+
+- ScanCode TK:
+  - Ayan: one PR merged on changing output structure, working to use one class for each package manifest, rather than one for each package manifest 
+  - Ayan: new reference scans diff and doc for SCTK https://github.com/nexB/scancode-toolkit-reference-scans
+
+- ScanCode.io: 
+  - Jono: https://github.com/nexB/scancode.io-reference-scans needs some update.
+  - Tom: released a new version with the latest TK. Drop Celery for RQ which is better at managing tasks.
+
+-ExtractCode:
+  - Philippe: Bugs and fixes require a new release
+
+- FetchCode:
+  - Pending PR such https://github.com/nexB/fetchcode/pull/70 ... which file need special attention. Todo ask Alexander to setup some live review time or to help focus the review on the specific parts that need attention.
+
+- Package URL:
+  - Lots of PR merged and chatter around OCI images and if a purl is a location or not.
+
+hacktoberfest
+---------------
+
+- already 10 days in, so we need to start fast or it will be too late 
+- Hritik: project board created in VC. other projects that want to participate should join there
+- Ayan: Repos, issues and PR need to be tagged accordingly.
+
 
 ==================================================
 AboutCode meeting - 2021-10-04 - Online on Jitsi
