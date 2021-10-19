@@ -15,7 +15,55 @@ Join us at https://meet.jit.si/AboutCode
 Here are the running meeting notes:
 
 ==================================================
-AboutCode meeting - 2021-10-04 - Online on Jitsi
+AboutCode meeting - 2021-10-18 - Online on Jitsi
+==================================================
+
+Agenda 
+-------------------------------
+
+
+- Philippe: new WIP spec for version ranges nottaion
+- Tushar: PR to add Black to purl Python library needs review
+
+
+Participants:
+--------------
+
+- Jono @JonoYang
+- Tom @tdruez
+- Philippe @pombredanne
+- Tushar @TG1999
+- Hritik @Hritik14 
+
+
+
+New version range spec draft
+---------------------------------
+
+This "vers" spec draft is at 
+https://github.com/nexB/univers/blob/386eb32468c75ecac25ec872ea004b3257962946/VERSION-RANGE-SPEC.rst
+This will be moved to its own proper PR and is to address specific needs in purl and VulnerableCode.
+See:
+- https://github.com/package-url/purl-spec/issues/66
+- https://github.com/package-url/purl-spec/issues/84
+- https://github.com/package-url/purl-spec/pull/93
+- https://github.com/nexB/vulnerablecode/issues/119
+- https://github.com/nexB/vulnerablecode/issues/140
+
+univers is the implementation done in //
+
+
+package-url usage of pre-commit
+--------------------
+
+https://github.com/package-url/packageurl-python/pull/64 has been submitted by @aditirao7 to add Balck style to the purl python library and consider using pre-commit.
+
+We discussed using pre-commit CI to automatically push fixes to the PR branches.
+None present liked this, so we would instead likely use pre-commit with local git hooks instead and have failures in the CI if code style it not correct. Tushar @TG1999 and Hritik @Hritik14 will help set this up.
+
+
+==================================================
+AboutCode meeting - 2021-10-11 - Online on Jitsi
 ==================================================
 
 Agenda 
@@ -92,7 +140,7 @@ Project updates
   - Jono: https://github.com/nexB/scancode.io-reference-scans needs some update.
   - Tom: released a new version with the latest TK. Drop Celery for RQ which is better at managing tasks.
 
--ExtractCode:
+- ExtractCode:
   - Philippe: Bugs and fixes require a new release
 
 - FetchCode:
