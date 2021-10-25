@@ -18,14 +18,6 @@ Here are the running meeting notes:
 AboutCode meeting - 2021-10-25 - Online on Jitsi
 ==================================================
 
-Agenda 
--------------------------------
-
-
-- Philippe: new WIP spec for version ranges nottaion
-- Tushar: PR to add Black to purl Python library needs review
-
-
 Participants:
 --------------
 
