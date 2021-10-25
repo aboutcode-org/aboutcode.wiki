@@ -15,6 +15,59 @@ Join us at https://meet.jit.si/AboutCode
 Here are the running meeting notes:
 
 ==================================================
+AboutCode meeting - 2021-10-25 - Online on Jitsi
+==================================================
+
+Agenda 
+-------------------------------
+
+
+- Philippe: new WIP spec for version ranges nottaion
+- Tushar: PR to add Black to purl Python library needs review
+
+
+Participants:
+--------------
+
+- Ayan @AyanSinhaMahapatra
+- Ishu @ishukhr
+- Jono @JonoYang
+- Philippe @pombredanne
+- Tushar @TG1999
+- Hritik @Hritik14 
+
+Others
+------
+
+Problems with pip installation
+------------------------------
+
+Ayan: There has been a PR from @balakrishna-mukundaraj, https://github.com/nexB/scancode-toolkit/pull/2546 and 
+there have been some installation failures there with version mismatch. Phillipe could you check this out?
+
+Phillipe: There has been some problems since we switched to version constraints from having pinned requirements, and this needs to be inspected.
+
+Universe/Vulnerablecode
+-----------------------
+
+Hritik: On separating import and improve operations and revisit time travel.
+
+PURL Logo
+---------
+
+There have been a conversation in packageurl gitter about having a logo with initial suggestion from @iamwillbar.
+
+Tushar: Should an issue be added for this and should that be in packageurl-spec or packageurl-python?
+Ayan: It should be packageurl-spec as that is the main PURL repo, other repos are just tool implementations in different language.
+Phillipe: Yes, please add an issue.
+
+Other
+-----
+
+- Tushar: Adding Black pre-commit hooks to packageurl-python, waiting for PR from @aditirao7 on that
+
+
+==================================================
 AboutCode meeting - 2021-10-18 - Online on Jitsi
 ==================================================
 
