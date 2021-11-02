@@ -15,6 +15,50 @@ Join us at https://meet.jit.si/AboutCode
 Here are the running meeting notes:
 
 ==================================================
+AboutCode meeting - 2021-11-01 - Online on Jitsi
+==================================================
+
+Participants:
+--------------
+
+- Ayan @AyanSinhaMahapatra
+- Jono @JonoYang
+- Philippe @pombredanne
+
+Agenda
+------
+
+scancode TK: package files
+
+package files
+-------------
+
+Ayan:
+
+- Replacing ecosystem specific package classes to PackageManifest classes, one for each package manifest type, so one/more PackageManifest
+  classes would be present for each package ecosystem, and there would be standard functions for package manifest detection and creating
+  PackageManifest objects from manifest files, which would be overriden for each specific manifest type. This is WIP now, see
+  https://github.com/nexB/scancode-toolkit/tree/2098-top-level-packages
+
+- Next would be adding PackageInstance objects, which are created out of one/multiple package manifests, and the files associeated with
+  the package instance. Every package ecosystem would have a PackageInstance class, which would override and implement functions to find all
+  other package manifests for a instance, given one manifest, and to get all the files for that package instance.
+
+- functions related to package root are not touched, but this would be deprecated, and as this top level list of package instances is really
+  package consolidation, the existing package consolidation has to be looked at after this.
+
+Jono:
+
+- Package roots are important in most cases as it can get all the package resources, and we there should be a way to keep doing this
+
+Phillipe:
+
+- There exists no package root in a lot of specific package ecosystem cases, and what we need is to be able to get all the resources
+  associated with a particular package instance and being able to tag them as a part of that package instance. The upcoming changes are
+  in that direction. 
+
+
+==================================================
 AboutCode meeting - 2021-10-25 - Online on Jitsi
 ==================================================
 
