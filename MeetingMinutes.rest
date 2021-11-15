@@ -14,6 +14,27 @@ Join us at https://meet.jit.si/AboutCode
 
 Here are the running meeting notes:
 
+================================================
+AboutCode meeting - 2021-11-08 - Online on Jitsi
+================================================
+
+Participants:
+-------------
+
+- Ayan @AyanSinhaMahapatra
+- Tushar
+- Jono @JonoYang
+- Philippe @pombredanne
+
+Agenda
+------
+
+- univers update
+- Go port of scancode-toolkit sponsored by interested parties
+  - Initial reactions seem tepid: this is a big undertaking, which is not helped by an unfamiliarity with Go. We would also have to maintain two separate codebases.
+- PackageManifest implementation/update by Ayan in scancode-toolkit
+
+
 ==================================================
 AboutCode meeting - 2021-11-01 - Online on Jitsi
 ==================================================
