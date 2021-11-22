@@ -15,6 +15,52 @@ Join us at https://meet.jit.si/AboutCode
 Here are the running meeting notes:
 
 ================================================
+AboutCode meeting - 2021-11-22 - Online on Jitsi
+================================================
+
+Participants:
+-------------
+
+- Ayan @AyanSinhaMahapatra
+- Harsh @harshagrawal523 
+- Hritik @Hritik14
+- Tushar @TG1999
+- Philippe @pombredanne
+
+Agenda
+------
+
+- scancode-toolkit update
+
+
+Scancode-Toolkit update
+-----------------------
+
+Phillipe:
+
+- New PR with a lot of new license detection rules https://github.com/nexB/scancode-toolkit/pull/2765
+- New WIP PR by folks from softsense https://github.com/softsense/scancode-toolkit/pull/1 and https://github.com/softsense/scancode-toolkit/pull/2. This adds keywords to rules which should be present in matches or they will be dropped, making sure key words are present in matches. For example: GPL should be present in the match for a successful match to a GPL rule with the GPL word in it. This would potentially get rid of a lot of false positives from the matches.
+
+Ayan:
+
+- Changing the Package classes to the new PackageManifest classes https://github.com/nexB/scancode-toolkit/pull/2748
+- Looking into PackageDatabase classes for system package manifests
+- Would be working on PackageInstances and their creation next.
+
+Univers
+-------
+
+Phillipe:
+
+- Work on Univers spec which could eventually be moved to PackageURL on a common version range syntax for all versioning schemes
+
+Fetchcode
+---------
+
+Tushar: Waiting from the ONAP people on the PR.
+
+
+================================================
 AboutCode meeting - 2021-11-08 - Online on Jitsi
 ================================================
 
