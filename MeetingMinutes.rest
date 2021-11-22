@@ -59,6 +59,16 @@ Fetchcode
 
 Tushar: Waiting from the ONAP people on the PR.
 
+Contribution
+------------
+
+Phillipe answering Harsh:
+
+- First make sure you're interested in our projects
+- Read through https://aboutcode.readthedocs.io/en/latest/contributing.html for a start
+- Look into the projects which interest you the most
+- Starting with a beginners issue and trying to solve it would make the most sense
+- PRs for small doc typos are not useful at all. 
 
 ================================================
 AboutCode meeting - 2021-11-08 - Online on Jitsi
