@@ -15,6 +15,48 @@ Join us at https://meet.jit.si/AboutCode
 Here are the running meeting notes:
 
 ================================================
+AboutCode meeting - 2021-11-29 - Online on Jitsi
+================================================
+
+Participants:
+-------------
+
+- Jono @JonoYang
+- Harsh @harshagrawal523 
+- Hritik @Hritik14
+- Tushar @TG1999
+- Philippe @pombredanne
+
+Agenda
+------
+
+- status update
+- question wrt. GSoC: we will participate? which projects?
+
+
+Discussions
+-------------
+
+Philippe: reviewing PR on SCTK:
+
+- PR: new key phrases in licenses 
+- PR: from Ayan on package files
+
+Other discussions:
+
+- vulncode-db is shutting down. May be we can take over? we will need to collect the data asap before it goes dark
+- There are two new implementations of purl: one in Ruby and one in Swift made by a GitHub contributor 
+
+- next year GSoC:
+
+  - which projects will we have?... TODO: we to create and update the list of projects.
+
+- FOSDEM:
+
+  - accepted as a devroom for Software Composition And Dependencies Management
+
+
+================================================
 AboutCode meeting - 2021-11-22 - Online on Jitsi
 ================================================
 
