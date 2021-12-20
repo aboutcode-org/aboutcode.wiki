@@ -15,6 +15,74 @@ Join us at https://meet.jit.si/AboutCode
 Here are the running meeting notes:
 
 ================================================
+AboutCode meeting - 2021-12-13 - Online on Jitsi
+================================================
+
+Participants:
+
+- Ayan
+- Tom
+- Jono
+- Tushar
+- Philippe
+
+Agenda:
+
+- Misc. project updates
+- Scancode.io and scancode toolkit codebase and resource roots
+- FAQ, QA session community for aspiring contributors
+- Workbench problem issue with SCTK
+
+
+Discussions:
+
+- Misc. project updates
+   SCTK
+   VC
+   SCIO
+   Univers version control lib
+
+- Scancode.io and scancode toolkit codebase and resource roots
+
+  How to reuse SCTK codebase navigation in SCIO? Pending PR, needs discussion
+
+- FAQ, QA session community for aspiring contributors
+
+  We have a lot of questions. How to get started?
+  Have good 1st issue is useful
+  We can try it once in early January. promotion of the event is TBD
+  LinkedIn, Twitter, some ....
+
+- Workbench problem issue with SCTK
+  Seems quite manageable. is candicate for good first issue.
+
+================================================
+AboutCode meeting - 2021-12-06 - Online on Jitsi
+================================================
+
+Participants:
+
+- Ayan
+- Tom
+- Jono
+- Tushar
+- Philippe
+- Hritik
+
+Topics:
+
+- Status
+- FetchCode
+- ScanCode Workbench failng on latest SCTK: Ayan volunteered to look into this
+- VulnerableCode DB
+
+
+
+
+
+
+
+================================================
 AboutCode meeting - 2021-11-29 - Online on Jitsi
 ================================================
 
