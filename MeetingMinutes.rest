@@ -15,6 +15,49 @@ Join us at https://meet.jit.si/AboutCode
 Here are the running meeting notes:
 
 ================================================
+AboutCode meeting - 2022-01-03 - Online on Jitsi
+================================================
+
+Participants:
+
+- Ayan @AyanSinhaMahapatra
+- Philippe @pombreadanne
+- Tushar @TG1999
+
+Agenda:
+
+- new scancode release
+- scancode workbench
+- new gsoc page
+
+Discussion:
+
+Phillipe:
+
+- New scancode release on the way, with updated license detection. Previously a couple thousand false positive rules were added for
+  license lists commonly seen, but they are being deleted and instead a filter is added which filters the matches. If there's a lot
+  of different licenses detected on consecutive lines, it would be a license list and would be removed from the license matches. Other
+  updates are key phrases can now be defined in rules and support for cyclonedx output. The package manifest PR is also getting merged,
+  which introduces package manifest classes for all manifests.
+
+Tushar:
+
+- There has been a issue reported in the gitter discuss channel for scancode-workbench, is this the same issue reported before?
+
+Ayan:
+
+- The repost is for scancode workbench develop branch and said the issues weren't present in the releases, so likely a new issue.
+
+Phillipe:
+
+- Should open a new ticket for that.
+
+Tushar:
+
+- We added a new page for GSoC 2022 Ideas: https://github.com/nexB/aboutcode/wiki/GSOC-2022
+
+
+================================================
 AboutCode meeting - 2021-12-13 - Online on Jitsi
 ================================================
 
