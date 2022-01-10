@@ -15,6 +15,95 @@ Join us at https://meet.jit.si/AboutCode
 Here are the running meeting notes:
 
 ================================================
+AboutCode meeting - 2022-01-10 - Online on Jitsi
+================================================
+
+Participants:
+
+- Ayan @AyanSinhaMahapatra
+- Hritik @Hritik14
+- Philippe @pombreadanne
+- Tushar @TG1999
+
+Agenda:
+
+- unknown licenses in scancode
+- dparse security issue
+- univers issue 
+- planning on aboutcode: scancode/package
+- planning on aboutcode: vulnerablecode
+- organizing: function/package 
+
+Discussion:
+
+- Phillipe:
+
+Unknown license detection done by akansha has finally been merged after some improvements, it works great now. After the usual
+license match generation, if there are parts of legalese text that is not matched or weakly matched, we run unknown license
+detection with a ngram index built from all the license text and then we filter and refine those matches and add them to the
+License Matches. 
+
+Also working on a CVE vulneribility on dparse which is a scancode dependency that I maintained, got in touch with folks from
+GitHub dependabot, and they disclosed information about it.
+
+- Hritik:
+
+There's an issue reported: https://github.com/nexB/univers/issues/20, where there's a failure to parse version ranges because
+it isn't hashable.
+
+- Phillipe:
+
+Yes we should have made the constraints a tuple attribute in attrs and then used a converter convert list to tuple. Opens
+https://github.com/nexB/univers/pull/21 with the correction.
+
+- Ayan:
+
+Shares https://docs.google.com/document/d/1cHAxXZ_VxwEDxRF4BcOXTSSjGp3-_tYLVxXTx2X8oC4/edit?usp=sharing, the Package design doc.
+Here in the example, we have a simple case of two python manifests a setup.py and a requirements.txt, under the same filepath, so here
+we could just take the files under that filepath, but in cases where the manifest might be not in the same filepath, we could take the
+files under that path and have them collected.
+
+Phillipe:
+
+Yes, here a setup.py is a manifest which is sually at project root, but the same can't be said for requirements file, so files for a package
+could be manifest specific, and is a function of the manifest class itself. But it could be also done for a package instance, where all it's
+package manifests that it is made out of, their functions are used for getting package files, and then there is an aggregation. Also this
+can't be on the fly, it has to be after a package instance is created out of package manifests.
+
+Asks about planning in scancode/scancode.io, vulnerablecode and other projects to everyone.
+
+Ayan:
+
+We have a lot of code about packages in a lot of places, we have package manifest parsing and other ecosystem specific functions
+in scancode, then we have some in fetchcode, some code for mining/matching and some code for fetching data by network calls, these
+are all seperated in different places and there should be some efforts towards the unification of these package code, maybe put
+all things that require network access/download as scancode.io pipelines, and rest core functionality in scancode toolkit, as
+discussed in planning before.
+
+Hritik:
+
+The work on univers and supporting version ranges has to be completed and there's importers and now improvers concept in
+vulnerablecode, and shivam worked on timetravel type improvers for the data, and also there was some ideas on using NLP
+to improve data from text sources these could be looked into.
+
+Phillipe:
+
+There's also some planning to be done in function vs packages, where there are a lot of smaller packages
+like debian inspector, rpm inspector and then smaller package specific functions could be in package inspector, there
+are other specific packages like fetchcode, then there are repos like univers which implement one function which is a
+dependency to all the packages which use version ranges, have to think more on which could be better.
+
+Also, there's a question if scancode could get more data from network calls and aggregate more data from lockfiles or such,
+and would be an optional flag, and only keep tasks which are resource and compute heavy like downoading and scanning to scancode.io,
+and have all the code related to aggregating and getting data over network calls in scancode itself, and in scancode.io pipelines,
+import from scancode itself.
+
+(The entire conversation was more of a discussion, opinions were asked and aggregated, this doesn't reflect all that, just what was
+discussed).
+
+
+
+================================================
 AboutCode meeting - 2022-01-03 - Online on Jitsi
 ================================================
 
