@@ -14,8 +14,53 @@ Join us at https://meet.jit.si/AboutCode
 
 Here are the running meeting notes:
 
+
+
 ================================================
-AboutCode meeting - 2022-01-10 - Online on Jitsi
+AboutCode meeting - 2022-01-24 - Online on Jitsi
+================================================
+
+Participants:
+
+- Ayan @AyanSinhaMahapatra
+- Hritik @Hritik14
+- jono @jyang
+- Philippe @pombreadanne
+- Tushar @TG1999
+- Karun Vaishnav
+
+Agenda:
+
+- GSoC introductory session
+- scancode release 
+- vulnerablecode updates
+- scancode-toolkit and scancode.io directions
+
+Discussion:
+
+- Phillipe: Will work on the univers release. Btw, one problamatic thing there is stars in version numbers, whatever highest number which could be there, pypi also has a star versioned range but defined differently, as star is a string pattern in the case. We have to cope with that. Now in univers we error out if we don't support the cases, explicitly why it doesn't support.
+
+- Hritik: Vulnerablecode, porting improvers to the new model. Have to do a lot as there are a lot of open issues also which need attention, a lot of technical debt. Example: Importer still used importer yeilder, should be like improvers where we have list of explixit classes. We could provide data dumps.
+
+- Phillipe: We should evaluate the amount of work here, because a lot of data is not usable and fully useful, and how can we in the direction of something more useful. Very hard to get where we get the data from. Any order that could be thought of for the importers? 
+
+- Hritik: Could look at data sources which are more important, or have more volume of data and used more first.
+
+- Phillipe: New data sources could be interesting to look at and  write importers for. Also interesting is we don't track the licensing of the data source which is okay for now. if we don't log when we import operations, which importers are importing when, if we don't know this vulnerability was imported using this process, we wouldn't be able to instill confidence and track and look into issues at scale. One could be an import log, like of a web server, logs creation of records, errors, time of running. 
+
+- Hritik: We could redirect the debug log to a file instead of a database maybe?
+
+- Phillipe: We need to be able to go back to the errors and that would be more actionable. The per record basis logs on the vurnaribility/importers/improvers and on the package relations. Useful to do it sooner than later and this can be done in parallal and could be done in a seperate thread. But definately a lesser priority.
+
+- Waiting for google to announce the program, we would organize a session after that, likely one or two where we will present the projects which we are considering.
+
+- Phillipe: scancode-toolkit side we need to make sure that we report correctly packages, package dependencies and package like datas. DLLs/Kernel modules a package? probably not. Is an executable that has metadata. It is misleading to call it package. All these would be package level data. Also finishing the work on which files are part of a package instance. Everything thast detects, collecting packages, dependencies, collecting package instances is all scancode-tookit. We'll have scancode.io store dependencies, package instances. It already does take package files data, but there isn't much data that scancode returns correctly which needs to be improved. Given a pURL: 1. we need to fetch registry information 2. we need to fetch the packages for the corresponding (could be multiple things liek various wheels in pypi, jars, poms in maven) We need to put all this together and it needs to be used in two contexts 1. fetchcode, live scan, 2. More common, but in scancode where as part of a larger complex scan we want to fetch metadata where we want to enrich/compare metadata, fetch metadata, sourcees and scan them for more enriched data. 
+
+- Another direction is everything around simplifying and reporting less data, like in scancode we report line level and technical details which are useful if you want to dive into details. So we need to seperate two things: 1. detections with their technical details like line details and other technical things 2. actual data from detections (like just the license expression, as opposed to the whole matches with details). Also have primary things also, as opposed to details. Also could be a primary package, keep the secondary but not report as default. 
+
+
+================================================
+AboutCode meeting - 2022-01-17 - Online on Jitsi
 ================================================
 
 Participants:
