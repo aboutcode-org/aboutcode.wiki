@@ -22,6 +22,38 @@ Participants:
 
 - Ayan @AyanSinhaMahapatra
 - Hritik @Hritik14
+- Jono @jyang
+- Philippe @pombreadanne
+- Tushar @TG1999
+- Utkarsh
+- Aditya
+
+Agenda:
+
+- starting path scancode.io
+- packages vs dependencies
+- GSoC introductory session
+- scancode release 
+- vulnerablecode updates
+
+Discussion:
+
+- Phillipe: Working on a new scancode release, fixing vulnerabilities in lxml and dparse. Will release a smaller point release if the actual release process takes more time. Will also support python versions 3.10 and drop support for 3.6 in the newer releases potentially.
+
+- Phillipe and Tushar: Need for a GSoC introductory session, after discussion it was decided that it could be after the dates announcement for GSoC.
+
+- Phillipe: Need to report dependencies seperately from packages, as they are really seperate, for example a repository could be a project and not a package and still could have a dependencies file. Also in dependencies there's need for seperate processing for fetching package data.
+
+
+
+================================================
+AboutCode meeting - 2022-01-10 - Online on Jitsi
+================================================
+
+Participants:
+
+- Ayan @AyanSinhaMahapatra
+- Hritik @Hritik14
 - Philippe @pombreadanne
 - Tushar @TG1999
 
