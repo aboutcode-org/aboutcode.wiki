@@ -15,6 +15,60 @@ Join us at https://meet.jit.si/AboutCode
 Here are the running meeting notes:
 
 
+================================================
+AboutCode meeting - 2022-01-31 - Online on Jitsi
+================================================
+
+Participants:
+
+- Aditya
+- Ayan @AyanSinhaMahapatra
+- Hritik @Hritik14
+- jono @jyang
+- Philippe @pombreadanne
+- Purna Chandra Mansingh
+- Sanket
+- Tushar @TG1999
+- Karan Vaishnav
+
+Agenda:
+
+- project ideas for upcoming gsoc
+- scancode release
+- vulnerablecode priorities
+- scancode-toolkit and scancode.io directions
+- Software Heritage client PR, coding conventions
+
+Discussion:
+
+- It's best to use imperative style for function naming (and commits). We name the function after what is returned,
+  and also have that documented in the docstring. We can give a hint of what it does, but better put it in code as comments
+  or by making the code more readable. Look at other projects for style guides, how the code makes sense.
+  We have to understand that code is written once, but read hundreds on times, so code should be self explanatory and
+  have good docs.
+
+- We were not returning the correct set of packages (and versions) with vulnerabilities, and reposting both false negatives
+  and false positives and in some cases skipping. Major changes were introduced to rectify these and an user complained at
+  https://github.com/nexB/vulnerablecode/issues/597. Now all the importers are disabled except one, as they need to be ported
+  to the new model. After this update previous data has to be dropped completely, as the data is wrong, and we can't figure how
+  We had moved away from two branches (main and develop) and to a develop branch with tags. 
+
+- We need to put together the project ideas list for GSoC this week, some discussed ideas were:
+
+ - Update the importers in vulnerablecode (also good introductory issues as small and very clearly verified outcome)
+ - copyright detection quality: rules (have very large dataset and review manually)
+ - copyright detection speed: regex is slow uses fsms and fs-automatons (could be something that be improved)
+ - scancode workbench update and support
+ - scancode-toolkit API docs
+ - scancode.io new views for more data visualization and details
+ - scancode workbench port to python-electron
+ - list of updates needed on package ecosystems
+
+- Scancode release upcoming, some of the problems are supporting different versions of macOS, and having wheels built for
+  different python versions, OSs and others. Tools to help with that: https://github.com/pypa/cibuildwheel/, also see
+  https://github.com/pypa/cibuildwheel/discussions/1007 and https://github.com/pypa/cibuildwheel/discussions/1006
+  On intbitset, an alternative is https://github.com/RoaringBitmap/RoaringBitmap.
+ 
 
 ================================================
 AboutCode meeting - 2022-01-24 - Online on Jitsi
