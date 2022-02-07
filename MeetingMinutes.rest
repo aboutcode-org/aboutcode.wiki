@@ -14,6 +14,37 @@ Join us at https://meet.jit.si/AboutCode
 
 Here are the running meeting notes:
 
+================================================
+AboutCode meeting - 2022-01-31 - Online on Jitsi
+================================================
+
+Participants:
+
+- Ayan @AyanSinhaMahapatra
+- Hritik @Hritik14
+- Philippe @pombreadanne
+- Purna Chandra Mansingh
+- Karan Vaishnav
+- Keshav Space @keshav-space
+
+Agenda:
+
+- vulnerablecode priorities
+- project ideas for upcoming gsoc
+- fossdem
+- scancode packaging
+- mocking in tests
+
+Discussion:
+
+- openssl importers migrate to new, versions are there and explicit, not range. We could also document this process of migration on importers, this could be used and could help. Rebase and merge whenever necessary as the code is changing a lot.
+- There's also openssh vulneribilities datasource, we should also import from there.
+
+- FOSSDEM happened this weekend remotely, in which Phillipe co organized the Software composition and dependency management devroom dev room, and there was a session from him on Package URL and version range. See https://fosdem.org/2022/schedule/event/package_url_and_version_range_spec/
+
+- Scancode has two ways of use, as an application which we download and run. It could also be used as a library from pypi where dependencies are fetched and installed. Problem with the first one and there was a lot of issues reported, these are all added for the next milestone. Now we're looking at https://cibuildwheel.readthedocs.io/en/stable/ which is building across all the combinations of OS, python versions and others. This could be a GSoC project also as there is more work to be done here.
+
+- Which importers should we start with? We are still lacking a bit on documentation on getting started with vulnerablecode. We should start with importers which has high volume data and good quality as well. Some are github, npm, nginx, osv, openssh, gitlab etc. See list at https://github.com/nexB/vulnerablecode/issues/597, this was updated to change the order. Whenever we have importers for one package, it should maybe be there in package URL spec. We need a new version range for openssl, it looks a lot like pypi.
 
 ================================================
 AboutCode meeting - 2022-01-31 - Online on Jitsi
