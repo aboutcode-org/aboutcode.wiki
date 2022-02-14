@@ -11,8 +11,65 @@ This is for now at these local times:
 
 Join us at https://meet.jit.si/AboutCode
 
-
 Here are the running meeting notes:
+
+================================================
+AboutCode meeting - 2022-01-31 - Online on Jitsi
+================================================
+
+Participants:
+
+- Abhishek
+- Aditya
+- Alexander
+- Aman Mawar
+- Avishrant
+- Ayan @AyanSinhaMahapatra
+- Hritik @Hritik14
+- Philippe @pombreadanne
+- Purna Chandra Mansingh
+- Jono @jyang
+- Karan Vaishnav
+- Keshav Space @keshav-space
+- Tushar Goel @TG1999
+
+Agenda:
+
+- vulnerablecode issue
+- univers for alpine
+- skeleton
+- azure CI
+- GSoC projects
+- ONAP scancode
+- fetchcode
+
+Discussion:
+
+- New version of packageurl-python released with support for generic URLs
+
+- Web application for a package evasluation, in a specific domain. (GSoC Idea)
+
+- Now, the model relationship is either package introduced/fixed vulneribility. We have both an attribute and a flag
+  which is a wart. Vulnerablecode call tomorrow, should be discussed (11 AM CET). 
+
+- Scancode.io running at scancode.onap.eu with https://github.com/nexB/scancode.io/pull/397.
+
+- version handling in gentoo handled by their tool, have to check where the bug is. If it needs to be fixed upstream,
+  we need to do that. Could be an alpine only wart.
+
+- Failing nix tests https://github.com/nexB/vulnerablecode/issues/617.
+
+- Not using same approach in CI. Azure, GitHub CLI, appveyor, Travis being used in vaious places.
+  Need to streamline and make that a part of the skeleton.
+
+- scancode.io deployment @ kubernates, where to host a shard, we could have it in the same repo, or in a seperate one.
+  See https://github.com/bitnami/charts
+
+- alpine APKBUILD, fetchcode work needs to be looked at.
+
+- Will be applying to GSoC this week, people asked about mentoring @GSoC. 
+
+- A Language server protocol using scancode as a backend, see https://microsoft.github.io/language-server-protocol/ (GSoC Idea)
 
 ================================================
 AboutCode meeting - 2022-01-31 - Online on Jitsi
