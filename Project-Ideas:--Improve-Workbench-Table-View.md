@@ -14,7 +14,9 @@ One user perspective on how the `Table View` could be improved:
 
 * Update the version of DataTables used by **SCWB**, which might include desirable features that are not provided by the DataTables version currently installed in **SCWB**.  This likely would also involve updating the versions of Electron and perhaps other packages used by **SCWB**.
 
-<br />
+
+***
+
 
   * **Level**
     * Intermediate
