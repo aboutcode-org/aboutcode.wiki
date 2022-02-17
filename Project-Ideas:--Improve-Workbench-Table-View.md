@@ -12,7 +12,7 @@ One user perspective on how the `Table View` could be improved:
 
 * Improve the `Table View` filters to filter by value rather than string/substring.  For example, if you want to filter the `License Expression` column to display records with a `gpl-2.0` license expression, you probably do not want the displayed data to include strings of which `gpl-2.0` is a substring, e.g., `gpl-2.0-plus` or `lgpl-2.0`.
 
-* Update the version of [DataTables](https://datatables.net/) used by **SCWB**, which might include desirable features that are not provided by the DataTables version currently installed in **SCWB**.  This likely would also involve updating the versions of Electron and perhaps other packages used by **SCWB**.
+* Update the version of [DataTables](https://datatables.net/) used by **SCWB**, which might include desirable features that are not provided by the DataTables version currently installed in **SCWB**.  This likely would also involve updating the versions of [Electron](https://www.electronjs.org/) and perhaps other packages used by **SCWB**.
 
 
 ***
