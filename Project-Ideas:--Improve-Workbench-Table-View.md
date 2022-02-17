@@ -23,14 +23,11 @@ One user perspective on how the `Table View` could be improved:
   * **Tech**
     * NodeJS + Electron + DataTables + SQLite + CSS
   * **URLS**
-    * https://github.com/nexB/scancode-workbench/issues/445 ("Extra Unnecessary Margins in Columns [Table View]")
-
-
-    * https://github.com/nexB/scancode-workbench/issues/423
-    * https://github.com/nexB/scancode-workbench/issues/422
-    * https://github.com/nexB/scancode-workbench/issues/410
-    * https://github.com/nexB/scancode-workbench/issues/386
-    * https://github.com/nexB/scancode-workbench/issues/381
-    * https://github.com/nexB/scancode-workbench/issues/273
+    * https://github.com/nexB/scancode-workbench/issues/445 (Extra Unnecessary Margins in Columns [Table View])
+    * https://github.com/nexB/scancode-workbench/issues/436 (Reset SCWB Column Names to match SCTK JSON names)
+    * https://github.com/nexB/scancode-workbench/issues/423 (Limit Table View search to selected columns)
+    * https://github.com/nexB/scancode-workbench/issues/422 (Some Table View filters seem to use substrings rather than values)
+    * https://github.com/nexB/scancode-workbench/issues/410 (Enable narrower display of Path column)
+    * https://github.com/nexB/scancode-workbench/issues/307 (Improve filter generation speed)
   * **Mentors** 
     * @johnmhoran https://github.com/johnmhoran
