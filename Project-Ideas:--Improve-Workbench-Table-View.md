@@ -23,11 +23,11 @@ One user perspective on how the `Table View` could be improved:
   * **Tech**
     * NodeJS + Electron + DataTables + SQLite + CSS
   * **URLS**
-    * https://github.com/nexB/scancode-workbench/issues/445 <br />(Extra Unnecessary Margins in Columns [Table View])
-    * https://github.com/nexB/scancode-workbench/issues/436 <br />(Reset SCWB Column Names to match SCTK JSON names)
-    * https://github.com/nexB/scancode-workbench/issues/423 <br />(Limit Table View search to selected columns)
-    * https://github.com/nexB/scancode-workbench/issues/422 <br />(Some Table View filters seem to use substrings rather than values)
-    * https://github.com/nexB/scancode-workbench/issues/410 <br />(Enable narrower display of Path column)
-    * https://github.com/nexB/scancode-workbench/issues/307 <br />(Improve filter generation speed)
+    * https://github.com/nexB/scancode-workbench/issues/445 <br />*(Extra Unnecessary Margins in Columns [Table View])*
+    * https://github.com/nexB/scancode-workbench/issues/436 <br />*(Reset SCWB Column Names to match SCTK JSON names)*
+    * https://github.com/nexB/scancode-workbench/issues/423 <br />*(Limit Table View search to selected columns)*
+    * https://github.com/nexB/scancode-workbench/issues/422 <br />*(Some Table View filters seem to use substrings rather than values)*
+    * https://github.com/nexB/scancode-workbench/issues/410 <br />*(Enable narrower display of Path column)*
+    * https://github.com/nexB/scancode-workbench/issues/307 <br />*(Improve filter generation speed)*
   * **Mentors** 
     * @johnmhoran https://github.com/johnmhoran
