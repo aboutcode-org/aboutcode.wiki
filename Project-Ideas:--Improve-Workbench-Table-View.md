@@ -7,7 +7,7 @@ The issue URLs listed below are merely examples of open issues that relate to th
 One user perspective on how the `Table View` could be improved:
 
 * Improve how the data is displayed in `Table View` columns so that:
-  * Each column displays *all* of the relevant data, i.e., if the path in the `Path` column is very long, the data needs to wrap inside the column cell.  This would enable a user to see all the data and to copy and paste easily when the need arises.
+  * Each column displays *all* of the relevant data, e.g., if the path in the `Path` column is very long, the data needs to wrap inside the column cell.  This would enable a user to see all the data and to copy and paste easily when the need arises.
   * Each column -- particularly the `Path` column -- has a maximum width and does not "push" the remaining columns so far to the right that they are out of view.
 
 * Improve the `Table View` filters to filter by value rather than string/substring.  For example, if you want to filter the `License Expression` column to display records with a `gpl-2.0` license expression, you probably do not want the displayed data to include strings of which `gpl-2.0` is a substring, e.g., `gpl-2.0-plus` or `lgpl-2.0`.
