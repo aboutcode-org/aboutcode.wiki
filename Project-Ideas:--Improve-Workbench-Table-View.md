@@ -23,6 +23,9 @@ One user perspective on how the `Table View` could be improved:
   * **Tech**
     * NodeJS + Electron + DataTables + SQLite + CSS
   * **URLS**
+    * https://github.com/nexB/scancode-workbench/issues/445 (`Extra Unnecessary Margins in Columns [Table View]`)
+
+
     * https://github.com/nexB/scancode-workbench/issues/423
     * https://github.com/nexB/scancode-workbench/issues/422
     * https://github.com/nexB/scancode-workbench/issues/410
