@@ -17,7 +17,7 @@ Possible `Table View` improvements could include, for example,
 * The `Table View` search function (upper right-hand corner) searches all fields, including those that the user has not selected for display.  As a result, it can be unclear why certain records are included in the search results.
 
   * One solution: limit the search to fields/columns the user has selected for display. 
-  * Even better: allow the user to choose (e.g., with a radio button) whether or not to limit the search to selected fields/columns.
+  * Even better: enable the user to choose (e.g., with a radio button) whether or not to limit the search to selected fields/columns.
 
 * Update the version of [DataTables](https://datatables.net/) used by **SCWB**, which might include desirable features that are not provided by the DataTables version currently installed in **SCWB**.  
 
