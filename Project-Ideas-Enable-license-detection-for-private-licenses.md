@@ -15,6 +15,6 @@ and include them in the generation of license detection indices.
 - **Tech**
     - Python
 - **URLS**
-    - 
+    
 - **Mentors** 
     - @pombredanne https://github.com/pombredanne
