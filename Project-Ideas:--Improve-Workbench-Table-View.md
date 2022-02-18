@@ -2,7 +2,7 @@
 
 The goal of this project is to improve the retrieval (from the [sqlite3](https://www.npmjs.com/package/sqlite3) database) and display of scan-related data by the primary ScanCode Workbench (**"SCWB"**) view -- the `Table View`.
 
-Note: The issue URLs listed below are merely examples of open issues that relate to the goal of this project.  There are many other similarly-related issues, and you might also come up with ideas/issues of your own as you become familiar with how the `Table View` works (and how you think it should work).
+Note: The issue URLs listed below are examples of open issues that relate to the goal of this project.  There are many other similarly-related issues, and you might also come up with ideas/issues of your own as you become familiar with how the `Table View` works (and how you think it should work).
 
 Possible `Table View` improvements could include, for example,
 
