@@ -10,7 +10,9 @@ One user perspective on how the `Table View` could be improved:
   * Each column displays *all* of the relevant data, e.g., if the path in the `Path` column is very long, the data needs to wrap inside the column cell.  This would enable a user to see all the data and to copy and paste easily when the need arises.
   * Each column -- particularly the `Path` column -- has a maximum width and does not "push" the remaining columns so far to the right that they are out of view.
 
-* Improve the `Table View` filters to filter by value rather than string/substring.  For example, if you want to filter the `License Expression` column to display records with a `gpl-2.0` license expression, you probably do not want the displayed data to include strings of which `gpl-2.0` is a substring, e.g., `gpl-2.0-plus` or `lgpl-2.0`.
+* Improve the `Table View` filters to filter by value rather than string/substring.  
+
+  * For example, if you want to filter the `License Expression` column to display records with a `gpl-2.0` license expression, you probably do not want the displayed data to include strings of which `gpl-2.0` is a substring, e.g., `gpl-2.0-plus` or `lgpl-2.0`.
 
 * Update the version of [DataTables](https://datatables.net/) used by **SCWB**, which might include desirable features that are not provided by the DataTables version currently installed in **SCWB**.  This likely would also involve updating the versions of [Electron](https://www.electronjs.org/) and perhaps [sqlite3](https://www.npmjs.com/package/sqlite3), [Sequelize](https://www.npmjs.com/package/sequelize) and [other packages](https://github.com/nexB/scancode-workbench/blob/develop/package-lock.json) used by **SCWB**.
 
