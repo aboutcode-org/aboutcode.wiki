@@ -4,7 +4,7 @@ The goal of this project is to improve the retrieval (from the [sqlite3](https:/
 
 Note: The issue URLs listed below are merely examples of open issues that relate to the goal of this project.  There are many other similarly-related issues, and you might also come up with ideas/issues of your own as you become familiar with how the `Table View` works (and how you think it should work).
 
-One user perspective on how the `Table View` could be improved:
+Possible `Table View` improvements could include, for example,
 
 * Improve how the data is displayed in `Table View` columns so that:
   * Each column displays *all* of the relevant data, e.g., if the path in the `Path` column is very long, the data needs to wrap inside the column cell.  This would enable a user to see all the data and to copy and paste easily when the need arises.
