@@ -1,6 +1,6 @@
 ### **Improve Workbench Table View**
 
-The goal of this project is to improve the retrieval and display of scan-related data by the primary ScanCode Workbench (**"SCWB"**) view -- the `Table View`.
+The goal of this project is to improve the retrieval (from the [sqlite3](https://www.npmjs.com/package/sqlite3) database) and display of scan-related data by the primary ScanCode Workbench (**"SCWB"**) view -- the `Table View`.
 
 Note: The issue URLs listed below are merely examples of open issues that relate to the goal of this project.  There are many other similarly-related issues, and you might also come up with ideas/issues of your own as you become familiar with how the `Table View` works (and how you think it should work).
 
@@ -13,6 +13,11 @@ One user perspective on how the `Table View` could be improved:
 * Improve the `Table View` filters to filter by value rather than string/substring.  
 
   * For example, if you want to filter the `License Expression` column to display records with a `gpl-2.0` license expression, you probably do not want the displayed data to include strings of which `gpl-2.0` is a substring, e.g., `gpl-2.0-plus` or `lgpl-2.0`.
+
+* The `Table View` search function (upper right-hand corner) searches all fields, including those that the user has not selected for display.  As a result, it can be unclear why certain records are included in the search results.
+
+  * One solution: limit the search to fields/columns the user has selected for display. 
+  * Even better: allow the user to choose (e.g., with a radio button) whether or not to limit the search to selected fields/columns.
 
 * Update the version of [DataTables](https://datatables.net/) used by **SCWB**, which might include desirable features that are not provided by the DataTables version currently installed in **SCWB**.  
 
