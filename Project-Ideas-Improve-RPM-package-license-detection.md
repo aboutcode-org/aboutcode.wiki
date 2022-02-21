@@ -1,7 +1,7 @@
 ### **Improve RPM package license detection**
 
 The goal of this project is to improve RPM package license detection across the board.
-scancode-toolkit's RPM package license detection is OK. Usually
+scancode-toolkit's RPM package license detection is not great. Usually
 this is because a `declared_license` value has not been collected correctly, and has not
 be made sense of.
 
@@ -24,4 +24,4 @@ See this ticket for additional details: https://github.com/nexB/scancode-toolkit
   * **URLS**
   * **Mentors** 
     * @pombredanne https://github.com/pombredanne
-    * @majurg https://github.com/majurg
+    * @AyanSinhaMahapatra https://github.com/AyanSinhaMahapatra
