@@ -1,7 +1,7 @@
 FetchCode: a smart code downloader
 ==================================
 
-The goal of this project is to create a smart tool/library that provides a universal package and code download from VCS, web, ftp, etc.
+FetchCode is a smart tool/library that provides a universal package and code download from VCS, web, ftp, etc.
 
 This project includes:
 
@@ -19,5 +19,4 @@ This project includes:
     - https://github.com/package-url
 - **Mentors**
     - @pombredanne https://github.com/pombredanne
-    - @majurg https://github.com/majurg
     - @TG1999 https://github.com/TG1999
