@@ -19,6 +19,54 @@ AboutCode meeting - 2022-01-31 - Online on Jitsi
 
 Participants:
 
+- Aditya @adii21-Ux
+- Ayan @AyanSinhaMahapatra
+- Hritik @Hritik14
+- Philippe @pombreadanne
+- Keshav Space @keshav-space
+- Tushar Goel @TG1999
+
+Agenda:
+
+- roadmap wrt. summary plugins
+- primary licenses
+- openssl wrt. univers
+- osv importers in vulnerablecode
+- GSoC project IDs
+- building native wheels
+
+Discussion
+
+- Hritik/Phillipe: want to have single importer method and wrapper/subclass from there.
+  importers could consume other data in extra_data, shouldn't discard. 
+
+- Keshav/Phillipe: openssl has FIPS versioning (some versions are FIPS certified and has `fips` in version numbers),
+  how to deal with this.
+  Example: `<affects base="fips-1.1" version="fips-1.1.1"/>`. Could be two seperate importer/improvers
+  1. fips versions of openssl
+  2. all other versions of openssl, without fips
+
+- Tushar: vers support for alpine added and new release for vers. New release automation system added for vers, where on release
+  a github action is triggered to test and push wheels to pypi. Will add this to skeleton. 
+
+- Ayan: We had summary options which were optional and used to aggregate data on license-expression, authors, copyrights and 
+  their counts, along with key-files, facets and details summary. This would be deprecated in favour of a much simpler and
+  default summary option which would have primary data like primary license aggregated. The classify option will also become a
+  default option in the process.
+
+- Phillipe: intbitset and pyahocorasic were build from native code, have contributed upstream the build wheels.
+
+- Phillipe: We had a seperate third party wheel repo, to avoid supply chain attacks wrt. yanking and changing packages.
+  This crashed last week because we had more jobs running in azure as we have been given extra credits there.
+  Will move away from dreamhost, and/or have this as a second option. https://thirdparty.aboutcode.org/pypi/
+
+
+================================================
+AboutCode meeting - 2022-01-31 - Online on Jitsi
+================================================
+
+Participants:
+
 - Abhishek
 - Aditya
 - Alexander
