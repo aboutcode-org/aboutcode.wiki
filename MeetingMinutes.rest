@@ -14,6 +14,48 @@ Join us at https://meet.jit.si/AboutCode
 Here are the running meeting notes:
 
 ================================================
+AboutCode meeting - 2022-03-07 - Online on Jitsi
+================================================
+
+Participants:
+
+- Aditya @adii21-Ux
+- Avishrant @AvishrantsSh
+- Ayan @AyanSinhaMahapatra
+- Hritik @Hritik14
+- Philippe @pombreadanne
+- Keshav Space @keshav-space
+- Tushar Goel @TG1999
+
+Agenda:
+
+- scancode release
+- gsoc sessions
+- vulnerablecode status update
+- openssl issues
+
+Discussion
+----------
+
+- Some data without CVE in openssl, likely an one-off case.
+  CVE is no longer mandatory in vulnerablecode, it's just an important field.  
+  It's an alias now. There is a vulnerability ID for the openssl advisory, but this
+  is just that, there could be multiple advisories in a day. If you would have an alias
+  for this, like `openssl-20141015-CVE-CVENAME`, the ones without CVE would have the part
+  without it. I.e. `OPENSSL-20141015`, `OPENSSL-20141015-CVE-2001-3567` are examples.
+  See also https://www.openssl.org/news/secadv/ where if there's multiple advisories
+  we have `-2` added at last with the ID. Like `20101116` and `20101116-2`.
+
+- Tushar is working on GitHub imported, should be coming soon.
+  OSV importer for python is also worked on.
+
+- scancode beta release is coming soon, one issue being worked on is native building
+  in one of the dependencies, which has it's share of rabbitholes.
+
+- sessions at two times, maybe one in the morning pacific time, early afternoon in india.
+  
+
+================================================
 AboutCode meeting - 2022-02-21 - Online on Jitsi
 ================================================
 
