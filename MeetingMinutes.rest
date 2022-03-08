@@ -54,6 +54,54 @@ Discussion
 
 - sessions at two times, maybe one in the morning pacific time, early afternoon in india.
   
+================================================
+AboutCode meeting - 2022-02-28 - Online on Jitsi
+================================================
+
+Participants:
+
+- Alexander 
+- Aditya @adii21-Ux
+- Ayan @AyanSinhaMahapatra
+- Hritik @Hritik14
+- Jono @jyang
+- Purna
+- Philippe @pombreadanne
+- Keshav Space @keshav-space
+- Sanket
+- Tushar Goel @TG1999
+
+Agenda:
+
+- scancode devel problems
+- alpine importers
+- improvers doc
+- scancode.io alexander
+- debian inspector bug
+- vulnerablecode
+- false positives
+- gsoc
+
+Discussion:
+
+- Phillipe/Jono: There was this https://github.com/nexB/debian-inspector/issues/25 This was
+  caused from a spelling error (it's license in the spec) "license". Whether we should always
+  use dual spelling for license in index is not clear, but atleast this should not fail right away
+  and should be added as an usual license paragraph.
+
+- We need to have a public deployment of vulnerablecode, but also that there's no need to rush
+  unnecessarily, as we want to make sure it's robust and accurate. 
+
+- Just do the migration first, 1. enabling more, once we have the pysec thing for osv merged, 2. we can make it generic later,
+  it has been interpreted differently. Even as the OSV includes packageURL, it isn't present in github data. We can make  
+  different data formats and import twice sometimes, as this is not ideal but this is a plus for vulnerablecode, it can handle
+  these differences.
+
+- A plan for false positive detections: https://github.com/nexB/scancode-toolkit/issues/2878
+
+- GSoC project ideas priority should be discuessed, time set for a meeting to make the project ideas page
+  https://github.com/nexB/aboutcode/wiki/GSOC-2022 more ready. 
+
 
 ================================================
 AboutCode meeting - 2022-02-21 - Online on Jitsi
