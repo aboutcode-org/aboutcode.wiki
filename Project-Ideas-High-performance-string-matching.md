@@ -2,8 +2,9 @@
 
 Finding text patterns is used in ScanCode license detection and copyright.
 In particular we use and contribute to pyahocorasick https://github.com/WojciechMula/pyahocorasick 
-which an Aho-Corasick automaton which is written in C.
-The goal of projects in this domain can comprise one or more of these goals:
+which an Aho-Corasick automaton written in C as a Python extension.
+
+The purpose of projects in this domain can comprise one or more of these goals:
 
 * Add support for memory mapping to the pyahocorasick automaton such that it can
   be loaded once in memory and shared across multiple processes.
