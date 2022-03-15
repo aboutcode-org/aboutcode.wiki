@@ -14,6 +14,35 @@ Join us at https://meet.jit.si/AboutCode
 Here are the running meeting notes:
 
 ================================================
+AboutCode meeting - 2022-03-14 - Online on Jitsi
+================================================
+
+Participants:
+
+- Ayan @AyanSinhaMahapatra
+- Philippe @pombreadanne
+- Jono Yang @jyang
+
+Agenda:
+
+- scancode release
+- gsoc sessions
+- packages
+- summary plugin
+
+Discussion:
+
+- we should have classify as default only after file info is also enabled as true
+  always.
+
+- support for system packages i.e. debian, alpine, rpm are also being added to the new
+  package model before this release.
+
+- 31 release prep https://github.com/nexB/scancode-toolkit/pull/2888 is merged.
+
+- There should be gsoc session thursday.
+
+================================================
 AboutCode meeting - 2022-03-07 - Online on Jitsi
 ================================================
 
