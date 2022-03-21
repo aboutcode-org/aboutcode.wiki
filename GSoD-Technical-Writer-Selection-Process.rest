@@ -87,5 +87,7 @@ LINKS
 
 - `Organisation Proposal <https://docs.google.com/document/d/1jW2ogyALIBNsVpHhQ0EbBKzpfPF8BJzmT4vCfU3sQso/edit?usp=sharing>`_
 - `Gitter Chat <https://gitter.im/aboutcode-org/gsod-season-of-docs>`_
-- `Scancode.io GitHub Repository <https://github.com/nexB/scancode.io>`_
-- `Scancode.io RTD Documentation <https://scancodeio.readthedocs.io/en/latest/>`_
+- `scancode-toolkit GitHub Repository <https://github.com/nexB/scancode-toolkit>`_
+- `scancode-toolkit RTD Documentation <https://scancode-toolkit.readthedocs.io/en/stable/>`_
+- `vulnerablecode GitHub Repository <https://github.com/nexB/vulnerablecode>`_
+
