@@ -73,7 +73,7 @@ It should have the following minimum sections:
    Both are specified in our organisation proposal linked below.
 
    - Budget: $15,000
-   - Timeline: 18 May to 21 October [`GSoD Timeline <https://developers.google.com/season-of-docs/docs/timeline>`_]
+   - Timeline: 18 May to 21 October 2022 [`GSoD Timeline 2022 <https://developers.google.com/season-of-docs/docs/timeline>`_]
 
 IMPORTANT DATES
 ---------------
