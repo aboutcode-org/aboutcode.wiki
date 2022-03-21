@@ -1,5 +1,5 @@
 
-Thank you for your interest in creating technical documentation for `scancode.io <https://github.com/nexB/scancode.io>`_.
+Thank you for your interest in creating technical documentation for `scancode-toolkit <https://github.com/nexB/scancode-toolkit>`_ and `vulnerablecode <https://github.com/nexB/vulnerablecode>`_.
 
 
 OUR EXPECTATIONS
@@ -11,16 +11,20 @@ Technical Writing Experience
 You should have been actively writing technical documentation, and have multiple publicly
 available samples of your work.
 
-Familiarity with scancode.io
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Familiarity with scancode-toolkit or vulnerablecode
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-You will need to learn how scancode.io works, its functions and features in order to write
+You will need to learn how scancode-toolkit works, its functions and features in order to write
 effective and useful technical documentation. We currently have some basic documentation at
-`scancodeio.readthedocs.io <https://scancodeio.readthedocs.io/en/latest/>`_.
+`scancode-toolkit.readthedocs.io <https://scancode-toolkit.readthedocs.io/en/stable/>`_.
+
+You will need to learn how vulnerablecode works, its functions and features in order to write
+effective and useful technical documentation. We currently have some basic documentation at
+`vulnerablecode <https://github.com/nexB/vulnerablecode>`_.
 
 You will also need to know or learn the key concepts of Software Composition Analysis in order
-to understand your audience. You will have access to a nexB instance of scancode.io, but you will
-also need to be able to install and run scancode.io locally on your own computer.
+to understand your audience. You will need to install and run scancode-toolkit or vulnerablecode
+or both locally on your own computer.
 
 Familiarity with Sphinx, RTD, git/GitHub
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -30,24 +34,25 @@ the documentation is managed side by side with the code in a GitHub project repo
 technical documentation like code, tested for successful builds and checked with linters for
 quality control.
 
-Eagerness to learn about and document scancode.io
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Eagerness to learn about and document scancode-toolkit or vulnerablecode
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-We expect you to try scancode.io out yourself and familiarize yourself with it, and to be eager
-to learn and document all aspects of it, particularly the How-To Guides and Tutorials.
+We expect you to try out scancode-toolkit or vulnerablecode or both yourself and 
+familiarize yourself with them, and to be eager to learn and document all aspects 
+of them, particularly the How-To Guides and Tutorials.
 
 Here are some suggestions for you to consider as documentation topics:
 
-- Did you encounter any difficulties installing scancode.io locally?  Assuming that you resolved
-  them, can you improve the documentation to help others?
-- Do you understand how the pipelines work?  How would you explain pipelines to others in greater
-  detail?
-- Do you understand how to interpret and get full value from scan results?  How would you document
-  ways to get the most out of the scan results?
+- Did you encounter any difficulties installing scancode-toolkit locally?  Assuming that you 
+  resolved them, can you improve the documentation to help others?
+- Did you encounter any difficulties installing vulnerablecode locally?  Assuming that you 
+  resolved them, can you improve the documentation to help others?
+- Do you understand how to interpret and get full value from these applications?  
+  How would you document ways to get the most out of these tools?
 
 We use `Diataxis <https://diataxis.fr/>`_ - as a design framework for our documentation.
 
-   Reach out to us if you have any specific questions on setting up and using scancode.io locally
+   Reach out to us if you have any specific questions on setting up and using these tools locally
    or in general. `Link to Gitter Chat <https://gitter.im/aboutcode-org/gsod-season-of-docs/>`_
 
 
