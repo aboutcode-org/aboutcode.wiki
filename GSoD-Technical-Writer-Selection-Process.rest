@@ -20,7 +20,7 @@ effective and useful technical documentation. We currently have some basic docum
 
 You will need to learn how vulnerablecode works, its functions and features in order to write
 effective and useful technical documentation. We currently have some basic documentation at
-`vulnerablecode <https://github.com/nexB/vulnerablecode>`_.
+`vulnerablecode <https://vulnerablecode.readthedocs.io/en/latest/>`_.
 
 You will also need to know or learn the key concepts of Software Composition Analysis in order
 to understand your audience. You will need to install and run scancode-toolkit or vulnerablecode
@@ -90,4 +90,5 @@ LINKS
 - `scancode-toolkit GitHub Repository <https://github.com/nexB/scancode-toolkit>`_
 - `scancode-toolkit RTD Documentation <https://scancode-toolkit.readthedocs.io/en/stable/>`_
 - `vulnerablecode GitHub Repository <https://github.com/nexB/vulnerablecode>`_
+- `vulnerablecode RTD Documentation <https://vulnerablecode.readthedocs.io/en/latest/>`_
 
