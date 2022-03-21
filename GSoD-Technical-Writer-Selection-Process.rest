@@ -85,7 +85,7 @@ IMPORTANT DATES
 LINKS
 -----
 
-- `Organisation Proposal <https://docs.google.com/document/d/1jW2ogyALIBNsVpHhQ0EbBKzpfPF8BJzmT4vCfU3sQso/edit?usp=sharing>`_
+- `Organisation Proposal <https://docs.google.com/document/d/1U8CbjT6V8BET9tZ9qbe57TY7a6OL8OnmvRiXdFL7Cgc/edit#>`_
 - `Gitter Chat <https://gitter.im/aboutcode-org/gsod-season-of-docs>`_
 - `scancode-toolkit GitHub Repository <https://github.com/nexB/scancode-toolkit>`_
 - `scancode-toolkit RTD Documentation <https://scancode-toolkit.readthedocs.io/en/stable/>`_
