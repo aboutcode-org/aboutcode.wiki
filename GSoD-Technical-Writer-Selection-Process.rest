@@ -73,14 +73,14 @@ It should have the following minimum sections:
    Both are specified in our organisation proposal linked below.
 
    - Budget: $15,000
-   - Timeline: 18 May to 22 October [`GSoD Timeline <https://developers.google.com/season-of-docs/docs/timeline>`_]
+   - Timeline: 18 May to 21 October [`GSoD Timeline <https://developers.google.com/season-of-docs/docs/timeline>`_]
 
 IMPORTANT DATES
 ---------------
 
 - 10 May : Deadline to Submit Statement of Interest
-- 16 May : We announce our selection
-- 17 May 18 PM UTC : Google Season of Docs Technical Writing Hiring Deadline
+- 15 May : We announce our selection
+- 16 May 18 PM UTC : Google Season of Docs Technical Writing Hiring Deadline
 
 LINKS
 -----
