@@ -45,6 +45,10 @@ Here are some suggestions for you to consider as documentation topics:
 
 - Did you encounter any difficulties installing scancode-toolkit locally?  Assuming that you 
   resolved them, can you improve the documentation to help others?
+- Many users of scancode-toolkit would like to have a better understanding of how license
+  detection actually works, and how the detection rules control that process. If you are 
+  willing to research that to understand it more deeply, documentation in this area would 
+  be greatly appreciated by the community.
 - Did you encounter any difficulties installing vulnerablecode locally?  Assuming that you 
   resolved them, can you improve the documentation to help others?
 - Do you understand how to interpret and get full value from these applications?  
