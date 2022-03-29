@@ -6,6 +6,60 @@ Join us at https://meet.jit.si/AboutCode
 Here are the running meeting notes:
 
 ================================================
+AboutCode meeting - 2022-03-28 - Online on Jitsi
+================================================
+
+Participants:
+
+- Ayan @AyanSinhaMahapatra
+- Philippe @pombreadanne
+- Aditya
+- Avishrant
+- Jono @jyang
+- Keshav
+- Tushar
+
+Agenda:
+
+- scancode release/packages
+- gsoc sessions
+- scancode-toolkit summary plugins deprecation
+- openssl PR
+- false positives/analyzer
+- packages in scancode
+
+Discussion:
+
+- Ayan and Phillipe: In the LicenseDetection implementation, there are the
+  more accurate detection level merging like (See license and unknown intros)
+  which are more accurate than other cases like merging matches into detections
+  in case of a inaccurate detection. Should these features of the analyzer still
+  be taken into scancode-toolkit proper? Yes, they should be unless they have huge
+  machine learning models behind their functioning, with more expensive calculations
+  and larger requirements. There are also parts of the analyzer which gets unique
+  detections out of all the detections, and even though this is slow, it should also
+  be moved into scancode proper. See (RFC False Postitives Issue)[https://github.com/nexB/scancode-toolkit/issues/2878#issuecomment-1079639973]
+  for more background on this issue.
+
+- Packages work is being completed, should have files satisfactorily for both
+  system packages and application packages. RPM, alpine has support, debian
+  complicated, but has been added with some warts. This would need review tomorrow. 
+
+- See https://github.com/nexB/scancode-toolkit/issues/2842#issuecomment-1041910505
+  where deprecation of various summary plugins have been discussed, in favour of
+  making some options default and making primary license also default. Now, we
+  would add deprecation messages which would be displayed at, added to
+  the headers, and also to stderror for people testingfor that in their tests. This
+  would give people a heads up that these options are being deprecated in favour of
+  default options and better summarization with the primary license.
+
+- A data migration should be done for the portgres md5 index issue, see [here](https://github.com/nexB/vulnerablecode/pull/653).
+  Also, computing md5 together for three strings in place of having 3 seperate fields
+  would not be computationally or memory wise less expensive at all, and would make
+  it more complex for cases. So not point doing that.
+
+
+================================================
 AboutCode meeting - 2022-03-21 - Online on Jitsi
 ================================================
 
