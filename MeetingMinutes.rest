@@ -11,6 +11,57 @@ AboutCode meeting - 2022-03-28 - Online on Jitsi
 
 Participants:
 
+- Akshat
+- Avishrant
+- Ayan @AyanSinhaMahapatra
+- Chaitanya
+- Hritik
+- Philippe @pombreadanne
+- lf32
+- Jono @jyang
+- Keshav
+- Steven
+- Thomas
+- Tushar
+
+Agenda:
+
+- vulnerablecode cpe
+- nvd reporter
+- license text detection webapp
+- summary plugin scancode
+- vulnerablecode prs
+- mypy integration
+- package files
+- resource codebase
+
+Discussion:
+
+- CPEs are important, how should we reference them in our models.
+  We need to map purl to cpe to add it as packages, which is unsolved.
+  We could add it as references, which seems okay.
+  We don't have any urls associated to CPEs, which is a problem.
+
+- NVD data doens't have any affected packages
+
+- Inferring a PURL from a CPE (GSoC project)
+  Doing search and build some mapping, building a improver.
+
+- Originally the summary plugin would see all license-expressions, authors, copyright, languages etc.
+  To deduplicate the contents of primary license/summary plugins we need to access data from other plugins
+  so should we have a single plugin? If still want this summarization in toolkit, so it makes sense to
+  mertge the license-clarity-score and summary plugins. For the classify plugin, there should still be seperate
+  functions
+
+- resource path, optimized for speed. Difficult to find path. We have to walk the codebase and check paths.
+  We need to be able to find a path quickly.
+
+================================================
+AboutCode meeting - 2022-03-28 - Online on Jitsi
+================================================
+
+Participants:
+
 - Ayan @AyanSinhaMahapatra
 - Philippe @pombreadanne
 - Aditya
