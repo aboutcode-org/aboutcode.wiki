@@ -33,7 +33,7 @@ Agenda:
 
 Discussion:
 
-- [kubernates presentation slides link](https://drive.google.com/file/d/1A14OiHg_ZZF4S-xwi5g2etfJXPd4V45M/view?usp=sharing)
+- kubernates presentation `slides link <https://drive.google.com/file/d/1A14OiHg_ZZF4S-xwi5g2etfJXPd4V45M/view?usp=sharing>`_
 
 - will there be imporvements for alphine and APKBUILD files? Yes in terms of general 
 
