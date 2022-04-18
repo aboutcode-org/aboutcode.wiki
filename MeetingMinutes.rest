@@ -11,6 +11,42 @@ AboutCode meeting - 2022-04-04 - Online on Jitsi
 
 Participants:
 
+- Aditya
+- Alexander
+- Ayan @AyanSinhaMahapatra
+- Chaitanya
+- Ernest
+- Philippe @pombreadanne
+- Jono @jyang
+- Keshav
+- Sujit
+- Tushar
+
+Agenda:
+
+- Kubernates presentation
+- Jono tests
+- Chaitanya GSoC
+- GSoC proposal aditya
+- status package files and how it'll go to scancode.io
+- vulnerablecode
+
+Discussion:
+
+- [kubernates presentation slides link](https://drive.google.com/file/d/1A14OiHg_ZZF4S-xwi5g2etfJXPd4V45M/view?usp=sharing)
+
+- will there be imporvements for alphine and APKBUILD files? Yes in terms of general 
+
+- compare adding regex and other data structures to compare time complexity, rust implementation of aho corasick,
+
+- proper testing on nginx required. reaching a stable state for vulnerablecode is required. people interested in vulnerablecode and CPEs. modified some semantics. code that fetches package versions from API, super complicated and difficult to test and mock. Shouldn't be premature optimization there.
+
+================================================
+AboutCode meeting - 2022-04-04 - Online on Jitsi
+================================================
+
+Participants:
+
 - Akshat
 - Avishrant
 - Ayan @AyanSinhaMahapatra
