@@ -11,6 +11,48 @@ AboutCode meeting - 2022-04-04 - Online on Jitsi
 
 Participants:
 
+- Ayan @AyanSinhaMahapatra
+- Philippe @pombreadanne
+- Jono @jyang
+- Tushar @tg1999
+- hritik
+- Viraj Dhanushka
+- lf32
+- Keshav
+- Omkar
+
+Agenda:
+
+- GSoC proposals
+- package files status and release
+- vulcoid
+- gsoc lf32 scan single license test
+- viraj conclusions scancode.io project
+- vulnerablecode advisory
+- openssl prs raised
+
+Discussion:
+
+- Issue: https://github.com/nexB/vulnerablecode/issues/695
+  tried to shorted vulcoid, does this: ``VULCOID-srQji2x-4McmdRSewqgI5Q==`` work?
+  Also see https://pypi.org/project/shortuuid/. We want to have numbers, which resamles cves but
+  is our own. Could be a hash, but this is not super readable. We could also shorten a hash.
+
+- This year in GSoC there are large/medium projects in terms of how many hours the participant will
+  spend on the project. This has to be discussed and selected carefully based on how much time the participant
+  is planning to spend and how much time the project requires. There is also a new addition this year to extend
+  the project timelines based on discussions between the mentor and the participant if situation arises. 
+
+- conclusions are the process of reviewing detections from license, copyright and extending to any detected
+  results and the process to review some of them for possible errors and thus the UI/models should enable
+  the creation of this workflow and process.
+
+================================================
+AboutCode meeting - 2022-04-04 - Online on Jitsi
+================================================
+
+Participants:
+
 - Aditya
 - Alexander
 - Ayan @AyanSinhaMahapatra
