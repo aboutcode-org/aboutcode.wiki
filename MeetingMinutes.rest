@@ -6,7 +6,36 @@ Join us at https://meet.jit.si/AboutCode
 Here are the running meeting notes:
 
 ================================================
-AboutCode meeting - 2022-04-04 - Online on Jitsi
+AboutCode meeting - 2022-04-25 - Online on Jitsi
+================================================
+
+Participants:
+
+- Philippe @pombreadanne
+- Jono @jyang
+- Tushar @tg1999
+- hritik
+- Viraj Dhanushka
+- lf32
+
+Agenda:
+
+- Dependabot PR to update Django
+- Fetchcode
+- Model Changes
+- Release of scancode toolkit
+
+Discussion:
+
+- Merging PRs in scancode toolkit, release is very near
+- Model changes on Package License
+- Automate release of all the projects
+- PR to update Django, we are not using the vulnerable part of Django, we are using hardcoded values. It's a dot version, so we are updating it
+- We will be using fetchcode for cloning git repos, we are not supporting incremental clones as of now, but this should be done in future as an enhancement
+- Needed review on https://github.com/nexB/vulnerablecode/pull/667
+
+================================================
+AboutCode meeting - 2022-04-18 - Online on Jitsi
 ================================================
 
 Participants:
@@ -48,7 +77,7 @@ Discussion:
   the creation of this workflow and process.
 
 ================================================
-AboutCode meeting - 2022-04-04 - Online on Jitsi
+AboutCode meeting - 2022-04-11 - Online on Jitsi
 ================================================
 
 Participants:
