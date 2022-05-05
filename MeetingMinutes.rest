@@ -15,6 +15,57 @@ Participants:
 - Jono @jyang
 - Tushar @tg1999
 - hritik
+- Keshav
+- Ayan @AyanSinhaMahapatra
+- steven @majurg
+- avishrant
+
+Agenda:
+
+- Scancode released betas and status
+- scancode.io sync for the package models
+- gsoc mentors
+- vulnerablecode PR
+- package resources fix assigning to for_packages
+- conclusions wrt workbench
+- release build automation
+- storing version ranges
+
+Discussion:
+
+- conclusions: manually edit scans and conclude results based on
+  research. Was an experiment in workbench. Whether something needs
+  reviews or not, and having concluded/review status. We want to tag things
+  that should be reviewed manually and things that don't need any review.
+  This should be in scancode.io and should be removed from workbench as it's
+  confusing there.
+
+- vulneribility ID, should we use UUID/VULCOID one or both and what should be
+  done here. vulneribility ID is needed, and this used to be an UUID, and we
+  should move away from this. shouldn't worry too much about vulnerablecode
+  instances, should focus on releases instead. We should be able to query by
+  vulnerability ID and aliases.
+
+- bugs present in assigning resources to a package in varios ecosystems, npm, pypi
+  etc, have to report and fix these.
+
+- scancode released, please run a small scan in different kinds of mac/windows
+  systems if available, and report problems if present.
+
+- releases vs tags: release can be automated and require manual intervention,
+  tags are much easier. build and publish to pypi on tag, and then release is
+  optional? or whether to release on tag automatically?
+
+================================================
+AboutCode meeting - 2022-04-25 - Online on Jitsi
+================================================
+
+Participants:
+
+- Philippe @pombreadanne
+- Jono @jyang
+- Tushar @tg1999
+- hritik
 - Viraj Dhanushka
 - lf32
 
