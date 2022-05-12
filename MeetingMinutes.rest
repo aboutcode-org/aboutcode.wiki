@@ -6,7 +6,56 @@ Join us at https://meet.jit.si/AboutCode
 Here are the running meeting notes:
 
 ================================================
-AboutCode meeting - 2022-04-25 - Online on Jitsi
+AboutCode meeting - 2022-05-09 - Online on Jitsi
+================================================
+
+Participants:
+
+- Aditya
+- Philippe @pombreadanne
+- Jono @jyang
+- omkar
+- Tushar @tg1999
+- Priya
+- Keshav
+- Ayan @AyanSinhaMahapatra
+
+Agenda:
+
+- scancode release
+- LicenseDetection
+- gemversion in univers
+- PR#726 in vulnerablecode
+- scancode issue
+
+Discussion:
+
+- https://github.com/nexB/vulnerablecode/pull/726 from threatrix.io fixes an infinite loop bug
+
+- https://github.com/nexB/scancode.io/issues/409. We systamatically ignore files/directories
+  that we ignore (based on distros/type of rootfs) sometimes which are not scanned and tagged as
+  uninteresting, based on origin/license/security prespective. scancode.io needs documentation on
+  what is tagged as uninteresting and not scanned.
+
+- https://github.com/nexB/univers/pull/69 was created in univers to patch gemversion, need to
+  revisit constraint validation as there could be duplication.
+
+- scancode has beta releases out in pypi and as github releases, this is automated now and builds
+  and publishes on pushing tags, a bit more complicated than the initial implementation in univers
+  done by tushar to push to pypi, as scancode has to be relased as archives for the different supported
+  platforms. Will incorporate bugfixes and release a major version soon.
+
+- We should have two file-level buckets, one for LicenseDetections and the other for clues.
+  The LicenseDetection list would be in the `licenses` list that had LicenseMatch objects before,
+  and there would be another list (possibly `license-clues`) which would be a list of LicenseMatch
+  objects from which LicenseDetections couldn’t be created. There should also be some rules which
+  would be tagged as clues, which are not detections of a License in the proper sense but could be
+  a reference to a license potentially (like say a link to ghostscript website is a clue,
+  not a detection)
+
+
+================================================
+AboutCode meeting - 2022-05-02 - Online on Jitsi
 ================================================
 
 Participants:
