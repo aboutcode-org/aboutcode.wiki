@@ -6,6 +6,47 @@ Join us at https://meet.jit.si/AboutCode
 Here are the running meeting notes:
 
 ================================================
+AboutCode meeting - 2022-05-16 - Online on Jitsi
+================================================
+
+Participants:
+
+- Philippe @pombreadanne
+- Jono @jyang
+- omkar
+- Tushar @tg1999
+- Hritik
+- Keshav
+- Ayan @AyanSinhaMahapatra
+- lf32
+
+Agenda:
+
+- Severity models in vulnerablecode
+- PR#69 univers
+- New approach commoncode
+
+Discussion:
+
+- severity is tightly related to reference, but not to the vulneribility.
+  is there a case where a reference that lists more than two vulneribilities?
+  A refrence only exists in the context of a vulneribility, if reference is
+  reused in vulneribilities, that doesn't work. it can have same values but
+  it isn't the same instance. Severity shouldn't be an attribute of a reference,
+  instead, it should exist directly at a vulnaribility level.
+
+- Should https://github.com/nexB/univers/pull/69#discussion_r870417205 be
+  put in a different issue. Nginx shouldn't be considered as a base, for
+  testing, maybe use npm/nuget/maven/pypi instead. Don't make up test cases
+  for the same btw, real examples are always better.
+
+- Codebase/Resource model has been changed such that codebase now holds a flat
+  dictionary of paths. This enables us to use the new package models in scancode.io
+  by passing the files for a package in a codebase scan. Also making all the related
+  functions for traversing the tree return a list always, and an empty one if it doesn't
+  find anything, essentially not failing. 31.0.0b1 released, feedback needed here.
+
+================================================
 AboutCode meeting - 2022-05-09 - Online on Jitsi
 ================================================
 
