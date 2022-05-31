@@ -6,6 +6,105 @@ Join us at https://meet.jit.si/AboutCode
 Here are the running meeting notes:
 
 ================================================
+AboutCode meeting - 2022-05-30 - Online on Jitsi
+================================================
+
+Participants:
+
+- Philippe @pombreadanne
+- Jono @jyang
+- Thomas @tdruez
+- omkar
+- Tushar @tg1999
+- Hritik
+- Keshav
+- Ayan @AyanSinhaMahapatra
+- lf32
+
+Agenda:
+
+- vulnerablecode release
+- pending issues in universe
+- system packages scanning porting broken
+- bazel pr from phillipe
+- talk submit
+
+Discussion:
+
+- GSoC kickoff presentation: https://drive.google.com/file/d/1_KLaAVWVbQeEeGxkSuqwWfy2xeNhv4G5/view?usp=sharing.
+  Will have discussions on the proposals next week.
+
+- https://github.com/bazelbuild/rules_docker/pull/2065 PR by phillipe
+  merged in bazel to add md5sums files list to distroless container
+
+- We need to check out alternative virtual filesystem implementations
+  supporting different storages and options to standardise this across
+  our tools. Some existing implementations: 
+  https://github.com/PyFilesystem/pyfilesystem2 and
+  https://github.com/fsspec/filesystem_spec
+
+- Tushar and Phillipe to sync on submitting a talk for Open Source Summit
+  (North America 2022), maybe also ask for extension. The deadline is tomorrow.
+
+- Semver issues in univers, see https://github.com/nexB/univers/issues/74 and
+  https://github.com/nexB/univers/pull/69for more info.
+
+
+================================================
+AboutCode meeting - 2022-05-23 - Online on Jitsi
+================================================
+
+Participants:
+
+- Philippe @pombreadanne
+- Jono @jyang
+- Thomas @tdruez
+- omkar
+- Tushar @tg1999
+- Hritik
+- Keshav
+- Ayan @AyanSinhaMahapatra
+- Alexander
+- Ernest
+- lf32
+
+Agenda:
+
+- gsoc
+- composer versions
+- scancode-toolkit release
+- scancode.io reuse
+- vulnerablecode release
+- holder normalisation in summary @jono
+- scancode kubernetes packaging
+
+Discussion:
+
+- https://github.com/xerrni/scancode-kube has been created to
+  deploy scancode.io with kubernates. Please give this a try.
+  Also added https://github.com/nexB/scancode.io/pull/442 to
+  link to this.
+
+- Holders are normalized from a list and because of this original
+  detactions can't be referenced correctly. We could remove suffixes
+  when tallying holders here and just use company names.
+  See https://github.com/nexB/scancode-toolkit/issues/2972 for more
+  details.
+
+- Vulnerablecode should have a new release with all the newly ported
+  to new model importer-improvers, should be ready by next week. Some
+  problems are there beacause of redhat API being rate limited. Fixed
+  by https://github.com/nexB/vulnerablecode/pull/757. Per page number
+  can be 1000 instead of 10000 safely here.
+
+- scancode.io docker pipeline is failing because of missing functions
+  in scancode `get_installed_files`. The codebase/resource model is
+  being reimplemented to be a list of paths, to better facilitate
+  getting a list of files from scancode to scancode.io and assigning
+  files to packages.
+
+
+================================================
 AboutCode meeting - 2022-05-16 - Online on Jitsi
 ================================================
 
