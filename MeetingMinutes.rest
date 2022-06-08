@@ -15,6 +15,55 @@ Participants:
 - Jono @jyang
 - Thomas @tdruez
 - omkar
+- lf32
+- Keshav
+- catalyn
+- Alexander
+- Ernest
+- Hritik
+- Tushar @tg1999
+- Ayan @AyanSinhaMahapatra
+
+Agenda:
+
+- workbench with omkar
+- questions from lf32
+- using latest features of scancode in scancode.io
+- release of vulnerebalecode
+- test issue suite vulnerablecode
+- kubernates
+
+Discussion:
+
+- Report attached which is generated from vulnerablecode importers,
+  issue: https://github.com/nexB/vulnerablecode/issues/755. We still don't
+  have bower support, but we query npm instead. It would be intereseting to
+  see which CVE/purl mapping we don't have, and what's the reason. Also would
+  be nice to attach a CSV.
+
+- tushar tested and verified all the data sources, should be out this week
+  potentially. proper support of native code in apple M1/intel is pending,
+  scancode.io system package support
+
+- https://github.com/OmkarPh/workbench-prototype has some of the ecperiments
+  porting to typescript. Need to use skeleton/other files from workbench.
+  All the dependabot PRs should be closed in favour of the one PR to update
+  packages by omkar.
+
+- We don't have a solution yet, we need to recreate the get_installed_packages
+  functions so we can seemlessly get package files in case of system packages.
+  We have to create these functions thus.
+
+================================================
+AboutCode meeting - 2022-05-30 - Online on Jitsi
+================================================
+
+Participants:
+
+- Philippe @pombreadanne
+- Jono @jyang
+- Thomas @tdruez
+- omkar
 - Tushar @tg1999
 - Hritik
 - Keshav
