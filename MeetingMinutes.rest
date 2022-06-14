@@ -6,6 +6,35 @@ Join us at https://meet.jit.si/AboutCode
 Here are the running meeting notes:
 
 ================================================
+AboutCode meeting - 2022-06-13 - Online on Jitsi
+================================================
+
+Participants:
+
+- Philippe @pombreadanne
+- Jono @jyang
+- Thomas @tdruez
+- omkar
+- lf32
+- Keshav
+- Tushar @tg1999
+- Kevin @KevinJi22
+- Steven @majurg
+
+Agenda:
+
+- lf32 - Questions about scancode.io and PR
+- Philippe - Status on SCTK build issues and resolution, release update.
+
+Discussion:
+
+- The scancode configure script has been updated to run on MacBooks with Apple Silicon. The modifications involved include rerunning scancode using Rosetta via bash when the configure script detects you are running on the native ARM terminal.
+
+- A strange bug with the PyPI package parser has been fixed where the PyPI EndToEnd test would fail seemingly at random. This bug was due to the differences in the `walk()` function used on Azure's version of Python.
+
+- lf32 had questions about how his project should be displayed/presented on scancode.io. He was wondering if each license text that needed to be scanned should have its own project, as is the current usage in scancode.io. Philippe suggests something simpler, where the license text scanning would be more like using Google Translate, something that just shows us the results and we should not keep it around for long. 
+
+================================================
 AboutCode meeting - 2022-05-30 - Online on Jitsi
 ================================================
 
