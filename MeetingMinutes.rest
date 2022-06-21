@@ -6,6 +6,64 @@ Join us at https://meet.jit.si/AboutCode
 Here are the running meeting notes:
 
 ================================================
+AboutCode meeting - 2022-06-20 - Online on Jitsi
+================================================
+
+Participants:
+
+- Jono @jyang
+- omkar
+- lf32
+- Keshav
+- Tushar @tg1999
+- Kevin @KevinJi22
+
+Agenda:
+
+- External licenses
+- Keshav PR
+- workbench project
+- Vulnerablecode release
+- cyclonedx plugin
+
+GSoC Status:
+
+- kevin working on https://github.com/nexB/scancode-toolkit/pull/2979 where external
+  licenses are added to the licenseindex and now working on getting external licenses
+  installed by wheels https://github.com/nexB/scancode-toolkit/issues/2994. wondering
+  how to find out which plugins have been installed in the first place, maybe will use
+  entry_points variable in each package's setup.py, but how to use that to get all the
+  installed plugins. If plugins installed, don't have to specify by passing options,
+  just use the external licenses.
+
+- omkar worked on updating using all the latest dependencies for the new workbench
+  implementation, has managed to get data for the views, showed demo. Will work on
+  the UI similar to the workbench, table views and other views that are present.
+
+- lf32 has added https://github.com/nexB/scancode.io/pull/450, see discussions and
+  comments for more details, no questions on the call specifically.
+
+- keshav added PR https://github.com/nexB/vulnerablecode/pull/777 to add initial config for
+  vulntotal, to be discussed in detail at https://meet.jit.si/VulnerableCode weekly call.
+
+- ziad having final exams so will start from the following week.
+
+Other Discussion:
+
+- vulnerablecode release process started at https://github.com/nexB/vulnerablecode/pull/776
+  for 30.0.0rc1 - Tushar and Phillipe
+
+- Finished upgrading scancode-toolkit in scancode.io - Jono
+
+- the cyclonedx output is failing as top level attribute packages is required
+  and cyclonedx output takes all its output from packages. Now there are two options
+  1. we make the cyclonedx plugin dependent on --packages or --system-packages and thus
+  we will see a message if that isn't the case. 2. we just add warnings to the cli and/or
+  to the output file if there are no packages. Here option 1 is not feasible as we also do
+  --from-json and then convert to cyclonedx and here this should only be based on whether
+  packages top level attribute is present or not. - Jono and Ayan
+
+================================================
 AboutCode meeting - 2022-06-13 - Online on Jitsi
 ================================================
 
