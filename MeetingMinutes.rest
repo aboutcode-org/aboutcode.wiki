@@ -6,6 +6,51 @@ Join us at https://meet.jit.si/AboutCode
 Here are the running meeting notes:
 
 ================================================
+AboutCode meeting - 2022-06-27 - Online on Jitsi
+================================================
+
+Participants:
+
+- Jono @jyang
+- omkar
+- lf32
+- Keshav
+- Tushar @tg1999
+- Kevin @KevinJi22
+- thomas
+- ziad
+- steven
+- avishrant
+
+Agenda:
+
+- GSoC updates
+
+GSoC Status:
+
+- omkars's workbench update: Working on the views and data visualization
+  for the typescript implementation.  
+
+- lf32's scancode.io update: start with simple text and highlighting
+  and putting forward a nice UI, don't spend time on supporting
+  binaries just yet. Developed Views and Tweaking around Templates,
+  see https://github.com/nexB/scancode.io/pull/450 for more details
+  and discussions.
+
+- Kevins update on scancode toolkit external licenses: external licenses
+  are being added successfully from  folders, need to upload to pypi and
+  test for this that extra license is being detected after being installed
+  from pypi.
+
+- ziad's update: opened prs for
+  Add support for CWE: https://github.com/nexB/vulnerablecode/pull/782
+  add a PyPa importer: https://github.com/nexB/vulnerablecode/pull/780
+
+- keshav's update: opened prs for
+  Deps validator and CLI support: https://github.com/nexB/vulnerablecode/pull/789
+  add osv validator: https://github.com/nexB/vulnerablecode/pull/788
+
+================================================
 AboutCode meeting - 2022-06-20 - Online on Jitsi
 ================================================
 
