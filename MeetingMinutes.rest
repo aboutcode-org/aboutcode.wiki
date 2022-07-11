@@ -13,6 +13,58 @@ Participants:
 
 - Jono @jyang
 - omkar
+- Tushar @tg1999
+- Kevin @KevinJi22
+- Ayan @AyanSinhaMahapatra
+- ziad
+- steven
+- lf32
+
+Agenda:
+
+- GSoC updates
+- scancode relase
+
+GSoC Status:
+
+- omkar's workbench update: Fixed querying issues,
+  worked on path and column selection
+
+- kevin's scancode update: added a CI job that installs
+  licenses and tests license detection
+
+- ziad's update: Add fireeye importer , add GSD test
+
+- keshav's update: off this week for final exams
+
+- lf32's scancode.io update: improved ui for
+  scancode.io license detection view
+
+Discussion:
+
+- licening issue in https://github.com/nexB/vulnerablecode/issues/792,
+  have to ask dennis. Also ask for the licensing data at
+  https://github.com/mandiant/Vulnerability-Disclosures
+
+- Add license index checks for licenses installed by wheel or
+  folder. We could either keep these checks when reindexing
+  licenses (if it doesn't take more than 20-30 seconds), else
+  we can have this as seperately and recommend to run these
+  after adding licenses.
+
+- If we highlight based on start and end line, it will be easier
+  but not as correct. Full lines aren't matched, partial matches
+  are not displayed accurately in this case. We should organize
+  a UI review session.
+
+================================================
+AboutCode meeting - 2022-07-05 - Online on Jitsi
+================================================
+
+Participants:
+
+- Jono @jyang
+- omkar
 - lf32
 - Keshav
 - Tushar @tg1999
