@@ -5,6 +5,63 @@ Join us at https://meet.jit.si/AboutCode
 
 Here are the running meeting notes:
 
+================================================
+AboutCode meeting - 2022-07-25 - Online on Jitsi
+================================================
+
+Participants:
+
+- Jono @jyang
+- omkar @OmkarPh
+- Tushar @tg1999
+- Kevin @KevinJi22
+- keshav @keshav-space
+- Ayan @AyanSinhaMahapatra
+- ziad @ziadhany
+- akhil @lf32
+- Thomas @tdruez
+
+Agenda:
+
+- GSoC updates
+- workbench build
+- lf32 issue
+- license detection testing
+- GSoC evaluation
+
+GSoC Status:
+
+- omkar's workbench update: 
+  Filetree customizations, History, Build improvements,
+  Chart view and other minor things
+
+- kevin's scancode update: 
+  added validation during index creation time to check new licenses/rules
+
+- ziad's update:
+  npm importer - improver migration
+
+- keshav's update:
+  add GitHub validator
+  add test for GitHub validator
+  enable supported ecosystem listing in CLI
+
+- lf32's scancode.io update:
+  added resource navigation buttons
+  https://github.com/nexB/scancode.io/pull/469
+  tried to fix highligting issues
+
+Discussion:
+
+- Hyperlink upstream package repos in lockfiles
+  see https://github.com/nexB/scancode.io/issues/403#issuecomment-1194318783
+  Limitations in ace editor for hyperlinks and highlighting, but
+  cannot replace it as it has useful functions. But the license detection
+  app should not use/be constrained by ace editor
+
+- See examples of building LicenseIndex from a hanful of rules.
+  https://github.com/nexB/scancode-toolkit/blob/develop/tests/licensedcode/test_match.py#L1349
+
 
 ================================================
 AboutCode meeting - 2022-07-18 - Online on Jitsi
