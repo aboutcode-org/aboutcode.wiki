@@ -6,6 +6,66 @@ Join us at https://meet.jit.si/AboutCode
 Here are the running meeting notes:
 
 ================================================
+AboutCode meeting - 2022-08-01 - Online on Jitsi
+================================================
+
+Participants:
+
+- Jono @jyang
+- omkar @OmkarPh
+- Tushar @tg1999
+- Kevin @KevinJi22
+- Ayan @AyanSinhaMahapatra
+- ziad @ziadhany
+- akhil @lf32
+- Thomas @tdruez
+- steven @majurg
+
+Agenda:
+
+- GSoC updates
+- scancode release
+
+GSoC Status:
+
+- omkar's workbench update:
+  Worked on Column filters for table view & SQlite imports (History adjustments)
+
+- kevin's scancode update:
+  modified rule and license validation based on Phillippe and Jono’s comments
+
+- ziad's update:
+  Refactor Gitimporter using fetchcode
+
+- keshav's update:
+  
+
+- lf32's scancode.io update:
+  fixed nexB/scancode.io#293, failing tests for nexB/scancode.io#450
+
+Discussion:
+
+- trying to keep a clone and update is a premature optimization,
+  better to clone each time (even CIs do this as it can be complicated
+  and problematic otherwise)
+
+- we need to use different colors for each matched text, this could be also
+  different backgrounds. This has to be implemented, have to create a new
+  tokenization func & class that can accommodate multiple matches 
+
+- Added license/package and other column buttons. Some issues: wrapping should
+  be word based, some empty lines are present between license keys. Import button
+  could be moved to the left.
+
+- Would be nice if we can build workbench from source for mac/windows/linux.
+  Links for test and builds for workbench:
+  https://github.com/inveniosoftware/intbitset/blob/master/.github/workflows/test-and-build.yml
+  https://github.com/WojciechMula/pyahocorasick/blob/master/.github/workflows/test-and-build.yml
+  https://github.com/nexB/scancode-toolkit/blob/develop/.github/workflows/scancode-release.yml
+
+- 
+
+================================================
 AboutCode meeting - 2022-07-25 - Online on Jitsi
 ================================================
 
