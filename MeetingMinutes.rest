@@ -6,6 +6,58 @@ Join us at https://meet.jit.si/AboutCode
 Here are the running meeting notes:
 
 ================================================
+AboutCode meeting - 2022-08-08 - Online on Jitsi
+================================================
+
+Participants:
+
+- Jono @jyang
+- omkar @OmkarPh
+- Tushar @tg1999
+- Ayan @AyanSinhaMahapatra
+- ziad @ziadhany
+- akhil @lf32
+- Thomas @tdruez
+- Avishrant @AvishrantSh
+
+Agenda:
+
+- GSoC updates
+
+GSoC Status:
+
+- omkar's workbench update:
+  landing page, buttons above functional, shows header information in
+  another page. Looking into newer formats.
+
+- ziad's update:
+  Refactor Gitimporter using fetchcode
+
+- keshav's update:
+  add VulnerableCodeDataSource
+  add OSS-Index DataSource
+
+- lf32's scancode.io update:
+  worked on highlighting matches together in a single text (WIP)
+
+Discussion:
+
+- workbench progress reviewed. Landing page UI changes made, buttons above table view
+  for file/copyright/license/package filters is functional now.
+
+- have started supporting newer output format versions in workbench. Header information
+  is now shown in a new tab, the recent 31.x.x releases have more data structure changes
+  that we have to support majorly.
+
+- For scantext in scancode.io details tab with all details would be nice.
+  Along with a highlight tab merge these different matches highlighted which
+  is already present.
+
+- Have to revamp tabular outputs by deprecating the current csv output
+  and introducing seperete csv outputs for files/packages/dependencies.
+  Also introduce xlsx output. See #3043 for more info.
+
+================================================
 AboutCode meeting - 2022-08-01 - Online on Jitsi
 ================================================
 
