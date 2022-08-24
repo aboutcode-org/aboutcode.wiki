@@ -6,6 +6,60 @@ Join us at https://meet.jit.si/AboutCode
 Here are the running meeting notes:
 
 ================================================
+AboutCode meeting - 2022-08-22 - Online on Jitsi
+================================================
+
+Participants:
+
+- Jono @jyang
+- omkar @OmkarPh
+- Tushar @tg1999
+- Ayan @AyanSinhaMahapatra
+- ziad @ziadhany
+- akhil @lf32
+- @keshavspace
+- @tdruez
+- phillipe @pombredanne
+
+Agenda:
+
+- GSoC updates
+
+GSoC Status:
+
+- omkar's workbench update:
+  Created automatic release using github actions & dropzone for files
+
+- lf32's scancode.io update:
+  Highlight license matches
+
+- ziad's update:
+  migrate rust importer
+
+Discussion:
+
+- Rust version ranges are not present in univers, they
+  are semver like, but that is for versions, and so we
+  have to create one Cargo VersionRange for this.
+
+- Can we create a generic version range for most of
+  the semver cases? Not sure whether we can have a generic
+   
+- Download release archives of the new workbench prototype
+  here: https://github.com/OmkarPh/scancode-workbench/releases/tag/v4.0.0betaPowershell2
+  and give it a try. And also report and gice feedback.
+
+- On the scancode.io license text detection project, we can now
+  highlight matches. Few points on improvement:
+  1. Also support overlapping matches
+  2. Seperate template code from views.py
+  3. Fix the details page such that it is for one match
+  4. make the highlighting continious, i.e. the stopwords/punctuation/symbols
+     beetween matched words should be highlighted (but not other unmatched words)
+
+- Discussion on the new LicenseDetection format next week monday.  
+
+================================================
 AboutCode meeting - 2022-08-15 - Online on Jitsi
 ================================================
 
