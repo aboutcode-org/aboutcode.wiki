@@ -11,6 +11,56 @@ AboutCode meeting - 2022-08-22 - Online on Jitsi
 
 Participants:
 
+- omkar @OmkarPh
+- Tushar @tg1999
+- Ayan @AyanSinhaMahapatra
+- ziad @ziadhany
+- akhil @lf32
+- @keshavspace
+- Thomas @tdruez
+- phillipe @pombredanne
+- Steven @majurg
+
+Agenda:
+
+- GSoC updates
+
+GSoC Status:
+
+- omkar's workbench update:
+  Created packages > dependencies page (Top level packages overview)
+
+- ziad's update:
+  Add support for rust ranges
+
+- lf32's update:
+  improve layout for license details
+
+- keshav's update:
+  Streamline VulnTotal CLI
+  support JSON and YAML output
+  add support for grouping Vulnerability by CVE
+
+Discussion:
+
+- Rust deps requirements doc: https://doc.rust-lang.org/cargo/reference/specifying-dependencies.html
+
+- Demo by keshav of vultotal CLI: by giving a pURL by CLI, the tool shows the affected
+  and fixed packages and this is grouped by CVE.
+
+- Demo by omkar of workbench prototype: showing top level packages and dependencies,
+  pakages and their dependencies nexted in the left, json data showed in the right.
+  (Phillipe: could be yaml, and show packages by their pURL in the left)
+
+- We need to also return URL links to RULEs in scancode itself at it is problematic
+  to build these URLs elsewhere.
+
+================================================
+AboutCode meeting - 2022-08-22 - Online on Jitsi
+================================================
+
+Participants:
+
 - Jono @jyang
 - omkar @OmkarPh
 - Tushar @tg1999
