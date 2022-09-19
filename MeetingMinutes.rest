@@ -6,6 +6,59 @@ Join us at https://meet.jit.si/AboutCode
 Here are the running meeting notes:
 
 ================================================
+AboutCode meeting - 2022-09-12 - Online on Jitsi
+================================================
+
+Participants:
+
+- omkar @OmkarPh
+- Tushar @tg1999
+- Ayan @AyanSinhaMahapatra
+- ziad @ziadhany
+- akhil @lf32
+- @keshavspace
+- Thomas @tdruez
+- phillipe @pombredanne
+- Steven @majurg
+
+Agenda:
+
+- GSoC updates
+
+GSoC Status:
+
+- omkar's workbench update:
+  Dependencies-packages page grouped by types
+  UI updates on Packages view
+
+- ziad's update:
+  git importer
+  
+- lf32's update:
+  licensetext UI update
+  
+- keshav's update:
+  vulntotal benchmarking
+
+Discussion:
+
+- scantext UI update:
+  We should have a link between the license-expressions on the left and
+  the text and highlighting on the right, as otherwise it can be difficult
+  to connect. One way could be applying a background color on the left
+  same as the text background highlight on the right.
+
+- workbench package view:
+  we should have the heading for dependencies without packages indicate
+  this clearly, and not just be 'other packages'. Also show dependencies
+  and packages by their pURL directly and use the library for parsing
+  recreating the strings.
+
+- We need to discuss and create Version Range class for
+  github importer in vers after looking at the version
+  range exapmles in more detail.
+
+================================================
 AboutCode meeting - 2022-08-22 - Online on Jitsi
 ================================================
 
