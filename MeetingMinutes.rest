@@ -6,6 +6,37 @@ Join us at https://meet.jit.si/AboutCode
 Here are the running meeting notes:
 
 ================================================
+AboutCode meeting - 2022-10-03 - Online on Jitsi
+================================================
+
+Participants:
+
+- Tushar @tg1999
+- Ayan @AyanSinhaMahapatra
+- Jono Yan @jyang
+- phillipe @pombredanne
+- @keshavspace
+- omkar @OmkarPh
+
+Agenda:
+
+- vulnerablecode release
+- scancode dot release
+
+Discussion:
+
+- PRs to merge for a scancode dot release: 31.2.0
+  See https://github.com/nexB/scancode-toolkit/milestone/16
+  All PRs here are ready to merge.
+
+- Vulnerablecode v30.0.0 is released:
+  See https://github.com/nexB/vulnerablecode/releases/tag/v30.0.0 
+  for details.
+
+- Omkar: need phillipe's review on https://github.com/nexB/scancode-workbench/pull/532
+  to merge.
+
+================================================
 AboutCode meeting - 2022-09-12 - Online on Jitsi
 ================================================
 
