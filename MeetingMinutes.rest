@@ -6,6 +6,53 @@ Join us at https://meet.jit.si/AboutCode
 Here are the running meeting notes:
 
 ================================================
+AboutCode meeting - 2022-10-31 - Online on Jitsi
+================================================
+
+Participants:
+
+- Tushar @tg1999
+- Ayan @AyanSinhaMahapatra
+- Jono Yan @jyang
+- phillipe @pombredanne
+- @keshavspace
+- omkar @OmkarPh
+
+Agenda:
+
+- new repos and releases
+- model sync between projects
+
+Discussion:
+
+- new pipeline in scancode.io to check for vulneribilities
+- nexB/purldb with minecode and packagedb
+- visitors: fetching data from package indexes
+- mappers: transforms data into a scancode package model
+- checks if purls actually exist
+
+================================================
+AboutCode meeting - 2022-10-10 - Online on Jitsi
+================================================
+
+Participants:
+
+- Tushar @tg1999
+- Ayan @AyanSinhaMahapatra
+- Jono Yan @jyang
+- phillipe @pombredanne
+- keshav @keshavspace
+- omkar @OmkarPh
+
+Agenda:
+
+- clarity scoring
+- scancode versions/clearlydefined
+- unknown references to packages
+- matching/repo of scans
+- workbench update
+
+================================================
 AboutCode meeting - 2022-10-03 - Online on Jitsi
 ================================================
 
