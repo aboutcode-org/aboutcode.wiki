@@ -6,6 +6,27 @@ Join us at https://meet.jit.si/AboutCode
 Here are the running meeting notes:
 
 ================================================
+AboutCode meeting - 2022-11-07 - Online on Jitsi
+================================================
+
+Participants:
+
+- Tushar @tg1999
+- Ayan @AyanSinhaMahapatra
+- omkar @OmkarPh
+- phillipe @pombredanne
+
+- @keshavspace
+- Jono Yan @jyang
+
+Agenda:
+
+- scancode license PRs, other issues before next release
+- nuget inspecter dependency resolution
+- executable for scancode.io/toolkit
+- shared model: experimenting 
+
+================================================
 AboutCode meeting - 2022-10-31 - Online on Jitsi
 ================================================
 
