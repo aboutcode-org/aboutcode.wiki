@@ -6,6 +6,24 @@ Join us at https://meet.jit.si/AboutCode
 Here are the running meeting notes:
 
 ================================================
+AboutCode meeting - 2022-11-21 - Online on Jitsi
+================================================
+
+Participants:
+
+- Tushar @tg1999
+- Ayan @AyanSinhaMahapatra
+- phillipe @pombredanne
+
+Agenda:
+
+- New license detection: A beta release of version 32. It will be major change that will need some changes at scancode.io
+- New license detection
+    - Top level detection is implemented
+    - A lot of license detection process that depends on resource level
+    - A model object can be de-serialized from JSON.
+
+================================================
 AboutCode meeting - 2022-11-07 - Online on Jitsi
 ================================================
 
