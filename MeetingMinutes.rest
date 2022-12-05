@@ -5,6 +5,34 @@ Join us at https://meet.jit.si/AboutCode
 
 Here are the running meeting notes:
 
+
+================================================
+AboutCode meeting - 2022-12-05 - Online on Jitsi
+================================================
+
+Participants:
+
+- Tushar @tg1999
+- C35
+- Chirag
+- phillipe @pombredanne
+
+Agenda:
+
+- Chirag is looking for good first issues to work on
+  - Tushar and Philippe pointed out that we may have a few bite-sized good first issues possibly with https://github.com/nexB/vulnerablecode/issues/597
+  - Such as project_kb_msr2019. You should reach out online for extra details.
+
+- Philippe working on paper and design for federated data collection and sharing
+- public release of matchcode: Jone and Philippe are working on it. Likely to be done in the purldb repo
+  
+
+- Tushar and Philippe discussed VCIO where we can have conflicting advisory ranges. We may need to keep track of which advisory reports which range
+
+- Philippe went Friday to an event in Brussels https://swforum.eu/events/open-source-workshops-computing-sustainability and met with multiple users and possible backers of our projects.
+
+
+
 ================================================
 AboutCode meeting - 2022-11-21 - Online on Jitsi
 ================================================
