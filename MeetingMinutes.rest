@@ -5,6 +5,67 @@ Join us at https://meet.jit.si/AboutCode
 
 Here are the running meeting notes:
 
+================================================
+AboutCode meeting - 2022-12-19 - Online on Jitsi
+================================================
+
+Participants:
+
+- Tushar @tg1999
+- Ayan @AyanSinhaMahapatra
+- akhil @lf32
+- jay @35C4n0r
+- phillipe @pombredanne
+- swastik sharma
+
+Agenda:
+
+- dark mode in scancode.io
+- scantext PR
+- nuget inspector
+- scancode-toolkit release
+
+Discussion:
+
+- work on scancode license detection follow up PR is almost
+  complete except a few minor improvements, we should be able to
+  do the final review tomorrow, and try to get a beta release out
+  this week. 
+
+- more checks in scantext? also tests are not completed. It can
+  be done in the open PR too if these are critical, otherwise can
+  be done in subsequent PRs too. 
+
+- dark mode in scancode.io:
+  https://blog.openreplay.com/implementing-dark-mode-with-bulma/
+  this will be also in vulnerablecode, we can also thinka  about
+  making a common UI repo, as this is reused in scancode.io. 
+  vulnerablecode and now also in purlDb.
+
+- On https://github.com/nexB/fetchcode/issues/64: it would be better
+  to introduce some parameters here to do this rather than removing
+  the code. 
+
+- minimal first version out of nuget-inspector, we got some issues
+  reported and we have something which works better now, added support
+  for metadata and target frameworks. PR: nexB/nuget-inspector#9
+
+================================================
+AboutCode meeting - 2022-12-12 - Online on Jitsi
+================================================
+
+Participants:
+
+- Tushar @tg1999
+- Ayan @AyanSinhaMahapatra
+- Jono Yang @jyang
+- phillipe @pombredanne
+
+Agenda:
+
+- license sync script bugs
+- scancode release
+
 
 ================================================
 AboutCode meeting - 2022-12-05 - Online on Jitsi
