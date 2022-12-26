@@ -12,6 +12,26 @@ AboutCode meeting - 2022-12-19 - Online on Jitsi
 Participants:
 
 - Tushar @tg1999
+- Chirag Bablani
+- swastik sharma
+- Omkar
+- Hritik
+
+Agenda:
+
+- Packaging issues discovered in scancode.io
+
+Discussion:
+
+- Swastik brought up the breaking of the packaging library in scancode.io https://github.com/nexB/scancode.io/issues/576 
+
+================================================
+AboutCode meeting - 2022-12-19 - Online on Jitsi
+================================================
+
+Participants:
+
+- Tushar @tg1999
 - Ayan @AyanSinhaMahapatra
 - akhil @lf32
 - jay @35C4n0r
