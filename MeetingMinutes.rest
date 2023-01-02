@@ -5,6 +5,50 @@ Join us at https://meet.jit.si/AboutCode
 
 Here are the running meeting notes:
 
+
+================================================
+AboutCode meeting - 2023-01-02 - Online on Jitsi
+================================================
+
+**Participants**:
+
+- Tushar @tg1999
+- Hritik @Hritik14
+- ajay @35C4n0r
+- phillipe @pombredanne
+- swastik sharma @swastkk
+- Keshav @keshavspace
+
+
+
+**Agenda**:
+
+- Hritik
+  - nothing
+
+- Swastik Sharma
+  - SCIO: Issue on SCIO problem with installing with LegacyVersion and SPDX
+    These are due to https://github.com/pypa/packaging/issues/530 solved with https://github.com/nexB/packvers/    
+    and the SPDX tools uypdates https://github.com/nexB/scancode-toolkit/pull/3173
+    
+- Keshav
+  - VCIO: discuss https://hex.pm/ and Exlixir advisory
+
+- Philippe
+  - SCIO/SCTK: SPDX library issues
+  - Get ready for planning next week
+
+- Tushar:
+  - VCIO: About a day away to get all importers migrated for VC
+  - VCIO: made release for VC 31
+  - VCIO: Will need hex in GH importer alright
+
+- 35C/Ajay
+  - FetchCode: made 2 pr in FetchCode
+  - question wrt. https://github.com/nexB/scancode-toolkit/issues/3138
+    A: there are some likely updates in https://github.com/nexB/scancode-toolkit/pull/3150
+  - Question: what are scancode toolkit plugins?
+
 ================================================
 AboutCode meeting - 2022-12-26 - Online on Jitsi
 ================================================
@@ -34,7 +78,7 @@ Participants:
 - Tushar @tg1999
 - Ayan @AyanSinhaMahapatra
 - akhil @lf32
-- jay @35C4n0r
+- ajay @35C4n0r
 - phillipe @pombredanne
 - swastik sharma
 
