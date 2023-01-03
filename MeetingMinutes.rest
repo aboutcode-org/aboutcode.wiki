@@ -14,7 +14,7 @@ AboutCode meeting - 2023-01-02 - Online on Jitsi
 
 - Tushar @tg1999
 - Hritik @Hritik14
-- ajay @35C4n0r
+- Jay @35C4n0r
 - phillipe @pombredanne
 - swastik sharma @swastkk
 - Keshav @keshavspace
