@@ -7,6 +7,120 @@ Here are the running meeting notes:
 
 
 ================================================
+AboutCode meeting - 2023-01-16 - Online on Jitsi
+================================================
+
+**Participants**:
+
+- Tushar @tg1999
+- phillipe @pombredanne
+- Keshav @keshavspace
+- Ayan @AyanSinhaMahapatra
+- swastik sharma @swastkk
+- Jay @35C4n0r
+- Shrey Parekh
+- Shrijal Acharya
+
+**Agenda**:
+
+- GSoC
+- corrupted advisories
+- yaml output
+- scancode toolkit reference scans
+- packaging and operating system support
+- cylconedx input in scancode.io
+
+Discussion:
+
+- Need to review swastik's PR: https://github.com/nexB/python-inspector/pull/119
+
+- should we use both cyclonedx libraries from the cyclonedx-python and the
+  hoppr library? - Keshav
+  links: https://gitlab.com/hoppr/hoppr-cyclonedx-models/ and https://github.com/CycloneDX/cyclonedx-python
+  short term: working with these projects to merge features
+  We don't use XML and don't care about old versions.
+  The hoppr library does for the last 2 cyclonedx versions, and it uses the
+  JSON schema to create the models.
+  We can start using hoppr/hoppr-cyclonedx-models in scancode.io and then maybe
+  later we can use it in scancode-toolkit too.
+
+- JSON to XML conversion for cyclonedx -> library exists which works as a single
+  executable in linux/windows/mac.
+
+- advisories which were imported by previous importers, which aren't compatible to
+  current models. We can delete everything from a importer, when we are reimporting
+  from the same. There's a problem of stale and outdated data, and there's a problem
+  of not discarding data that is used elsewhere also. We can consider archiving
+  for this, or consider adding a `deprecated` flag.
+
+- more people running non-intel architechture, which doesn't work
+  The key thing would be a single executable: like Jono's work on
+  a scancode.io appimage. We should also have app archives for all
+  python versions which is python 3.7-3.11 and in linux/mac/windows.
+  No arm for now, but would be nice. Another thing would be 
+  https://github.com/nexB/scancode-toolkit/issues/3205
+  If we are using other libraries, we have to write wrappers on them
+  to match the same API. Serializing is another problem.
+  Pyahocorasick is going to be the hardest, as this is a trie structure
+  and saving/loading from disk is not simple.
+
+- https://github.com/nexB/aboutcode/wiki/GSOC-2023 GSoC project ideas
+  were discussed, and we need to further edit this and make all the projects
+  have a clear goal and some detailed instructions to explain them better,
+  Ideas related to vulnerablecode will be discussed in the vulnerabelcode call
+  tomorrow see https://github.com/nexB/vulnerablecode/wiki/WeeklyMeetings.
+
+- We uncovered that the scancode yaml output does not produce valid yaml in certain
+  cases where there are license references and/or matched text in the yaml output
+  and the license text has whitespaces/blank lines. for example, happens in the case
+  of apache-2.0 license text. The solution can't be just to remove whitespaces as they
+  are important, but the check has to be done at saneyaml and we have to produce valid
+  yaml there.
+
+- scancode-toolkit-reference-scan scripts are not working because of the dependency
+  issues present while pip installing older versions, and maybe we should be using git
+  checkout instead of pip install here.
+
+================================================
+AboutCode meeting - 2023-01-16 - Online on Jitsi
+================================================
+
+**Participants**:
+
+- Tushar @tg1999
+- Jay @35C4n0r
+- phillipe @pombredanne
+- swastik sharma @swastkk
+- Keshav @keshavspace
+- Ayan @AyanSinhaMahapatra
+- Jono @jyang
+- Akhil @lf32
+- Heet Dhorajiya
+
+**Agenda**:
+
+- scancode.io appimage
+- dependency issues
+- scancode-toolkit release
+- GSoC project ideas
+- skeleton
+
+Discussion:
+
+- https://github.com/nexB/scancode.io/tree/scancode.io-appimage/etc/scripts/appimage-build
+
+- https://github.com/nexB/skeleton#usage
+
+- Tushar Goel says:assert req is None or isinstance(req, Requirement), req 
+
+- https://github.com/nexB/python-inspector/pull/115
+
+- https://github.com/nexB/packvers/issues/2
+
+- https://www.tdcommons.org/dpubs_series/5632/
+
+
+================================================
 AboutCode meeting - 2023-01-02 - Online on Jitsi
 ================================================
 
