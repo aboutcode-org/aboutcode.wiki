@@ -3,6 +3,10 @@ See https://www.timeanddate.com/worldclock/meeting.html to get the time in your 
 
 Join us at https://meet.jit.si/AboutCode
 
+The current meeting notes is at:
+
+- https://github.com/nexB/aboutcode/wiki/MeetingMinutes
+
 This is meeting minutes from all meetings in 2022:
 
 ================================================
