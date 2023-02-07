@@ -9,7 +9,6 @@ The current meeting notes is at:
 
 Here are the running meeting notes:
 
-
 ================================================
 AboutCode meeting - 2021-12-13 - Online on Jitsi
 ================================================
