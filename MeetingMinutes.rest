@@ -3,6 +3,11 @@ See https://www.timeanddate.com/worldclock/meeting.html to get the time in your 
 
 Join us at https://meet.jit.si/AboutCode
 
+Old meeting notes been moved to:
+
+- [Meeting Minutes for 2021](MeetingMinutes2021)
+- [Meeting Minutes for 2022](MeetingMinutes2022)
+
 Here are the running meeting notes:
 
 ================================================
