@@ -1,3 +1,15 @@
+We meet online on Mondays at **16:00 UTC** as a reference.
+See https://www.timeanddate.com/worldclock/meeting.html to get the time in your timezone.
+
+Join us at https://meet.jit.si/AboutCode
+
+The current meeting notes is at:
+
+- https://github.com/nexB/aboutcode/wiki/MeetingMinutes
+
+Here are the running meeting notes:
+
+
 ================================================
 AboutCode meeting - 2021-12-13 - Online on Jitsi
 ================================================
