@@ -5,6 +5,51 @@ Join us at https://meet.jit.si/AboutCode
 
 Here are the running meeting notes:
 
+================================================
+AboutCode meeting - 2023-02-06 - Online on Jitsi
+================================================
+
+**Participants**:
+
+- Tushar @tg1999
+- Keshav @keshavspace
+- Ayan @AyanSinhaMahapatra
+- swastik sharma @swastkk
+- Jay @35C4n0r
+- Akhil @lf32
+- Omkar @OmkarPh
+
+**Agenda**:
+
+- GSoC
+- Misc
+ 
+**Discussion**:
+
+- purldb still has to be updated with latest scancode and in a stable state
+  for us to start adding good first issues there, so maybe this is better to
+  do a month later. Meanwhile we can mark good first issues in other repositories,
+  in vulnerablecode, scancode-toolkit, scancode.io etc for first time contributors.
+
+- Conclusions pipeline: Conclusions/alerts/review/to-do items in scancode.io is a
+  workflow where we can review detections which are incorrect or needs careful
+  manual review and where the data can be updated in place. This was asked as a
+  tentative GSoC project but we are still finalizing the project ideas and it is
+  advised to start looking at the project ideas list after aboutcode is selected
+  at GSoC.
+
+- https://github.com/nexB/python-inspector/pull/119 was opened by swastik which
+  was failing tests, as live packages are used for python-inspector tests and we
+  need to regen these, we will also add this to the documentation.
+
+- Akhil has updated https://github.com/nexB/scancode.io/pull/450 with binary file
+  support and replaced the `Scan Text` button with a `Utilities` drop down with the
+  `Detect License` option which goes to `/scantext/`.
+
+- Phillipe needs to review https://github.com/nexB/scancode-workbench/pull/532, and
+  please use scancode v31 with this as v32 is not supported yet here, see
+  https://scancode-toolkit.readthedocs.io/en/latest/explanations/license-detection-reference.html
+  for more updates there.
 
 ================================================
 AboutCode meeting - 2023-01-23 - Online on Jitsi
