@@ -5,8 +5,8 @@ Join us at https://meet.jit.si/AboutCode
 
 Old meeting notes been moved to:
 
-- [Meeting Minutes for 2021](MeetingMinutes2021)
-- [Meeting Minutes for 2022](MeetingMinutes2022)
+- [Meeting Minutes for 2021](https://github.com/nexB/aboutcode/wiki/MeetingMinutes2021)
+- [Meeting Minutes for 2022](https://github.com/nexB/aboutcode/wiki/MeetingMinutes2022)
 
 Here are the running meeting notes:
 
