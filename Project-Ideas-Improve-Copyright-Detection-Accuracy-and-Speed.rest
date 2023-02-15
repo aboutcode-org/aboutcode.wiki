@@ -1,25 +1,28 @@
-Improve Copyright detection accuracy and speed in ScanCode
+Improve Copyright detection speed and accuracy in ScanCode
 ==========================================================
 
-Copyright detection is reasonably good, but it is the slowest scanner in ScanCode.
-It is based on NLTK part of speech (PoS) tagging and a copyright grammar. 
-The exact start and end lines where a copyright is found are approximate. 
+Copyright detection is the slowest scanner in ScanCode.
+It is based on Pygmars, derived from NLTK part of speech (PoS) tagging to
+build a copyright lexer and grammar and makes extensive usage of regex.
 
-The goal of this project is to refactor Copyright detection for speed and
-simplicity possibly implementing a new parser (PEG?, etc.) or re-implementing
-core elements in Rust with a Python binding for speed or using a fork of NLTK
-or any other tool to be faster and more accurate.
+The goal of this project is to:
+- improve Copyright detection speed by using the Google re2 high performance
+  regex engine and its python bindings and
+- add support for collecting copyright names with unicode accents (such as German umlauts)
+- using re2 experiment with ahead-of-time regex compilation with the re2 Set feature
+- still ensure that the code works in a slower, degraded fashion without re2 installed
+  (e.g., using the standard re module)
 
-This would include also keeping track of line numbers and offsets where
-copyrights are found in a text of binary file.
-
-This requires to embrace the surprising complexity and ambiguity of parsing what looks on the surface as simple copyright statements. Luckily and to help you in your quests, we have over 3000 tests available and potentially 9M of scans that could be used as a basis to drive novel data-driven approaches.  
+This requires to embrace the surprising complexity and ambiguity of parsing what looks
+on the surface as simple copyright statements. Luckily and to help you in your quests,
+we have over 3000 tests available and potentially 9M of scans to use as a safety net.
 
 - **Level**
     - Advanced
 - **Tech**
-    - Python, Rust, Go?
+    - Python + re2 (C/C++)
 - **URLS**
     - https://github.com/nexB/scancode-toolkit/tree/develop/src/cluecode
 - **Mentors**
     - @JonoYang https://github.com/JonoYang
+    - @pombredanne https://github.com/pombredanne
