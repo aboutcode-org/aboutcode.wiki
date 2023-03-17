@@ -2,9 +2,9 @@
 Thank you for your interest in creating technical documentation for aboutcode.org!
 These are the projects which will be the focus of GSoD 2023:
 
-- `vulnerablecode <https://github.com/nexB/vulnerablecode>`_.
+- `VulnerableCode <https://github.com/nexB/vulnerablecode>`_.
 - `PurlDB <https://github.com/nexB/purldb>`_
-- `scancode-toolkit <https://github.com/nexB/scancode-toolkit>`_ and `scancode.io <https://github.com/nexB/scancode.io>`_
+- `ScanCode-Toolkit <https://github.com/nexB/scancode-toolkit>`_ and `ScanCode.io <https://github.com/nexB/scancode.io>`_
 
 OUR EXPECTATIONS
 ----------------
