@@ -142,7 +142,7 @@ See also the official `GSoD timeline <https://developers.google.com/season-of-do
 LINKS
 -----
 
-- `element chatroom for GSoD <https://matrix.to/#/#aboutcode-org_gsod-season-of-docs:gitter.im>`_ (please ask questions here if you want to ask questions about the GSoD process)
+- `element chatroom for GSoD <https://matrix.to/#/#aboutcode-org_gsod-season-of-docs:gitter.im>`_ (if you want to ask questions about GSoD or the GSoD process)
 - `general chat for aboutcode <https://matrix.to/#/#aboutcode-org_discuss:gitter.im>`_
 - `vulnerablecode GitHub Repository <https://github.com/nexB/vulnerablecode>`_
 - `vulnerablecode RTD Documentation <https://vulnerablecode.readthedocs.io/en/latest/>`_
