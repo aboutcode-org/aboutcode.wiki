@@ -1,6 +1,10 @@
 
-Thank you for your interest in creating technical documentation for `scancode-toolkit <https://github.com/nexB/scancode-toolkit>`_ and `vulnerablecode <https://github.com/nexB/vulnerablecode>`_.
+Thank you for your interest in creating technical documentation for aboutcode.org!
+These are the projects which will be the focus of GSoD 2023:
 
+- `vulnerablecode <https://github.com/nexB/vulnerablecode>`_.
+- `PURLdb <https://github.com/nexB/purldb>`_
+- `scancode-toolkit <https://github.com/nexB/scancode-toolkit>`_ and `scancode.io <https://github.com/nexB/scancode.io>`_
 
 OUR EXPECTATIONS
 ----------------
@@ -8,23 +12,23 @@ OUR EXPECTATIONS
 Technical Writing Experience
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+Having sufficient technical writing experience is a must to participate in Google Season of Docs. 
+
 You should have been actively writing technical documentation, and have multiple publicly
-available samples of your work.
+available samples of your work. They could be:
 
-Familiarity with scancode-toolkit or vulnerablecode
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+- Documentation work for projects/organizations
+- Works samples if you are a technical documentation writer
+- Blog posts on technical topics
+- Other Tutorials/Guides you have authored
+- API documentation authored by you
 
-You will need to learn how scancode-toolkit works, its functions and features in order to write
-effective and useful technical documentation. We currently have some basic documentation at
-`scancode-toolkit.readthedocs.io <https://scancode-toolkit.readthedocs.io/en/stable/>`_.
-
-You will need to learn how vulnerablecode works, its functions and features in order to write
-effective and useful technical documentation. We currently have some basic documentation at
-`vulnerablecode <https://vulnerablecode.readthedocs.io/en/latest/>`_.
-
-You will also need to know or learn the key concepts of Software Composition Analysis in order
-to understand your audience. You will need to install and run scancode-toolkit or vulnerablecode
-or both locally on your own computer.
+And anything else that can be categorized as technical documentation. Note that GSoD is for
+reasonably experienced technical writers who have decent experience, so if you are just starting
+your documentation journey or only have a couple of blog posts, you might not be a good fit for
+this program. And this lowers your chance of getting selected as all participating organizations
+typically receive lots of interest from seasoned tech writers. You are still welcome to participate
+and contribute documentation in our projects though, we really appreciate all contributions.
 
 Familiarity with Sphinx, RTD, git/GitHub
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -32,67 +36,113 @@ Familiarity with Sphinx, RTD, git/GitHub
 You should have experience writing documentation in a Sphinx/reStructuredText environment where
 the documentation is managed side by side with the code in a GitHub project repository. We treat
 technical documentation like code, tested for successful builds and checked with linters for
-quality control.
+quality control. We are open to more suggestions here, and setting up more org-wide processes
+for documentation.
 
-Eagerness to learn about and document scancode-toolkit or vulnerablecode
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Eagerness to learn about and document our projects
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-We expect you to try out scancode-toolkit or vulnerablecode or both yourself and 
-familiarize yourself with them, and to be eager to learn and document all aspects 
-of them, particularly the How-To Guides and Tutorials.
+We expect you to try out our project(s) and understand the use cases, workflows, output data,
+UI flows or command-line options, i.e. familiarize yourself with them, and to be eager to learn
+and document all aspects of them, particularly Reference documentation, How-To Guides and Tutorials.
 
 Here are some suggestions for you to consider as documentation topics:
 
-- Did you encounter any difficulties installing scancode-toolkit locally?  Assuming that you 
+- Did you encounter any difficulties installing the project(s) locally?  Assuming that you 
   resolved them, can you improve the documentation to help others?
-- Many users of scancode-toolkit would like to have a better understanding of how license
-  detection actually works, and how the detection rules control that process. If you are 
-  willing to research that to understand it more deeply, documentation in this area would 
-  be greatly appreciated by the community.
-- Did you encounter any difficulties installing vulnerablecode locally?  Assuming that you 
-  resolved them, can you improve the documentation to help others?
+- Many users of PURLdb would like to have a better understanding of what the tool is, what
+  are it's components, how they work internally, and how it can be used in their workflows.
+  If you are willing to research that to understand it more deeply, documentation in this area
+  would be greatly appreciated by the community.
+- Did you encounter any difficulties installing and using vulnerablecode locally or from the public
+  instance?  Assuming that you resolved them, can you improve the documentation to help others?
+- Do you understand all the data attributes in the scancode-toolkit/scancode.io output data format
+  clearly? There is some documentation/doc-strings with the code/attribute definition, can you find
+  and bring them all in one place and generate a reference documentation out of it?
+- Do you understand all the specific words and concepts used in the aboutcode community? Are there
+  concepts/words which can be better explained with documentation? Will you be interested in taking
+  this up?
 - Do you understand how to interpret and get full value from these applications?  
   How would you document ways to get the most out of these tools?
 
 We use `Diataxis <https://diataxis.fr/>`_ - as a design framework for our documentation.
 
-   Reach out to us if you have any specific questions on setting up and using these tools locally
-   or in general. `Link to Gitter Chat <https://gitter.im/aboutcode-org/gsod-season-of-docs/>`_
+Reach out to us if you have any specific questions on setting up and using these tools locally
+or in general. `Link to Gitter Chat <https://matrix.to/#/#aboutcode-org_gsod-season-of-docs:gitter.im>`_
 
+Bonus Items
+~~~~~~~~~~~~
+
+These points are there only to document what makes you stand out as a prospective technical
+writer to us, but none of them are required/necessary as these are more advanced and can be
+acquired after the selection procedure (with help from us).
+
+- Familiarity with software license/vulnerabilities
+- Familiarity with python/django
+- Ability to read and understand large codebases
+- Small documentation contributions to/about our projects
+- Pointing out and suggesting fixes for gaps in our current documentation
 
 STATEMENT OF INTEREST
 ---------------------
 
-Applicants are expected to submit a Statement of Interest [`GSoD Official Template <https://developers.google.com/season-of-docs/docs/tech-writer-statement>`_]
-as a publicly viewable document, preferably in Google Docs, to pombredanne@nexb.com.
-[CC to dmclark@nexb.com and asmahapatra@nexb.com]
+Applicants are expected to submit a Statement of Interest to aboutcode, see the
+[`GSoD Official Template <https://developers.google.com/season-of-docs/docs/tech-writer-statement>`_] for more information on this.
+Also go through the `tech writer guide <https://developers.google.com/season-of-docs/docs/tech-writer-guide>`_ to make sure
+you understand the program and it's requirements.
+
+Please share your statement of interest as a publicly viewable document, preferably in Google Docs,
+to pombredanne@nexb.com [CC to dmclark@nexb.com and asmahapatra@nexb.com]. This enables us to review
+and comment on your statement of interest to ask for clarifications or suggest changes. (Make sure we
+have commenting access).
 
 It should have the following minimum sections:
 
 - `Personal Information <https://developers.google.com/season-of-docs/docs/tech-writer-statement#personal_information>`_
 - `Professional Information <https://developers.google.com/season-of-docs/docs/tech-writer-statement#professional_information>`_
+   (Important: with publicly available links to previous technical writing work) 
 - `Project Details <https://developers.google.com/season-of-docs/docs/tech-writer-statement#project_statement>`_
 
-   Note that you do not need to suggest a budget, nor do you have to suggest a timeline.
-   Both are specified in our organisation proposal linked below.
+Note that there are two stages to share a statement of interest:
 
-   - Budget: $15,000
-   - Timeline: 18 May to 21 October 2022 [`GSoD Timeline 2022 <https://developers.google.com/season-of-docs/docs/timeline>`_]
+1. before the organization selection announcement, share only your personal/professional info with your preferred choice of project.
+   this is only your draft statement of interest. (submit before 31 march)
+
+2. After the organization is selected, please update this statement of interest with the project chosen by aboutcode, with solution
+   elements, details and a breakdown of the associated tasks with their timeline. (submit before 17 april)
+
+Note that you may suggest a project, a budget and your project timeline, but this is subject to approval from aboutcode, and we
+might want to discuss this further. Also we would be taking the final decision on all matters regarding which project we want
+to go forward with, the budget we want to set and the timeline, and your suggestion merely gives us an idea of what you are
+comfortable with, and what is the general interest of participants, to help us take the final decision.
 
 IMPORTANT DATES
 ---------------
 
-- 10 May : Deadline to Submit Statement of Interest
-- 15 May : We announce our selection
-- 16 May 18 PM UTC : Google Season of Docs Technical Writing Hiring Deadline
+- March 20: Draft Statement of Interest submission to aboutcode starts
+- March 24: Aboutcode submits proposal to Google Season of Docs (publicly available)
+- March 31: Deadline to submit Draft Statement of Interest to aboutcode
+- March 31: Google announces accepted organizations
+- April 1 - April 17: More Discussion on aboutcode proposed project
+- April 17: Deadline to submit updated Statement of Interest for the selected aboutcode project
+- April 18 - May 1: Interviews with shortlisted candidates
+- May 4: We announce our technical writer selection
+- May 10: Google Season of Docs Technical Writing Hiring Deadline
+
+See also the official `GSoD timeline <https://developers.google.com/season-of-docs/docs/timeline>`_
+
+Note: All dates are for AoE timezone (Anywhere on earth).
 
 LINKS
 -----
 
-- `Organisation Proposal <https://docs.google.com/document/d/1U8CbjT6V8BET9tZ9qbe57TY7a6OL8OnmvRiXdFL7Cgc/edit#>`_
-- `Gitter Chat <https://gitter.im/aboutcode-org/gsod-season-of-docs>`_
-- `scancode-toolkit GitHub Repository <https://github.com/nexB/scancode-toolkit>`_
-- `scancode-toolkit RTD Documentation <https://scancode-toolkit.readthedocs.io/en/stable/>`_
+- `Element Chat <https://matrix.to/#/#aboutcode-org_gsod-season-of-docs:gitter.im>`_ (this is a matrix client, also subsumes gitter)
 - `vulnerablecode GitHub Repository <https://github.com/nexB/vulnerablecode>`_
 - `vulnerablecode RTD Documentation <https://vulnerablecode.readthedocs.io/en/latest/>`_
+- `PURLdb GitHub Repository <https://github.com/nexB/purldb>`_
+- `scancode-toolkit GitHub Repository <https://github.com/nexB/scancode-toolkit>`_
+- `scancode-toolkit RTD Documentation <https://scancode-toolkit.readthedocs.io/en/stable/>`_
+- `scancode.io GitHub Repository <https://github.com/nexB/scancode.io>`_
+- `scancode.io RTD Documentation <https://scancodeio.readthedocs.io>`_
 
+> **_NOTE:_** The timeline and other details are subject to change, watch this space and our element chatroom for updates.
