@@ -100,16 +100,18 @@ It should have the following minimum sections:
 
 - `Personal Information <https://developers.google.com/season-of-docs/docs/tech-writer-statement#personal_information>`_
 - `Professional Information <https://developers.google.com/season-of-docs/docs/tech-writer-statement#professional_information>`_
-   (Important: with publicly available links to previous technical writing work) 
+  (Important: with publicly available links to previous technical writing work) 
 - `Project Details <https://developers.google.com/season-of-docs/docs/tech-writer-statement#project_statement>`_
 
-Note that there are two stages to share a statement of interest:
+.. _note:
 
-1. before the organization selection announcement, share only your personal/professional info with your preferred choice of project.
-   this is only your draft statement of interest. (submit before 31 march)
+    There are two stages to share a statement of interest:
 
-2. After the organization is selected, please update this statement of interest with the project chosen by aboutcode, with solution
-   elements, details and a breakdown of the associated tasks with their timeline. (submit before 17 april)
+    1. before the organization selection announcement, share only your personal/professional info with your preferred choice of project.
+       this is only your draft statement of interest. (submit before 31 march)
+
+    2. After the organization is selected, please update this statement of interest with the project chosen by aboutcode, with solution
+       elements, details and a breakdown of the associated tasks with their timeline. (submit before 17 april)
 
 See https://github.com/nexB/aboutcode/wiki/GSOD-2023#our-project-ideas for more details on our project ideas.
 
@@ -133,7 +135,9 @@ IMPORTANT DATES
 
 See also the official `GSoD timeline <https://developers.google.com/season-of-docs/docs/timeline>`_
 
-Note: All dates are for AoE timezone (Anywhere on earth).
+.. _note:
+
+   All dates are for AoE timezone (Anywhere on earth).
 
 LINKS
 -----
@@ -147,4 +151,8 @@ LINKS
 - `scancode.io GitHub Repository <https://github.com/nexB/scancode.io>`_
 - `scancode.io RTD Documentation <https://scancodeio.readthedocs.io>`_
 
-> **_NOTE:_** The timeline and other details are subject to change, watch this space and our element chatroom for updates.
+
+.. _note:
+
+   The timeline and other details are subject to change, watch this space and our 
+   `element chatroom <https://matrix.to/#/#aboutcode-org_gsod-season-of-docs:gitter.im>`_ for updates.
