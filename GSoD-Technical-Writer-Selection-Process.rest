@@ -111,6 +111,8 @@ Note that there are two stages to share a statement of interest:
 2. After the organization is selected, please update this statement of interest with the project chosen by aboutcode, with solution
    elements, details and a breakdown of the associated tasks with their timeline. (submit before 17 april)
 
+See https://github.com/nexB/aboutcode/wiki/GSOD-2023#our-project-ideas for more details on our project ideas.
+
 Note that you may suggest a project, a budget and your project timeline, but this is subject to approval from aboutcode, and we
 might want to discuss this further. Also we would be taking the final decision on all matters regarding which project we want
 to go forward with, the budget we want to set and the timeline, and your suggestion merely gives us an idea of what you are
