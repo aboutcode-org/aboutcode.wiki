@@ -149,6 +149,7 @@ LINKS
 - `vulnerablecode chat <https://matrix.to/#/#aboutcode-org_vulnerablecode:gitter.im>`_
 - `PURLdb GitHub Repository <https://github.com/nexB/purldb>`_
 - `PURLdb chat <https://matrix.to/#/#aboutcode-org_PURLdb:gitter.im>`_
+- `PURLdb RTD documentation <https://purldb.readthedocs.io/en/stable/>` (this is placeholder docs, as we don't have any for now)
 - `scancode-toolkit GitHub Repository <https://github.com/nexB/scancode-toolkit>`_
 - `scancode-toolkit RTD Documentation <https://scancode-toolkit.readthedocs.io/en/stable/>`_
 - `scancode.io GitHub Repository <https://github.com/nexB/scancode.io>`_
