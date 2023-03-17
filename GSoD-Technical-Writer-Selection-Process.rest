@@ -12,31 +12,31 @@ OUR EXPECTATIONS
 Technical Writing Experience
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Having sufficient technical writing experience is a must to participate in Google Season of Docs. 
+Technical writing experience is a must to participate in Google Season of Docs. 
 
 You should have been actively writing technical documentation, and have multiple publicly
 available samples of your work. They could be:
 
 - Documentation work for projects/organizations
-- Works samples if you are a technical documentation writer
+- Work samples if you are a technical documentation writer
 - Blog posts on technical topics
 - Other Tutorials/Guides you have authored
 - API documentation authored by you
 
 And anything else that can be categorized as technical documentation. Note that GSoD is for
-reasonably experienced technical writers who have decent experience, so if you are just starting
-your documentation journey or only have a couple of blog posts, you might not be a good fit for
-this program. And this lowers your chance of getting selected as all participating organizations
+reasonably experienced technical writers, so if you are just starting your technical writing
+or only have a couple of blog posts, you might not be a good fit for this program.
+Lack of experience lowers your chance of getting selected as all participating organizations
 typically receive lots of interest from seasoned tech writers. You are still welcome to participate
-and contribute documentation in our projects though, we really appreciate all contributions.
+and contribute documentation in our projects anytime. We really appreciate all contributions.
 
-Familiarity with Sphinx, RTD, git/GitHub
+Familiarity with Sphinx, ReadTheDocs, git/GitHub
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 You should have experience writing documentation in a Sphinx/reStructuredText environment where
 the documentation is managed side by side with the code in a GitHub project repository. We treat
 technical documentation like code, tested for successful builds and checked with linters for
-quality control. We are open to more suggestions here, and setting up more org-wide processes
+quality control. We are open to suggestions for process improvements and setting up more org-wide processes
 for documentation.
 
 Eagerness to learn about and document our projects
@@ -50,16 +50,16 @@ Here are some suggestions for you to consider as documentation topics:
 
 - Did you encounter any difficulties installing the project(s) locally?  Assuming that you 
   resolved them, can you improve the documentation to help others?
-- Many users of PURLdb would like to have a better understanding of what the tool is, what
-  are it's components, how they work internally, and how it can be used in their workflows.
+- Many users of PurlDB would like to have a better understanding of what the tool is, 
+  it's components, how they work internally, and how it can be used in their workflows.
   If you are willing to research that to understand it more deeply, documentation in this area
   would be greatly appreciated by the community.
-- Did you encounter any difficulties installing and using vulnerablecode locally or from the public
+- Did you encounter any difficulties installing and using VulnerableCode locally or from the public
   instance?  Assuming that you resolved them, can you improve the documentation to help others?
-- Do you understand all the data attributes in the scancode-toolkit/scancode.io output data format
-  clearly? There is some documentation/doc-strings with the code/attribute definition, can you find
-  and bring them all in one place and generate a reference documentation out of it?
-- Do you understand all the specific words and concepts used in the aboutcode community? Are there
+- Do you understand all the data attributes in the ScanCode-Toolkit/ScanCode.io output data format
+  clearly? There are some documentation/doc-strings with the code/attribute definition, can you find
+  and bring them together in one place and generate reference documentation from it?
+- Do you understand all the specific words and concepts used in the AboutCode community? Are there
   concepts/words which can be better explained with documentation? Will you be interested in taking
   this up?
 - Do you understand how to interpret and get full value from these applications?  
@@ -73,12 +73,12 @@ or in general. `Link to Gitter Chat <https://matrix.to/#/#aboutcode-org_gsod-sea
 Bonus Items
 ~~~~~~~~~~~~
 
-These points are there only to document what makes you stand out as a prospective technical
+These items document what could make you stand out as a prospective technical
 writer to us, but none of them are required/necessary as these are more advanced and can be
 acquired after the selection procedure (with help from us).
 
-- Familiarity with software license/vulnerabilities
-- Familiarity with python/django
+- Familiarity with open source software licensing or vulnerabilities
+- Familiarity with Python or Django
 - Ability to read and understand large codebases
 - Small documentation contributions to/about our projects
 - Pointing out and suggesting fixes for gaps in our current documentation
@@ -107,28 +107,28 @@ It should have the following minimum sections:
 
     There are two stages to share a statement of interest:
 
-    1. before the organization selection announcement, share only your personal/professional info with your preferred choice of project.
-       this is only your draft statement of interest. (submit before 31 march)
+    1. Before the organization selection announcement, share only your personal/professional info with your preferred choice of project.
+       This is only your draft statement of interest. (submit before 31 march)
 
-    2. After the organization is selected, please update this statement of interest with the project chosen by aboutcode, with solution
-       elements, details and a breakdown of the associated tasks with their timeline. (submit before 17 april)
+    2. After organizations are announced, please update this statement of interest with the project chosen by the AboutCode team,
+       with solution elements, details and a breakdown of the associated tasks with their timeline. (submit before 17 april)
 
 See https://github.com/nexB/aboutcode/wiki/GSOD-2023#our-project-ideas for more details on our project ideas.
 
-Note that you may suggest a project, a budget and your project timeline, but this is subject to approval from aboutcode, and we
-might want to discuss this further. Also we would be taking the final decision on all matters regarding which project we want
-to go forward with, the budget we want to set and the timeline, and your suggestion merely gives us an idea of what you are
-comfortable with, and what is the general interest of participants, to help us take the final decision.
+Note that you may suggest a project, a budget and your project timeline, but this is subject to approval from the AboutCode team,
+and we might want to discuss this further. Also we will make the final decision on all matters regarding which project we want
+to go forward with, the budget we want to set and the timeline. Your suggestion gives us an idea of what you are comfortable
+comfortable and the general interest of participants, to help us make the final decision.
 
 IMPORTANT DATES
 ---------------
 
-- March 20: Draft Statement of Interest submission to aboutcode starts
+- March 20: Draft Statement of Interest submission to AboutCode starts
 - March 24: Aboutcode submits proposal to Google Season of Docs (publicly available)
-- March 31: Deadline to submit Draft Statement of Interest to aboutcode
+- March 31: Deadline to submit Draft Statement of Interest to AboutCode
 - March 31: Google announces accepted organizations
-- April 1 - April 17: More Discussion on aboutcode proposed project
-- April 17: Deadline to submit updated Statement of Interest for the selected aboutcode project
+- April 1 - April 17: More Discussion on AboutCode proposed project
+- April 17: Deadline to submit updated Statement of Interest for the selected AboutCode project
 - April 18 - May 1: Interviews with shortlisted candidates
 - May 4: We announce our technical writer selection
 - May 10: Google Season of Docs Technical Writing Hiring Deadline
