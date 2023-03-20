@@ -118,8 +118,8 @@ See https://github.com/nexB/aboutcode/wiki/GSOD-2023#our-project-ideas for more 
 .. _note:
 
    You don't have to specify the  `timeline` and `budget` sections, as we have already decided these for our org:
-   - Proposed Timeline: May 16 - October 16 (See `Technical Writing Timeline` section below)
-   - Proposed Budget: 15,000 USD (Tech Writer gets the full amount)
+      - Proposed Timeline: May 16 - October 16 (See `Technical Writing Timeline` section below)
+      - Proposed Budget: 15,000 USD (Tech Writer gets the full amount)
 
 IMPORTANT DATES
 ---------------
