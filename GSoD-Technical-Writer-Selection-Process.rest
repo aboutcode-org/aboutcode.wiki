@@ -23,6 +23,17 @@ available samples of your work. They could be:
 - Other Tutorials/Guides you have authored
 - API documentation authored by you
 
+We also want to know if your skills are aligned to what we are looking for, so here are a
+few questions to consider and discuss (and provide links for these specifically if you have
+prior experience in the same, and how this will help you write documentation for aboutcode):
+
+- Do you have experience writing documentation for specific projects/products?
+- Do you have experience writing user-facing or developer-facing documentation on projects/products?
+- Do you have blogs on technical topics?
+- Do you have articles on technical, educational topics?
+- Have you written tutorials/how-to-guides/reference docs/API documentation previously? DO you understand
+  the differences and our requirements here?
+
 And anything else that can be categorized as technical documentation. Note that GSoD is for
 reasonably experienced technical writers, so if you are just starting your technical writing
 or only have a couple of blog posts, you might not be a good fit for this program.
