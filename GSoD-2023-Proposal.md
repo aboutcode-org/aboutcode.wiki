@@ -303,10 +303,10 @@ technical writers for AboutCode.org projects.
 
 
 All of our present mentors have participated in one or more Google Summer of Code
-programs since 2015, we also have 3 org-admins here who have been org-admins in
-GSoCs since 2015. We also have 3 mentors who have participated in GSoC as students
-in 2020, 2021 and 2022 respectively. We also have been selected for GSoC 2023 this
-year!
+programs since 2015 and we also have 3 org-admins here who have been org-admins in
+GSoCs since 2015. Additionally we also have 3 mentors who have participated in GSoC
+as students in 2020, 2021 and 2022 respectively. We are also pleased to be selected
+for GSoC 2023 this year!
 
 ### GSoD 
 
