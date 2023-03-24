@@ -219,6 +219,30 @@ reserved for unforseen circumstances/challenges and excluding orientation and
 planning which will be completed before the tech writing period begins.
 See our detailed timeline for GSoD [here](https://github.com/nexB/aboutcode/wiki/GSoD-Technical-Writer-Selection-Process#important-dates).
 
+Here is our rough project timeline, nut note that this is subject to change after discussion and planning starts with mentors and the tech writer.
+
+| Project | Dates  |  Time taken (Weeks Approx) | Time Action Items |
+| - | - | - | - |
+| General | May 4 - May 15 | 1.5 weeks | Community bonding and project planning |
+| VulnerableCode | May 16 |  | Technical writing begins |
+| VulnerableCode | May 16 - May 22 | 1 week | looking into Vulnerablecode, researching and exploring |
+| VulnerableCode | May 23 - June 5 | 3 weeks | How-To on vulnerablecode UI |
+| VulnerableCode | June 6 - June 26 | 3 weeks | How-To on vulnerablecode integration and usage on SCA workflow |
+| VulnerableCode | June 27 - July 7 | 2 weeks | Other docs on vulnerablcode and review/feedback on How-To guides |
+| VulnerableCode | July 10 - July 14 | 1 week | Buffer time |
+| VulnerableCode | May 16 - July 14 | 2 months | Total VulnerableCode |
+| PurlDB | July 17 - July 28 | 2 weeks | looking into PurlDB, researching and exploring |
+| PurlDB | July 31 - August 18 | 3 weeks | Reference docs: PurlDB components and how it works: minecode, matchcode, packageDB |
+| PurlDB | August 21 - 1 September | 2 weeks | Update getting started guidelines |
+| PurlDB | 4 - 11 September | 1.5 weeks | Restructure existing docs into RTD sections, misc review feedback |
+| PurlDB | 12 - 15 September | 0.5 week | Reference docs: Why PurldDB |
+| PurlDB | July 17 - September 15 | 2 months | Total PurlDB |   
+| AboutCode Glossary | September 18 - Septmeber 22 | 1 week | looking into other AboutCode projects, and preparing exhaustive list of Glossary elements |
+| AboutCode Glossary | September 25 - October 6 | 2 week | Preparing glossary docs |
+| AboutCode Glossary | October 9 - October 13 | 1 week | Review/Feedback on glossary and Buffer |
+| AboutCode Glossary | September 18 - October 13 | 1 Month | Total AboutCode Glossary |
+
+
 
 # Budget
 
