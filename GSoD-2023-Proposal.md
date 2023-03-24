@@ -296,14 +296,36 @@ from prior product development work at commercial software companies
 and our prior GSoD participation. We have not yet worked with professional
 technical writers for AboutCode.org projects.
 
-# Previous participation in Google Season of Docs, Google Summer of Code:
+## Previous participation in Google Season of Docs, Google Summer of Code:
 
-All of our mentors have participated in one or more Google Summer of Code
-programs since 2015. Two of them have experience mentoring Technical Writers
-during the Google Season of Docs programs for 2019.
 
-One of our mentors participated as a student in Google Season of Docs 2019
-[Report](https://aboutcode.readthedocs.io/en/latest/gsod/gsod_2019_report.html).
+### GSoC
+
+
+All of our present mentors have participated in one or more Google Summer of Code
+programs since 2015, we also have 3 org-admins here who have been org-admins in
+GSoCs since 2015. We also have 3 mentors who have participated in GSoC as students
+in 2020, 2021 and 2022 respectively. We also have been selected for GSoC 2023 this
+year!
+
+### GSoD 
+
+We have been selected in GSoD twice, once in the inaugural year in 2019, and once in
+2021 in the current format of GSoD. We have 4 mentors and org-admins this year
+who have been mentors and org-admins in these successful years of GSoD. So we have
+experience mentoring both beginners to open-source and also worked with experienced
+technical writers, working with them to successfully write great documentation.
+
+We also have as a mentor and org-admin our GSoD contributor from 2019, who has
+also participated in GSoC 2020, and been a mentor on both GSoC and GSoD programs
+thereafter.
+
+See GSoD report and case studies for our previous GSoD years:
+
+- [2019 Report](https://aboutcode.readthedocs.io/en/latest/gsod/gsod_2019_report.html)
+- [2019 Docs](https://scancode-toolkit.readthedocs.io/)
+- [2021 Case Study](https://aboutcode.readthedocs.io/en/latest/archive/gsod/reports/2021/scancode_io_hanan.html)
+- [2021 Docs](https://scancodeio.readthedocs.io)
 
 For GSoD 2019, our project focused on documentation for our ScanCode-Toolkit
 project. The first step was to move existing documentation from a GitHub wiki
@@ -317,4 +339,23 @@ the RTD/Sphinx tools were a good fit for our projects and we have since moved
 the primary documentation for our other projects to RTD. We also piloted our
 use of the documentation framework of Tutorials, HowTo Guides, Reference and
 Discussion (from Daniele Procida of Divio/Django) which we are applying to
-all of our projects as we improve their documentation. 
+all of our projects as we improve their documentation.
+
+For GSoD 2021, our project focused on our scancode.io project.
+The tasks were extending the HowTo Guides to cover Software
+Composition Analysis workflows, then upgrading the ScanCode.io
+Web UI documentation and create an introductory video to show
+how the web UI is used. We also worked on updating and improving
+the existing Pipe libraries reference API documentation
+(which is generated from code documentation “docstrings”).
+And lastly sync the new documentation set with the code to
+support continuous integration.
+
+Since we were working with an experienced tech writer, and the
+hiring and admin work was entirely on us, we learnt a lot through
+this process and the feedback is deocumented [here](https://aboutcode.readthedocs.io/en/latest/archive/gsod/reports/2021/scancode_io_hanan.html#process-feedback-to-google).
+
+Our years on experience in GSoC mentoring successful projects
+and also 2 years of extensive GSoD experience puts us in a
+comfortable and confident position to successfully mentor in
+GSoD 2023.
