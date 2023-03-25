@@ -145,9 +145,9 @@ These are also more generally used in AboutCode projects.
 
 ## Contributors and Mentors
 
-We already have 12 prospective candidates who have shown interest in our
+We already have 14 prospective candidates who have shown interest in our
 organization and shared their experience and previous technical writing
-experience with us [our public GSoD chat](https://matrix.to/#/#aboutcode-org_gsod-season-of-docs:gitter.im).
+experience with us at [our public GSoD chat](https://matrix.to/#/#aboutcode-org_gsod-season-of-docs:gitter.im).
 
 According to [our timeline](https://github.com/nexB/aboutcode/wiki/GSoD-Technical-Writer-Selection-Process#important-dates) we have
 started receiving draft statements of interests, but will start the
@@ -161,14 +161,14 @@ tech writer we select with various aspects of their documentation writing,
 planning, and understanding our projects.
 They are [@pombredanne](https://github.com/pombredanne), [@mjherzog](https://github.com/mjherzog), [@DennisClark](https://github.com/DennisClark),
 [@JonoYang](https://github.com/JonoYang), [@johnmhoran](https://github.com/johnmhoran), [@AyanSinhaMahapatra](https://github.com/AyanSinhaMahapatra),
-[@tg1999(]https://github.com/tg1999) and [@keshav-space](https://github.com/keshav-space).
+[@tg1999](https://github.com/tg1999) and [@keshav-space](https://github.com/keshav-space).
 
 ## Measuring our project’s success
 
 
-Add new How-To Guides for VulnerableCode:
+### Add new How-To Guides for VulnerableCode:
 
-Primary Metric:
+#### Primary Metric:
 
 We provide API keys for https://public.vulnerablecode.io/ and we would track
 new user growth here and we would measure this for monthly from the time
@@ -179,7 +179,8 @@ case study is due). We would consider this project to be a success if we
 see 50% or more additional growth in the number of new API keys registered
 compared to the time before the documentation was available.
 
-Secondary Metric:
+#### Secondary Metric:
+
 We also have email IDs associated with each API key and we will design a
 feedback form for the users, with 10 qualitative questions on the
 VulnerableCode documentation each of which can be rated on a scale of 1-10.
@@ -196,9 +197,9 @@ We expect a net improvement of at least 30% in ratings between the start
 of the project and its completion, to consider this project a success.
 
 
-Add reference documentation for PurlDB:
+### Add reference documentation for PurlDB:
 
-Primary Metric:
+#### Primary Metric:
 
 PurlDB is a new AboutCode project with only minimal documentation which
 makes it harder to define a success metric. We will track new contributors
@@ -216,11 +217,11 @@ was written.
 
 
 The project will take approximately 5 months to complete, including buffer time
-reserved for unforseen circumstances/challenges and excluding orientation and
+reserved for unforseen circumstances/challenges. This also excludes orientation and
 planning which will be completed before the tech writing period begins.
 See our detailed timeline for GSoD [here](https://github.com/nexB/aboutcode/wiki/GSoD-Technical-Writer-Selection-Process#important-dates).
 
-Here is our rough project timeline, nut note that this is subject to change after discussion and planning starts with mentors and the tech writer.
+Here is our rough project timeline, but note that this is subject to change after discussion and planning starts with mentors and the tech writer.
 
 | Project | Dates  |  Time taken (Weeks Approx) | Time Action Items |
 | - | - | - | - |
@@ -250,7 +251,7 @@ Here is our rough project timeline, nut note that this is subject to change afte
 
 | Budget Item | Amount (US $) | Notes/Justifications |
 | - | - | - |
-| Technical writer stipend for update, add, test, and publish new documentation of VulnerableCode and PurlDB for AboutCode | 15000.00 | We are allocating our budget completely to our tech writer as we do not have any other expenses |
+| Technical writer stipend to update, add, test, and publish new documentation of VulnerableCode and PurlDB for AboutCode | 15000.00 | We are allocating our budget completely to our tech writer as we do not have any other expenses |
 |  | US $15000.00  | |
 
 Our budget for the project is $15,000 which will be allocated completely to
@@ -269,7 +270,7 @@ thereafter monthly over the 5 months based on completing agreed upon
 deliverables (divided from the first org payment), and the rest upon project
 completion, from the final payment to the organization.
 
-We already have an [opencollective account](https://opencollective.com/aboutcode)
+We already have an [open-collective account](https://opencollective.com/aboutcode)
 for aboutcode used actively to fund open source contributors, and for previous
 years of GSoD/GSoC.
 
@@ -295,7 +296,7 @@ to let the core maintainer of the project mentor the technical writer primarily
 and have everyone else chime in for review and feedback for the documentation
 written.
 
-Based on our experience mentoring both newcomers and experienced technical writers,
+Based on our recent experience mentoring both newcomers and experienced technical writers,
 we believe we have the process and tools in place for quickly on-boarding a new
 technical writer and let them focus on new content structure, design and creation.
 
@@ -330,7 +331,7 @@ We also have as a mentor and org-admin our GSoD contributor from 2019, who has
 also participated in GSoC 2020, and been a mentor on both GSoC and GSoD programs
 thereafter.
 
-See GSoD report and case studies for our previous GSoD years:
+See GSoD reports, case studies and documentation written in our previous GSoD years:
 
 - [2019 Report](https://aboutcode.readthedocs.io/en/latest/gsod/gsod_2019_report.html)
 - [2019 Docs](https://scancode-toolkit.readthedocs.io/)
