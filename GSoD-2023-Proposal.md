@@ -287,14 +287,23 @@ Our documentation builds are tested in CI/CD, along with linters and link
 checkers. Most of this documentation infrastructure was implemented based
 on work from our 2019 GSoD program.
 
-We expect to build on the process and tools we have in place for
-documentation to quickly onboard a new technical writer and let them focus
-on new content structure, design and creation.
+We worked with an experienced technical writer in GSoD 2021 and learnt a lot
+about managing technical writers from this program. We learnt a lot more about
+setting expectations and discuss deliverables. We also learned that it is best
+to let the core maintainer of the project mentor the technical writer primarily
+and have everyone else chime in for review and feedback for the documentation
+written.
 
-Our mentors have significant experience working with technical writers
-from prior product development work at commercial software companies
-and our prior GSoD participation. We have not yet worked with professional
-technical writers for AboutCode.org projects.
+Based on our experience mentoring both newcomers and experienced technical writers,
+we believe we have the process and tools in place for quickly on-boarding a new
+technical writer and let them focus on new content structure, design and creation.
+
+Our mentors also have significant experience working with technical writers
+from prior product development work at commercial software companies (with
+experienced technical writers) and mentoring open source communities where
+we have lots of contributors (mostly newcomers to tech writing) writing and
+maintaining our technical documentation.
+ 
 
 ## Previous participation in Google Season of Docs, Google Summer of Code:
 
