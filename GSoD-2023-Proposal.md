@@ -26,7 +26,7 @@ they help everyone use more open source software!
 The focus for GSoD 2023 is on VulnerableCode and PurlDB. 
 
 VulnerableCode and PurlDB are the new and upcoming projects from aboutcode!
-VulnerableCode is a free and open vulnerability data aggregation database,
+[VulnerableCode](https://github.com/nexB/vulnerablecode) is a free and open vulnerability data aggregation database,
 with information about vulnerabilities and the packages affected by them.
 VulnerableCode has data importers for all major vulneribility advisory
 publishers, tools for version range parsing and resolving, bots for
@@ -37,19 +37,19 @@ vulnerability databases (Supports CVEs). We also have an instance
 [PURL](https://github.com/package-url/purl-spec) is a leading effort to standardizing software package identification,
 and is widely used by open source foundations and organizations, SBOMs and
 other data formats for SCA tools, and major tech organizations, also used
-by Google's [https://github.com/google/osv.dev](osv.dev). And PurlDB is a
+by Google's [https://github.com/google/osv.dev](osv.dev). And [PurlDB](https://github.com/nexB/purldb) is a
 database of packages keyed by PackageURL (PURL), with tools for scanning
 packages, matching and indexing for comparison, mining (fetching
 package metadata from package managers) and more.
 
 We at aboutcode have also created and maintained a lot of other open-source
 projects like:
-- scancode-toolkit: a widely used static code scanner for getting
+- [scancode-toolkit](https://github.com/nexB/scancode-toolkit): a widely used static code scanner for getting
   license, copyright, package and other data out of code, scancode.io
-- scancode.io: a webapp to scan containers, VMs, docker images, packages
+- [scancode.io](https://github.com/nexB/scancode.io/): a webapp to scan containers, VMs, docker images, packages
   or source archives with scriptable pipelines and reusable components to
   support SCA workflows.
-- python-inspector, nuget-inspector: dependency resolvers for dynamic
+- [python-inspector](https://github.com/nexB/python-inspector), [nuget-inspector](https://github.com/nexB/nuget-inspector): dependency resolvers for dynamic
   code analysis.
 
 ## Why select us?
@@ -73,7 +73,7 @@ and at their open source program offices.
 
 ## Project problem
 
-VulnerableCode today has basic documentation with a Getting Started section
+VulnerableCode today has [basic documentation](https://vulnerablecode.readthedocs.io/en/latest/) with a Getting Started section
 and developer-focused tutorials on adding new data sources and data
 consistency checkers, comprehensive API documentation and Reference docs
 with overviews of the important concepts. What is missing from the
@@ -107,7 +107,7 @@ versus authors.
 
 ## Project scope
 
-Add new How-To guides for VulnerableCode:
+### Add new How-To guides for VulnerableCode:
 
 - Create a How-To Guide for  using the new VulnerableCode UI to look
   for vulnerabilities or vulnerable packages
@@ -116,7 +116,7 @@ Add new How-To guides for VulnerableCode:
   looking up vulnerabilities for those packages in vulnerablecode in
   the public vulnerablecode instance
 
-Add Reference documentation for PurlDB
+### Add Reference documentation for PurlDB
 
 - Enhance the docs in https://github.com/nexB/purldb#readme into RTD
   pages and sections
@@ -130,8 +130,9 @@ Add Reference documentation for PurlDB
     - What is package mining?
     - What is package matching?
 
-Add a glossary of concepts/words used in VulnerableCode/ and PurlDB:
-(and more generally in AboutCode projects)
+### Add a glossary of concepts/words used in VulnerableCode and PurlDB:
+
+These are also more generally used in AboutCode projects.
 
 - Compile a complete list of terminology used in AboutCode projects
   and what the implied meanings and definitions are.
