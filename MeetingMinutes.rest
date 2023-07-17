@@ -10,6 +10,49 @@ Old meeting notes been moved to:
 
 Here are the running meeting notes:
 
+
+
+================================================
+AboutCode meeting - 2023-07-17 - Online on Jitsi
+================================================
+
+
+**Participants and Agenda**
+
+
+- Jay: update on your project
+- Jono: feedback on how display history on packages in purlDB
+- Ziad: safe HTML in Django
+- Tushar, Keshav: no topic
+- Ayan: absent, excused
+- Philippe: Skeleton
+- Omkar: queries on testing and depenencies
+
+Discussions
+
+- Jay: update on project
+  - Some issues in sanexml wrt. lxml to fix
+  - Next up will be integration in ScanCode and run the tests, making then pass
+
+- Jono: feedback on how display history on packages in purlDB
+  - History is simple text field. Each line is a timestamp and message
+  - Should we return the history all times with a purl or have a different a different end-point?
+  - A different a different end-point makes most sense
+
+- Ziad: safe HTML in Django
+  - Need review of how to get the content of a file in git
+  - Need to discuss purl-sync vocabulary
+  - We discussed the data for following PackageURL
+
+- Philippe: Skeleton
+  - The https://github.com/nexB/skeleton needs to be updated to remove Ubuntu 18
+  - We need a script to automate the base skeleton in many repos. Jono will give it a shot
+
+- Omkar: queries on testing and displaying dependencies
+  - We discussed the display of the dependencies summary and provided feedback
+  - We need an issue in SCTK so that it returns a name and icon for each package type or data_source
+  - We discussed testing including tests that are data-driven 
+
 ================================================
 AboutCode meeting - 2023-02-06 - Online on Jitsi
 ================================================
