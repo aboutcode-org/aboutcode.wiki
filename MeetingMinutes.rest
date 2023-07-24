@@ -10,6 +10,36 @@ Old meeting notes been moved to:
 
 Here are the running meeting notes:
 
+================================================
+AboutCode meeting - 2023-07-24 - Online on Jitsi
+================================================
+
+
+**Participants and Agenda**
+
+- Jay: update on GSoC
+- Jono: updating skeleton merge skeleton
+- Ziad: detecting PURL, NLP
+- Tushar, Keshav, Ayan, Omkar: no topic
+- Philippe: github using clearlydefined data (i.e. scancode)
+- Hritik: Vulntotal updates
+
+Discussions:
+
+- Jay: update on project
+  - ahocode and bitcode implementation complete.
+  - lxml fallback dependency WIP: https://github.com/nexB/sanexml
+  - will open PR for SCTK integration for ahocode
+
+- Ziad:
+  - Following PackageURL page, how to subscribe? Email or something like a feed
+  - more to be discussed on vulnerablecode call tomorrow
+
+- Jono:
+  - Merge conflicts in docs from skeleton in license-expression
+
+- Phillipe:
+  - https://github.blog/2009-02-13-this-github-is-going-to-the-boids/
 
 
 ================================================
@@ -18,7 +48,6 @@ AboutCode meeting - 2023-07-17 - Online on Jitsi
 
 
 **Participants and Agenda**
-
 
 - Jay: update on your project
 - Jono: feedback on how display history on packages in purlDB
