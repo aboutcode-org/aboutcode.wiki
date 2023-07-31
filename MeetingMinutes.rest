@@ -10,6 +10,61 @@ Old meeting notes been moved to:
 
 Here are the running meeting notes:
 
+
+================================================
+AboutCode meeting - 2023-07-31 - Online on Jitsi
+================================================
+
+**Participants and Agenda**
+
+- Jay: GSoC updates
+- Ziad: GSoC updates
+- keshav: vers support in purldb
+- Hritik: purl.fyi
+- Omkar: testing in workbench
+- Tushar, Ayan, Jono, Swastik: Nothing to discuss
+
+Discussions:
+
+- Jay: 
+
+some tests failing on sanexml, will push a PR for the same,
+need some help there. Also added PR in SCTK for fallback libraries
+integration: https://github.com/nexB/scancode-toolkit/pull/3476
+
+- Ziad: 
+
+Do we have regex for identifying purl? We can probably use the same
+thing in vulnerablecode where we lookup by purl and check for valid
+purl, we can do the same thing here too. Just importing with the PackageURL
+library should also work.
+
+- Keshav:
+
+Support for univers in purldb package index:
+In cases where dependencies are not pinned, we only submit lowest package version
+here, and maybe we should send packageURL + vers to be indexed?  
+https://github.com/nexB/univers/blob/main/src/univers/version_range.py
+Maybe we can start a basic implementation there, maybe list of tuples/mappings.
+
+- Hritik:
+
+For https://purl.fyi/ it would be nice to consolidate all code we have
+scattered in different places, this could be a new option in purl_to_url,
+but there would be new dependencies, so we could also do this in purldb
+where we have existing code for source_urls etc. We had a GSoC project idea
+also on this: https://github.com/nexB/aboutcode/wiki/GSOC-2023#purldb-on-demand-retrieval-of-package-metadataarchives
+
+- Omkar:
+
+Discussion on test files for workbench. We also need to support SCIO outputs
+once it has licenses support. It would be just adding more tests.
+Also UI review on deps dashboard and package/deps explorer, looks great,
+just one point about splitting the package-type and number of packages
+column into two.
+
+
+
 ================================================
 AboutCode meeting - 2023-07-24 - Online on Jitsi
 ================================================
