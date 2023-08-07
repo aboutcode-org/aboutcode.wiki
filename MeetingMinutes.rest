@@ -10,6 +10,38 @@ Old meeting notes been moved to:
 
 Here are the running meeting notes:
 
+================================================
+AboutCode meeting - 2023-08-07 - Online on Jitsi
+================================================
+
+**Participants and Agenda**
+
+- Jay: GSoC updates
+- Ziad: GSoC updates
+- Omkar: testing in workbench
+- Tushar: quine zip file in extractcode
+- Jono, keshav, Ayan: Nothing to discuss
+
+Discussions:
+
+- Need to discuss:
+  https://github.com/nexB/vulnerablecode/issues/1231
+
+- phillipe discussing scancode-toolkit/src/packagedcode/maven.py
+  for jay to be able to update relevant sections for pymaven changes.
+  We should move code from maven.py to pymaven and not subclass,
+  which makes things more complex.
+
+- We have issue of quine zip files which are recursive
+  archives and this crashes extractcode. See issue at:
+  https://github.com/nexB/extractcode/issues/50
+
+- Showing errors in file/codebase level in workbench
+  What to test in workbench? Should we test UI elements
+  also along with testing logical parsing elements?
+  
+- Phillipe: We patched a vulneribility in SCIO and
+  published an advisory at https://github.com/nexB/scancode.io/security/advisories/GHSA-2ggp-cmvm-f62f
 
 ================================================
 AboutCode meeting - 2023-07-31 - Online on Jitsi
