@@ -11,6 +11,33 @@ Old meeting notes been moved to:
 Here are the running meeting notes:
 
 ================================================
+AboutCode meeting - 2023-08-14 - Online on Jitsi
+================================================
+
+**Participants and Agenda**
+
+- Jay: GSoC updates
+- Ziad: GSoC updates
+- Omkar: testing in workbench
+- Tushar, keshav, Ayan: Nothing to discuss
+
+Discussion:
+
+- Jay: tests are failing in SCTK integration. Had to use gitpod and
+  for some reason the integration tests for the libraries were passing,
+  but on testing locally recently there were failures. Need to extend the
+  GSoC project. Also need to make sure the libraries are actually released
+  so the tests can run in SCTK CI and so there won't be issues like this.
+
+- Ziad: Want help to look into authentication and sending auth data.
+  will open an issue as this was not resolved on the call.
+
+- Omkar: In case of .jar files which return an empty package data without a
+  purl, and this needs to be handled differently. In the dependency table will
+  remove the 'No Value Detected' row, but in the pie charts it's still ok to
+  show these cases.
+
+================================================
 AboutCode meeting - 2023-08-07 - Online on Jitsi
 ================================================
 
