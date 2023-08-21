@@ -10,6 +10,59 @@ Old meeting notes been moved to:
 
 Here are the running meeting notes:
 
+
+================================================
+AboutCode meeting - 2023-08-21 - Online on Jitsi
+================================================
+
+**Participants and Agenda**
+
+- Jay: GSoC updates
+- Ziad: GSoC updates + test exported vuln data format
+- hritik: cdxgen 
+- Tushar: pyDelhi presentation
+- Phillipe, Omkar, Tushar, Keshav, Jono, Swastik, Ayan also attending
+- Undiscussed: Origin of Code, SCTK wheels (will be on agenda next week)
+
+Discussion:
+
+- Couple of thoughts on Vulnerablecode data: let's not sort VCID keys,
+  we might want to use saneyaml instead to output YAML.
+  See https://github.com/nexB/saneyaml/. We should also serialize
+  and output separately.
+
+- On a separate note, we have issues related to qualifiers in
+  Vulnerablecode, we want to discuss this on the next Vulnerablecode
+  call. Maybe we should keep a qualifier only if the specifier is
+  specific to the vulnerability.
+
+- Hritik: wanted to add transitive dependencies support in SCIO and cdxgen
+  Added support importing dependencies from cyclonedx boms.
+  We are using hopper models to import/export, which has a lot of updates
+  since. So we should look into if we can safely update to the latest
+  there. In case of creating package/dependency UUIDs we are trusting
+  the tools to create safe UUIDs.
+  We need to also track how a package was created, or from which
+  pipeline/process.
+
+- There are also issues in creating dependencies from Cyclonedx.
+  Here packages is something concrete you find in the codebase,
+  whereas a dependency is something that is referenced and may
+  not be in the codebase, could be optional/unresolved. Since
+  we have a dependency tree in cyclonedx which has the
+  relationships between all the listed packages, we only
+  had packages created, but could not capture the relationships.
+
+- Jay's project has been extended from the standard 12 week to a 14 week.
+  We need to make sure the fallback libraries are actually released
+  so the tests can run in SCTK CI and the issues can be debugged
+  properly. We should also discuss the issues in detail preferably
+  late this week.
+
+- Tushar gave a presentation on python-inspector at pyDelhi last
+  saturday. https://www.youtube.com/watch?v=HclGLQVLBhM
+  https://conference.pydelhi.org/#section-schedule
+
 ================================================
 AboutCode meeting - 2023-08-14 - Online on Jitsi
 ================================================
