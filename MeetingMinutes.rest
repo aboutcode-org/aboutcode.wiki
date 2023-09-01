@@ -18,6 +18,49 @@ AboutCode meeting - 2023-08-21 - Online on Jitsi
 **Participants and Agenda**
 
 - Jay: GSoC updates
+- Ziad: GSoC updates + performance for exporter
+- Phillipe: Origin of Code 
+- Ayan: SCTK wheels
+- Omkar: ToDo feature in workbench
+- Tushar, Keshav, Jono also attending
+
+Discussion:
+
+- Jay: Adding some new features in bitcode to implement proper set operations
+  to fix some bugs in the SCTK implementation. Ayan: We need to set up releases
+  for these 3 repos from aboutcode-publisher, and temporarily I have added the
+  package releases from my fork which can be used for testing/CI. See 
+  https://pypi.org/project/ahocode-test/ and https://pypi.org/project/bitcode-test
+
+- Ziad: Implemented pagination, but still the export is slow, what can be done.
+  Will be discussed more in the weekly vulnerablecode call.
+  
+- ToDo feature in SCWB: https://github.com/nexB/scancode-workbench/issues/593
+  This is creating the UI in existing views to show license/package detections
+  which needs to be reviewed, and the initial step would be to do this for
+  licenses, as it's more simple. In the license view we have unique license
+  detections which are references in the todo plugin, and we need to show a
+  exclamation mark there on the left pane. For packages we need to support cases
+  which are undisplayed package data from the file level, and this would be
+  similar to the license clues display.
+
+- SCTK wheels: This would be subject of further discussion as we need to examine
+  in more details what is needed, and we need to support all the install options
+  of SCTK without much hassle. We should also simplify the install-app experience
+  instead of simplifying the developer workflow, as for developement, we need to
+  provide the option to modify the licenses/license index and be able to have this
+  as changes together. Also related: https://github.com/nexB/scancode-toolkit/issues/3497
+
+- We need to have models for code origin and package origin in purldb which would help
+  us in matching to packages, selecting the correct origin.
+
+================================================
+AboutCode meeting - 2023-08-21 - Online on Jitsi
+================================================
+
+**Participants and Agenda**
+
+- Jay: GSoC updates
 - Ziad: GSoC updates + test exported vuln data format
 - hritik: cdxgen 
 - Tushar: pyDelhi presentation
