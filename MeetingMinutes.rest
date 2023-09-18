@@ -10,6 +10,23 @@ Old meeting notes been moved to:
 
 Here are the running meeting notes:
 
+================================================
+AboutCode meeting - 2023-09-18 - Online on Jitsi
+================================================
+
+**Participants and Agenda**
+
+- Omkar: Content for "How-to Guide" in SCWB
+- Ziad: Issue while mocking in multiple functions in pytest
+- Jay, Ayan, Tushar, Jono, Hritik, and Keshav also attending
+
+
+Discussion:
+
+- Omkar: What should be included in the how-to guide? The detail is already present in UI Reference section. Ayan: We don't need to document every small detail; we just want GIF or video to quickly get started with SCWB highlighting, "Package view", "License view" and "Table view".
+
+- Ziad: Unable to mock test `test_remote_person_follow_purl` in https://github.com/nexB/vulnerablecode/pull/1209/.
+  Solution: Need to mock multiple functions using `side_effect` and `return_value` similar to what we do in SCIO https://github.com/nexB/scancode.io/blob/main/scanpipe/tests/test_pipelines.py#L986-L1023
 
 ================================================
 AboutCode meeting - 2023-08-21 - Online on Jitsi
