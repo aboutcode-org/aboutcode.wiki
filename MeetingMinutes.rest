@@ -11,6 +11,36 @@ Old meeting notes been moved to:
 Here are the running meeting notes:
 
 ================================================
+AboutCode meeting - 2023-09-25 - Online on Jitsi
+================================================
+
+**Participants and Agenda**
+
+- Ziad: GSoC presentation
+- Hritik: Transitive support
+- Ayan, Tushar, Jono, Hritik also attending
+- Mathcing legal file to licensedb - keshav
+- fetchcode doc tests - keshav
+- rpm PR - Omkar
+- purldb:metapackage - phillipe
+
+Discussion:
+
+- When we try to match a resource which is a legal file, we get
+  a lot of matches to purldb, for example if it's an apache license
+  file. So we should not send these files to purldb for matching,
+  and run the usual license detection on these (and not some special
+  hash matching for licenses instead). And we can later also add a step
+  to validate whether it is consistent with the package/directory licenses.
+  For now this can just be a dangling license file which needs review.
+
+- How to extract .rpm file and edit files inside, and then re-compress this
+  in a .rpm file again such that it is still a valid .rpm file which loads
+  the same way, so we can only have the essential parts for the tests.
+  Here in the tests we had .rpm files which had the metadata and the payload
+  was truncated, which is why the rpm tool will not work. 
+
+================================================
 AboutCode meeting - 2023-09-18 - Online on Jitsi
 ================================================
 
