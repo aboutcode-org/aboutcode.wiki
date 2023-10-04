@@ -11,6 +11,23 @@ Old meeting notes been moved to:
 Here are the running meeting notes:
 
 ================================================
+AboutCode meeting - 2023-10-02 - Online on Jitsi
+================================================
+
+**Participants and Agenda**
+
+- Ziad: GSoC presentation
+- Jay: GSoC presentation
+- Ayan, Tushar, Keshav, Omkar also attending
+
+Presentation Links:
+
+Jay's presentation: https://docs.google.com/presentation/d/1LGuC7-dXLYqlc73WwXR0ufEHzDHwVE_x5Rrx3YqHXpM/edit?usp=sharing
+Ziad's presentation: https://docs.google.com/presentation/d/1YGVoSvPV-hpEdrcWiXvZa-oVDih7zg1dlGapYR9jauQ/edit?usp=sharing
+
+Recorded videos will also be published shortly.
+
+================================================
 AboutCode meeting - 2023-09-25 - Online on Jitsi
 ================================================
 
