@@ -33,6 +33,29 @@ AboutCode meeting - 2023-09-25 - Online on Jitsi
 
 **Participants and Agenda**
 
+- Keshav, Phillipe, Hritik and Jono also present
+- Omkar - workbench
+- Ziad - purl-sync
+- Ayan - SCTK planning 
+
+Discussion:
+
+- workbench:
+https://github.com/nexB/scancode-workbench/issues/605
+https://github.com/nexB/scancode-workbench/releases/tag/v4.0.0rc4
+https://scancode-workbench.readthedocs.io/en/update-docs/
+https://github.com/nexB/scancode-workbench/issues/607
+- Run django toolbar, 
+  Also running in shell querysets and filters, whether we are able
+  to model everything in a query
+
+
+================================================
+AboutCode meeting - 2023-09-25 - Online on Jitsi
+================================================
+
+**Participants and Agenda**
+
 - Ziad: GSoC presentation
 - Hritik: Transitive support
 - Ayan, Tushar, Jono, Hritik also attending
