@@ -28,6 +28,40 @@ Presentation Links:
 Recorded videos will also be published shortly.
 
 ================================================
+AboutCode meeting - 2023-10-23 - Online on Jitsi
+================================================
+
+**Participants and Agenda**
+
+- Keshav, Phillipe, Hritik, Ayan and Jono also present
+- Omkar - workbench
+- discussion on purldb
+
+Discussion:
+
+- Support for --todo option in workbench is being added,
+  reviewing UI for https://github.com/nexB/scancode-workbench/pull/610
+  Here we need to make the utility of the checkbox more apparent,
+  maybe by adding a `Reviewed` header above these. We also need to
+  decide what we want to use here, Vetted/Reviewed or some other
+  name. Only support for license todo's are being added now, the
+  packages part of this will be added later, when this feature is
+  more tested/used in SCTK. Also note that we are not computing
+  any of this in workbench, only reusing the SCTK data and todo
+  attribute. We also want to change the `review_comments` field
+  to something more appropriate/verbose, for now we can rename this
+  field in the workbench UI. We could call this issue type instead.
+
+- Phillipe: On workbench we need to make the matched text diff
+  with rule text a more central element of the license explorer
+  view, instead of hiding this behind a click. Same for more
+  rule attributes, we should display these too.
+
+- purldb was discussed in full detail with a live demo from
+  phillipe, with respect to SCIO, d2d, current capabilities
+  and future plans.
+
+================================================
 AboutCode meeting - 2023-09-25 - Online on Jitsi
 ================================================
 
