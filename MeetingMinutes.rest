@@ -11,6 +11,49 @@ Old meeting notes been moved to:
 Here are the running meeting notes:
 
 ================================================
+AboutCode meeting - 2023-11-20- Online on Jitsi
+================================================
+
+**Participants and Agenda**
+
+- Omkar: workbench review
+- Ayan: Test fixtures with SCTK
+- Phillipe: License reference data location
+- Jono: update purldb fields and history
+- Keshav, Tushar also present
+
+**Discussion**:
+
+- Matches tables should ideally be shown before the file
+  regions. We should probably also have the rule details as
+  a new modal and have the link to the text there.
+  See suggested layout:
+  | license expresion                                                  |
+  | license expression spdx                                       |
+  | matched text                                                         |
+  | matched_length/rule_length (match_coverage) |
+  | score                                       |   rule_relevance   | 
+  | Rule_details                            | matcher                |
+  See https://github.com/nexB/scancode-workbench/pull/610
+  for more info.
+
+- There is a bug where we have License Detection IDs
+  mismatch, where we cannot find the license detections
+  in files, which are shown in top-level. Looking into
+  this.
+
+- Package field update would be a new method now,
+  which will also be used to add to the history.
+  It's always nice to have history entiries, as
+  we will be updating package data in various
+  forms. File level history is not relevant so this
+  is not being implemented.
+  See https://github.com/nexB/purldb/pull/222
+  for more details.
+
+
+
+================================================
 AboutCode meeting - 2023-10-02 - Online on Jitsi
 ================================================
 
