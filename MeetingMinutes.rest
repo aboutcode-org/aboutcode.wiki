@@ -11,6 +11,25 @@ Old meeting notes been moved to:
 Here are the running meeting notes:
 
 ================================================
+AboutCode meeting - 2023-11-27- Online on Jitsi
+================================================
+
+**Participants and Agenda**
+
+- Omkar: Workbench rule details
+- Phillipe: Planning
+- Jono: matchcode API
+- Tushar, Swastik, Keshav, Jay, Ayan
+
+**Discussion**:
+
+- Putting matching in the server, where previously
+  we used to do lookups on specific resources, but now we
+  are sending codebase data to the server to be matched at
+  once. Maybe we should have something like PackageMatch,
+  we are matching file/directory.
+
+================================================
 AboutCode meeting - 2023-11-20- Online on Jitsi
 ================================================
 
