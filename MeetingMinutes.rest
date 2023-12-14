@@ -6,9 +6,55 @@ Join us at https://meet.jit.si/AboutCode
 Old meeting notes been moved to:
 
 - https://github.com/nexB/aboutcode/wiki/MeetingMinutes2021
-- https://github.com/nexB/aboutcode/wiki/MeetingMinutes2022
+- https://github.com/nexB/aboutcode/wiki/MeetingMinutes202
 
 Here are the running meeting notes:
+
+================================================
+AboutCode meeting - 2023-12-11 Online on Jitsi
+================================================
+
+**Participants and Agenda**
+
+- Phillipe: Flit/python-packaging, Issue cleanup 
+- Ayan: License Detection updates
+- Keshav: fetchcode PR
+- Omkar, Tushar also present
+
+**Discussion**:
+
+- Also modify the match attributes order to the following:
+  license_expression, license_expression_spdx, from_file,
+  start_line, end_line, boolean flags, matcher, score,
+  matched_length, rule_length, match_coverage, rule_relevance,
+  rule_id, rule_url, referenced_filenames, rule_notes,
+  matched_text, rule_text. need to check out the SPDX matching
+  guidelines (we have allowed extra words that we want to include)
+  see https://github.com/nexB/scancode-toolkit/issues/3601
+
+- We need to add default support for license file references in
+  package manifests, we currently do this with rules specifically
+  which depends on filename, and we would fail in case of
+  unconventional filenames here.
+
+- Migrating package managers PR in fetchcode is ready
+  to review: https://github.com/nexB/fetchcode/pull/93
+
+- We are organizing an issue cleanup for the end of the
+  year, this is the 18-22 December week. This thursday we
+  are doing an issue cleanup for scancode-workbench.
+
+- We want to look into using https://github.com/pypa/flit
+  in scancode-toolkit and elsewhere to package modules/files
+  as required to reduce code duplication and copying. This is
+  super minimal, only need to add the version in the module,
+  add a pyproject.toml file, set up the release scripts and
+  start publishing.  We can also do it for license-data and
+  index, but we can't ignore directories in flit currently.
+  It's not likely that the project will accept this feature,
+  so we can fork and add this too if required. But this can
+  be done later.
+
 
 ================================================
 AboutCode meeting - 2023-11-27- Online on Jitsi
