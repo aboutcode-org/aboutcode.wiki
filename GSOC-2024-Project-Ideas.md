@@ -22,44 +22,11 @@ are welcomed too! Please chat about them to get early feedback!
 
 [PURLdb](https://github.com/nexB/purldb):
 
- - [Fetch, scan and index existing PurlDB packages](https://github.com/nexB/aboutcode/wiki/GSOC-2023#purldb-fetch-scan-and-index-existing-purldb-packages)
-
- - [Add UI and deploy a live public server](https://github.com/nexB/aboutcode/wiki/GSOC-2023#purldb-add-ui-and-deploy-a-live-public-server)
-
- - [On-demand retrieval of package metadata/archives](https://github.com/nexB/aboutcode/wiki/GSOC-2023#purldb-on-demand-retrieval-of-package-metadataarchives)
-
- - [Enrich an SBOM based on OSSF Security Score Card](https://github.com/nexB/aboutcode/wiki/GSOC-2023#purldbscancodeio-enrich-an-sbom-based-on-ossf-security-score-card)
-
- - [Create relationships between source and binary packages](https://github.com/nexB/aboutcode/wiki/GSOC-2023#purldb-create-relationships-between-source-and-binary-packages)
-
 [Vulnerablecode](https://github.com/nexB/vulnerablecode):
-
- - [Process unstructured data sources for vulnerabilities](https://github.com/nexB/aboutcode/wiki/GSOC-2023#vulnerablecode-process-unstructured-data-sources-for-vulnerabilities-category-a)
-
- - [Add more data sources and find correlations](https://github.com/nexB/aboutcode/wiki/GSOC-2023#vulnerablecode-add-more-data-sources-and-mine-the-graph-to-find-correlations-between-vulnerabilities-category-a)
-
- - [On demand live evaluation of packages](https://github.com/nexB/aboutcode/wiki/GSOC-2023#vulnerablecode-on-demand-live-evaluation-of-packages-category-a)
-
- - [Implement new improvers](https://github.com/nexB/aboutcode/wiki/GSOC-2023#vulnerablecode-implement-new-improvers-category-a)
-
- - [Decentralized vulnerability data peer-review](https://github.com/nexB/aboutcode/wiki/GSOC-2023#vulnerablecode--decentralized-vulnerability-data-peer-review-category-b)
-
- - [Vulntotal: Browser Extension](https://github.com/nexB/aboutcode/wiki/GSOC-2023#vulnerablecodevulntotal-browser-extension-category-b)
 
 [scancode.io](https://github.com/nexB/scancode.io):
 
- - [Upgrade VulnerableCode Integration](https://github.com/nexB/aboutcode/wiki/GSOC-2023#upgrade-vulnerablecode-integration-in-scancodeio-category-b)
-
- - [Create SBOM creation Github action](https://github.com/nexB/aboutcode/wiki/GSOC-2023#scancodeio-create-github-sbom-creation-actions)
-
-[scancode-toolkit](https://github.com/nexB/scancode-toolkit):
-
-- [Create pure-python fallback dependencies](https://github.com/nexB/aboutcode/wiki/GSOC-2023#create-pure-python-fallback-dependencies)
-
- - [Create API docs automatically from ScanCode data models](https://github.com/nexB/aboutcode/wiki/GSOC-2023#scancode-toolkit-create-api-docs-automatically-from-scancode-data-models)
-
-
-Other Project Ideas: https://github.com/nexB/aboutcode/wiki/GSOC-2023#all-otherarchived-project-ideas
+Other Project Ideas: https://github.com/nexB/aboutcode/wiki/Archived-GSoC-Project-Ideas
 
 ***
 
