@@ -34,39 +34,6 @@ Other Project Ideas: https://github.com/nexB/aboutcode/wiki/Archived-GSoC-Projec
 
 ***
 
-### PurlDB: Fetch, scan and index existing PurlDB packages
-
-Repository: https://github.com/nexB/purldb
-
-Project code: https://github.com/nexB/purldb/tree/main/matchcode
-
-Size: Medium
-
-Difficulty Level: Intermediate
-
-Tags: [Django], [PostgreSQL], [Web], [DataStructures], [Scanning]
-
-Mentors: 
- - @jyang
- - @pombredanne
- - @AyanSinhaMahapatra
-
-Related Issues:
- - https://github.com/nexB/purldb/issues/14
-
-Description:
-
-The objective is to create an indexing queue to fetch, scan and index existing PurlDB packages
-in matchcode. 
-
-PURLdb has an existing index of package archives (which is used for matching across packages)
-and package data for each package, created by scans with scancode-toolkit. We need to create an
-indexing queue from package repository visitor processes (or manual addition) which would add
-a packageURL/package to the queue for re-fetchig, scanning (this might be with an updated version
-of scancode-toolkit) and then re-indexing this package.
-
-***
-
 ## PURLdb: Add UI and deploy a live public server
 
 Repository: https://github.com/nexB/purldb
@@ -100,45 +67,6 @@ same look and feel.
 
 2. Deploy a public server similar to https://public.vulnerablecode.io/ as a demo with packageDB
 data. See https://github.com/nexB/vulnerablecode for reference. 
-
-***
-
-## PURLdb: On-demand retrieval of package metadata/archives
-
-Repository: https://github.com/nexB/purldb, https://github.com/nexB/fetchcode and https://github.com/nexB/scancode.io
-
-Project code: https://github.com/nexB/purldb/tree/main/purldb
-
-Size: Large
-
-Difficulty Level: Intermediate
-
-Tags: [Django], [PostgreSQL], [Javascript], [API], [Metadata], [PackageManagers]
-
-Mentors: 
- - @jyang
- - @pombredanne
- - @tg1999
- - @AyanSinhaMahapatra
-
-Related Issues:
- - https://github.com/nexB/scancode.io/issues/35
-
-Description:
-
-Given a PackageURL or a list of PURLs:
-- fetch package metadata
-- fetch package archives
-
-Fetching would be from their respective package manager API, for example:
-see https://pypi.org/pypi/attrs/22.2.0/json.
-This is already WIP as a lot of the code for a number of package managers
-are present, but the following has to be done:
-
-1. standardize the code across package managers and make this available for query by PURL
-2. we have to create package URL -> download url mapping functions for every package types
-   some of this is already in fetchcode, adding more support here.
-3. This can be either added in PURLdb/as a pipeline in scnacode.io
 
 ***
 
@@ -199,11 +127,11 @@ Description:
 
 Here the proposed functionality is of matching files between a source code tree
 for a given package and mapping these files to the binary created for this package
-in order to apply license/metadata/comclusions obtained from the source package scans
-to the binary and analyze it's license/attribution oblligations.
+in order to apply license/metadata/conclusions obtained from the source package scans
+to the binary and analyze it's license/attribution obligations.
 
 An example could be a pipeline for end to end Java app binaries reverse engineering.
-This project can also be realised similarly for the following ecosystems:
+This project can also be realized similarly for the following ecosystems:
 
 - JavaScript
 - Android
