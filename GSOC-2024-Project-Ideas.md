@@ -518,7 +518,7 @@ from their respective package files, instead of only having a codebase level sum
 
 ***
 
-### Support variability in license detection:
+### Have variable license sections in license rules:
 
 Repository: https://github.com/nexB/scancode-toolkit
 
@@ -543,7 +543,7 @@ in practice, and one example of modeling this is the SPDX matching
 guidelines. Note that this was also one of the major ways scancode
 used to detect licenses earlier.
 
-1. Support grammer for variability in license rules (brackets, no of words)
+1. Support grammar for variability in license rules (brackets, no of words)
 2. Do a massive analysis on license rules and check for similarity and variable sections
    This can be used to add variable sections (for copyright/names/companies) and reduce rules.
 3. Support variability in license detection post-processing for `extra-words` case
