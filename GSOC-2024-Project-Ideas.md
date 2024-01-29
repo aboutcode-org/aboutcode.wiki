@@ -34,7 +34,7 @@ Other Project Ideas: https://github.com/nexB/aboutcode/wiki/Archived-GSoC-Projec
 
 ***
 
-## PURLdb: Add UI and deploy a live public server
+## PURLdb: Add improved scan queue with multiple SCIO instances
 
 Repository: https://github.com/nexB/purldb
 
@@ -42,31 +42,36 @@ Project code: https://github.com/nexB/purldb/tree/main/purldb
 
 Size: Large
 
-Difficulty Level: Intermediate
+Difficulty Level: Advanced
 
-Tags: [Django], [PostgreSQL], [Javascript], [Web], [UI], [LiveServer]
+Tags: [Django], [PostgreSQL], [Web], [Redis/RQ]
 
-Mentors: 
+Mentors:
  - @jyang
  - @tdruez
  - @pombredanne
- - @tg1999
+ - @keshav-space
 
 Related Issues:
- - https://github.com/nexB/purldb/issues/20
+ - https://github.com/nexB/purldb/issues/159
 
 Description:
 
-There are two tasks here:
+This project consists mainly of the following:
 
-1. Add UI:
+1. Improved and scalable SCIO instances:
 
-Add a basic django UI for the project supporting queary by packages, scanning and matching.
-We would be heavily reusing elements from scancode.io and vulnerabelcode to give it the
-same look and feel.
+Purldb uses a queue for scanning packages/archives where
+they are submitted for scanning, and then scanned through
+a SCIO instance. We should add an improved queue which can
+send scans to multiple SCIO instances for scale.
 
-2. Deploy a public server similar to https://public.vulnerablecode.io/ as a demo with packageDB
-data. See https://github.com/nexB/vulnerablecode for reference. 
+2. Improve scan queue handling
+
+This consists of multiple quality of life improvements in
+purldb scan queue like handle exceptions correctly on a
+SCIO crash/disconnect, actively look for finished scan
+for indexing, update status properly for submitted scans, etc.
 
 ***
 
@@ -76,7 +81,7 @@ Repository: https://github.com/nexB/purldb and https://github.com/nexB/scancode.
 
 Reference: https://github.com/ossf/scorecard
 
-Size: Medium
+Size: Large
 
 Difficulty Level: Intermediate
 
@@ -86,7 +91,6 @@ Mentors:
  - @jyang
  - @tdruez
  - @pombredanne
- - @tg1999
  - @AyanSinhaMahapatra
 
 Related Issues:
@@ -101,42 +105,80 @@ or the RestAPI at: https://api.securityscorecards.dev/.
 The specific tasks for this project are:
 
 - Research and figure out how best to consume this data
+- Add models to support external data sources/scores on packages
+- store these as package data in purldb (or fetch this by package in SCIO?)
+- Add a pipeline in scancode.io to fetch and show this data in the UI
 - Map this data to SPDX/CycloneDX SBOM elements i.e. how it can be exported in a BOM
-- Use this in a pipeline in scancode.io AND/OR have this as an element in packageDB 
 
 ***
 
-## PURLdb: Create relationships between source and binary packages
+## SCIO/PurlDB: Create devel-to-deploy analysis pipeline for Android
 
-Repository: https://github.com/nexB/purldb
+Repository: https://github.com/nexB/scancode.io
 
-Project code: https://github.com/nexB/purldb/tree/main/matchcode
+Project code: https://github.com/nexB/scancode.io/blob/main/scanpipe/pipelines/deploy_to_develop.py
 
-Size: Large
+Size: Medium
 
-Difficulty Level: Advanced
+Difficulty Level: Intermediate
 
-Tags: [Django], [PostgreSQL], [BinaryAnalysis], [Metadata], [Security]
+Tags: [Django], [PostgreSQL], [BinaryAnalysis], [Metadata], [Packages]
 
 Mentors: 
+
+ - @AyanSinhaMahapatra
+ - @keshav-space
+ - @jyang 
  - @pombredanne
- - @mjherzog
- - @chinyeungli
 
 Description:
 
-Here the proposed functionality is of matching files between a source code tree
-for a given package and mapping these files to the binary created for this package
-in order to apply license/metadata/conclusions obtained from the source package scans
-to the binary and analyze it's license/attribution obligations.
+Create a pipeline for deployent analysis in Android apps, where
+the app source and .apk binary is provided as inputs, and we:
 
-An example could be a pipeline for end to end Java app binaries reverse engineering.
-This project can also be realized similarly for the following ecosystems:
+1. Scan the source/binary for packages and send these to be scanned in purldb
+2. Make sure package assembly in SCTK/package indexing and scanning in purldb works for android packages 
+2. Map respective source files to their binary files
+3. Match deployed files to packages indexed in the purldb
+4. Handle android specific cases and test with some examples of FOSS android apps 
 
-- JavaScript
-- Android
-- iOS
-- Go
+We already have deployment analysis pipelines for the Java/Javascript ecosystem and
+that can be a really nice reference point to start this project.
+
+***
+
+## SCIO/PurlDB: Create devel-to-deploy analysis pipeline for Python packages
+
+Repository: https://github.com/nexB/scancode.io
+
+Project code: https://github.com/nexB/scancode.io/blob/main/scanpipe/pipelines/deploy_to_develop.py
+
+Size: Medium
+
+Difficulty Level: Intermediate
+
+Tags: [Django], [PostgreSQL], [BinaryAnalysis], [Metadata], [Packages]
+
+Mentors: 
+
+ - @AyanSinhaMahapatra
+ - @keshav-space
+ - @jyang 
+ - @pombredanne
+
+Description:
+
+Create a pipeline for deployent analysis in python projects, where
+the source code and python wheels are provided as inputs, and we:
+
+1. Scan the source/binary for packages and send these to be scanned in purldb
+2. Verify and fix package assembly issues in SCTK
+3. Map respective source files to their binary files
+4. Match deployed files to packages indexed in the purldb
+5. Handle android specific cases and test with some examples of FOSS android apps 
+
+We already have deployment analysis pipelines for the Java/Javascript ecosystem and
+that can be a really nice reference point to start this project.
 
 ***
 
@@ -164,9 +206,10 @@ Size: Large
 
 Difficulty Level: Advanced
 
-Tags: [Python], [Django], [PostgreSQL], [Security], [Vulneribility], [NLP]
+Tags: [Python], [Django], [PostgreSQL], [Security], [Vulneribility], [NLP], [AI/ML]
 
 Mentors: 
+
  - @pombredanne
  - @tg1999
  - @keshav-space
@@ -195,7 +238,11 @@ This requires systems to "understand" vulnerability descriptions:
 as often security advisories do not provide structured information on which package
 and package versions are vulnerable. The end goal is creating a system which would
 infer vulnerable package name and version(s) by parsing the vulnerability description
-using specialised techniques and heuristics.
+using specialized techniques and heuristics.
+
+There is no need to train a model from scratch, we can use AI models pre-trained on
+code repositories (maybe https://github.com/bigcode-project/starcoder?) and then
+fine-tune on some prepared datasets of CVEs in code. 
 
 We can either use NLP/machine Learning and automate it all, potentially training
 data masking algorithms to find these specific data (this also involved creating
@@ -205,7 +252,6 @@ We could also start to craft a curation queue and parse as much as we can to mak
 it easy to curate by humans and progressively also improve some mini NLP models and
 classification to help further automate the work.
 
-
 ***
 
 ### VulnerableCode: Add more data sources and mine the graph to find correlations between vulnerabilities (Category A)
@@ -214,7 +260,7 @@ Repository: https://github.com/nexB/vulnerablecode
 
 Reference: https://github.com/nexB/vulnerablecode/issues?q=is%3Aissue+is%3Aopen+label%3A"Data+collection"
 
-Size: Large
+Size: Medium/Large
 
 Difficulty Level: Intermediate
 
@@ -285,44 +331,12 @@ can:
   and query for this specific package
 - this is irrespective of whether data related to this package being present
   in the db (i.e. both for new packages and refreshing old packages)
+- modify importers to support querying by purl to get advisory data for
+  a specific package.
 
-
-***
-
-### VulnerableCode: Implement new improvers (Category A)
-
-Repository: https://github.com/nexB/vulnerablecode
-
-Reference:
-- https://github.com/nexB/vulnerablecode/issues?q=is%3Aissue+is%3Aopen+label%3A"data-quality"
-- https://github.com/nexB/vulnerablecode/issues?q=is%3Aissue+is%3Aopen+label%3A%22improver%22
-
-Size: Large
-
-Difficulty Level: Intermediate
-
-Tags: [Python], [Django], [PostgreSQL], [Security], [web], [Vulneribility], [API]
-
-Mentors: 
- - @pombredanne
- - @tg1999
- - @keshav-space
- - @jmhoran
-
-Related Issues:
- - https://github.com/nexB/vulnerablecode/issues/701
- - https://github.com/nexB/vulnerablecode/issues/1080
- - https://github.com/nexB/vulnerablecode/issues/917
-
-Description:
-
-One example is: make improver to infer the affected ranges for the advisory data sources
-that only gives fixed version
-
-Take for example AlpineLinux Importer, we can only get the fixed versions
-from the importer. The aim of this project is to make a generic improver
-to infer the affected ranges with the help of fixed versions. 
-
+This is not straightforward as many advisories do not store data by packages,
+as they are not package-first. See specific issues/discussions on these importers
+for more info.
 
 ***
 
@@ -362,17 +376,55 @@ The input will be a PURL, similarly as vulntotal.
 
 ***
 
-### ScanCode.io: Create GitHub SBOM creation action(s):
+### ScanCode.io: Add ability to store/query downloaded packages
 
 Repository: https://github.com/nexB/scancode.io
 
-Reference: https://github.com/nexB/aboutcode/wiki/Project-Ideas-Create-GitHub-SBOM-action
+Size: Medium
+
+Difficulty Level: Intermediate
+
+Tags: [Python], [Django], [CI], [Security], [Vulneribility], [SBOM]
+
+Mentors: 
+ - @tdruez
+ - @keshav-space
+ - @jyang
+ - @pombredanne
+
+Related Issue:
+- https://github.com/nexB/scancode.io/issues/1063
+
+Description:
+
+Packages which are downloaded and scanned in SCIO can be optionally
+stored and accessed to have a copy of the packages which are being
+used for a specific product for reference and future use, and could
+be used to meet source redistribution obligations.
+
+The specific tasks would be:
+
+1. Store all packages/archives which are downloaded and scanned in SCIO
+2. Create an API and index by URL/checksum to get these packages on-demand
+3. Create models to store metadata/history and logs for these downloaded/stored packages
+4. Additionally support and design external storage/fetch options
+
+There should be configuration variable to turn this on to enable these
+features, and connect external databases/storage.
+
+***
+
+### ScanCode.io: Update SCIO/SCTK for use in CI/CD:
+
+Repository: https://github.com/nexB/scancode.io
+
+Reference: https://github.com/nexB/scancode.io/issues/599
 
 Size: Large
 
 Difficulty Level: Intermediate
 
-Tags: [Python], [Django], [CI], [Security], [Vulneribility], [SBOM]
+Tags: [Python], [Django], [CI], [Security], [License], [SBOM], [Compliance]
 
 Mentors: 
  - @pombredanne
@@ -386,12 +438,39 @@ Related Issue:
 
 Description:
 
-Create a GitHub action using scancode.io:
+Enhance SCIO/SCTK to be integrated into CI/CD pipelines such as
+Github Actions, Azure Piplines, Gitlab, Jenkins. We can start with
+any one CI/CD provider like GitHub Actions and later support others.
 
- - use package/dependencies/vulnaribility data from scancode.io
- - to output a SPDX/CycloneDX SBOM
- - upload this as an artifact created by the action (like artifacts created on tag push/release)
+These should be enabled and configured as required by scancode configuration
+files to enable specific functions to be carried out in the pipeline.
 
+There are several types of CI/CD pipelines to choose from potentially: 
+
+1. Generate SBOM/VDRs with scan results:
+   - Scan the repo to get all purls: packages, dependencies/requirements
+   - Scan repository for package, license and copyrights
+   - Query public.vulnerablecode.io for Vulnerabilities by PackageURL
+   - Generate SPDX/CycloneDX SBOMs from them with scan and vulneribility data
+
+2. License/other Compliance CI/CD pipelines
+   - Scan repo for licenses and check for detection accuracy
+   - Scan repo for licenses and check for license clarity score
+   - Scan repo for licenses and check compliance with specified license policy 
+   - The jobs should pass/fail based on the scan results of these specific cases,
+     so we can have:
+     - a special mode to fail with error codes
+     - description of issues and failure reasons, and docs on how to fix these
+     - ways to configure and set up for these cases with configuration files
+
+3. Dependency checkers/linters:
+    - download and scan all package dependencies, get scan results/SBOM/SBOMs
+    - check for vulnerable packages and do non-vulnerable dependency resolutuion
+    - check for test failures after dependency upgrades and add PR only if passes
+
+4. Jobs which checks and fixes for misc other errors:
+   - Replaces standard license notices with SPDX license declarations
+   - checks and adds ABOUT files for vendored code
 
 ***
 
@@ -412,9 +491,9 @@ Difficulty Level: Advanced
 Tags: [Python], [Summary], [Packages]
 
 Mentors: 
- - @pombredanne
- - @jyang
  - @AyanSinhaMahapatra
+ - @jyang
+ - @pombredanne
 
 Related Issue:
 - https://github.com/nexB/scancode-toolkit/issues/3287
@@ -424,6 +503,51 @@ Description:
 Today the summary and license clarity scores are computed for the whole scan.
 Instead we should compute them for EACH package (and their files).
 This is possible now that we are returning which file belong to a package.
+
+- Add license clarity scores to package models, so every package can have these
+- Store references to license detection objects for clarity score
+- compute summary and package attributes from their key-files or other files:
+  - primary and other licenses
+  - copyrights and notices
+  - license clarity score (extra field in package model)
+  - authors and other misc info
+- make sure the attributes are collected properly for all package ecosystems (like copyrights)
+
+This would make sure all package attributes are properly computed and populated,
+from their respective package files, instead of only having a codebase level summary.
+
+***
+
+### Support variability in license detection:
+
+Repository: https://github.com/nexB/scancode-toolkit
+
+Size: Medium
+
+Difficulty Level: Intermediate
+
+Tags: [Python], [Licenses], [LicenseDetection], [SPDX], [Matching]
+
+Mentors: 
+ - @AyanSinhaMahapatra
+ - @pombredanne
+ - @jyang
+
+Related Issue:
+- https://github.com/nexB/scancode-toolkit/issues/3601
+
+Description:
+
+There are lots of variability in license notices and declarations
+in practice, and one example of modeling this is the SPDX matching
+guidelines. Note that this was also one of the major ways scancode
+used to detect licenses earlier.
+
+1. Support grammer for variability in license rules (brackets, no of words)
+2. Do a massive analysis on license rules and check for similarity and variable sections
+   This can be used to add variable sections (for copyright/names/companies) and reduce rules.
+3. Support variability in license detection post-processing for `extra-words` case
+4. Add scripts to add variable sections to rules from detection issues (like bsd detections)
 
 
 ***
@@ -448,7 +572,20 @@ Related Issue:
 
 Description:
 
-Mark required phrases in licenses automatically with ML/AI
+Required phrases are present in rules to make sure the rule
+is not matched to text in a case where the required phrase is
+not present in the text, which would be a false-positive
+detection.
+
+We are marking required phrases automatically based on what
+is present in other rules and license attributes, but this
+still leaves a lot of rules without them.
+
+- research and choose a model pre-trained on code (StarCoder?)
+- use the dataset of current SCTK rules to train a model
+- Mark required phrases in licenses automatically with the model
+- Test required phrase additions, improve and iterate
+- Bonus: Create a minimal UI to review rule updates massively
 
 ***
 # Our Project ideas 
