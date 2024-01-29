@@ -4,6 +4,42 @@
 These are lower priority project ideas from all the projects or older
 project ideas from previous year GSoC, archived here. 
 
+***
+
+## PURLdb: Add UI and deploy a live public server
+
+Repository: https://github.com/nexB/purldb
+
+Project code: https://github.com/nexB/purldb/tree/main/purldb
+
+Size: Large
+
+Difficulty Level: Intermediate
+
+Tags: [Django], [PostgreSQL], [Javascript], [Web], [UI], [LiveServer]
+
+Mentors: 
+ - @jyang
+ - @tdruez
+ - @pombredanne
+ - @tg1999
+
+Related Issues:
+ - https://github.com/nexB/purldb/issues/20
+
+Description:
+
+There are two tasks here:
+
+1. Add UI:
+
+Add a basic django UI for the project supporting queary by packages, scanning and matching.
+We would be heavily reusing elements from scancode.io and vulnerabelcode to give it the
+same look and feel.
+
+2. Deploy a public server similar to https://public.vulnerablecode.io/ as a demo with packageDB
+data. See https://github.com/nexB/vulnerablecode for reference. 
+
 
 ***
 
