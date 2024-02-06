@@ -11,6 +11,26 @@ Old meeting notes been moved to:
 Here are the running meeting notes:
 
 ================================================
+AboutCode meeting - 2024-02-06 Online on Jitsi
+================================================
+
+**Participants and Agenda**
+
+- Jono: Priority on PurlDB
+- Omkar: Need PR review
+- Phillipe: FOSDEM
+- Keshav and Tushar also present
+
+**Discussion**:
+
+- Omkar needs PR review on https://github.com/nexB/scancode-workbench/pull/628
+
+- The FOSDEM Fringe event was fully packed, with around 75 attendees, including Alan Friedman from CISA. People from major European corporations like ORT, Fosology, and Software 360 were also present. Folks want to see more cooperation between SPDX and CDX.
+
+  FOSDEM was also incredibly packed, with around 10K people. Philip gave two presentations on DejaCode and PackageURL in the SBOM dev room.
+
+
+================================================
 AboutCode meeting - 2023-12-11 Online on Jitsi
 ================================================
 
