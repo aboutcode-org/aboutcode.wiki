@@ -4,14 +4,12 @@ See our page on applying for GSoC 2024: https://github.com/nexB/aboutcode/wiki/G
 Table of Contents
 =================
 
-  * [Our Project Ideas List](#our-project-ideas)
-    * [Project Ideas Index](#project-ideas-index)
-    * [PURLdb project ideas](#purldb-project-ideas)
-    * [vulnerablecode project ideas](#vulnerablecode-project-ideas)
-    * [scancode.io projects ideas](#scancodeio--project-ideas)
-    * [scancode-toolkit project ideas](#scancode-toolkit-project-ideas)
-    * [archived/other project ideas](#all-otherarchived-project-ideas)
-
+  * [Project Ideas Index](#project-ideas-index)
+  * [PURLdb project ideas](#purldb-project-ideas)
+  * [vulnerablecode project ideas](#vulnerablecode-project-ideas)
+  * [scancode.io projects ideas](#scancodeio--project-ideas)
+  * [scancode-toolkit project ideas](#scancode-toolkit-project-ideas)
+  * [About our Project Ideas List](#our-project-ideas)
 
 ***
 
@@ -26,7 +24,7 @@ are welcomed too! Please chat about them to get early feedback!
 
 [scancode.io](https://github.com/nexB/scancode.io):
 
-Other Project Ideas: https://github.com/nexB/aboutcode/wiki/Archived-GSoC-Project-Ideas
+Archived Project Ideas: https://github.com/nexB/aboutcode/wiki/Archived-GSoC-Project-Ideas
 
 ***
 
@@ -36,24 +34,9 @@ Other Project Ideas: https://github.com/nexB/aboutcode/wiki/Archived-GSoC-Projec
 
 ## PURLdb: Add improved scan queue with multiple SCIO instances
 
-Repository: https://github.com/nexB/purldb
-
-Project code: https://github.com/nexB/purldb/tree/main/purldb
-
-Size: Large
-
-Difficulty Level: Advanced
-
-Tags: [Django], [PostgreSQL], [Web], [Redis/RQ]
-
-Mentors:
- - @jyang
- - @tdruez
- - @pombredanne
- - @keshav-space
-
-Related Issues:
- - https://github.com/nexB/purldb/issues/159
+Code Repositories:
+- https://github.com/nexB/purldb
+- https://github.com/nexB/scancode.io/
 
 Description:
 
@@ -73,28 +56,39 @@ purldb scan queue like handle exceptions correctly on a
 SCIO crash/disconnect, actively look for finished scan
 for indexing, update status properly for submitted scans, etc.
 
+References:
+- https://github.com/nexB/purldb/tree/main/purldb
+
+Priority: Medium
+
+Size: Large
+
+Difficulty Level: Advanced
+
+Tags:
+- Django
+- PostgreSQL
+- Web
+- Redis/RQ
+- Queue
+
+Mentors:
+ - @jyang
+ - @tdruez
+ - @pombredanne
+ - @keshav-space
+
+Related Issues:
+ - https://github.com/nexB/purldb/issues/159
+
+
 ***
 
 ## PURLdb/ScanCode.io: Enrich an SBOM based on OSSF Security Score Card
 
-Repository: https://github.com/nexB/purldb and https://github.com/nexB/scancode.io
-
-Reference: https://github.com/ossf/scorecard
-
-Size: Large
-
-Difficulty Level: Intermediate
-
-Tags: [Django], [PostgreSQL], [SBOM], [Metadata], [Security]
-
-Mentors: 
- - @jyang
- - @tdruez
- - @pombredanne
- - @AyanSinhaMahapatra
-
-Related Issues:
- - https://github.com/nexB/scancode.io/issues/598
+Code Repositories:
+- https://github.com/nexB/purldb
+- https://github.com/nexB/scancode.io
 
 Description:
 
@@ -110,26 +104,39 @@ The specific tasks for this project are:
 - Add a pipeline in scancode.io to fetch and show this data in the UI
 - Map this data to SPDX/CycloneDX SBOM elements i.e. how it can be exported in a BOM
 
+References:
+- https://github.com/ossf/scorecard
+
+Priority: Medium
+
+Size: Large
+
+Difficulty Level: Intermediate
+
+Tags:
+- Django
+- PostgreSQL
+- SBOM
+- Metadata
+- Security]
+
+Mentors: 
+ - @jyang
+ - @tdruez
+ - @pombredanne
+ - @AyanSinhaMahapatra
+
+Related Issues:
+ - https://github.com/nexB/scancode.io/issues/598
+
+
 ***
 
 ## SCIO/PurlDB: Create devel-to-deploy analysis pipeline for Android
 
-Repository: https://github.com/nexB/scancode.io
-
-Project code: https://github.com/nexB/scancode.io/blob/main/scanpipe/pipelines/deploy_to_develop.py
-
-Size: Medium
-
-Difficulty Level: Intermediate
-
-Tags: [Django], [PostgreSQL], [BinaryAnalysis], [Metadata], [Packages]
-
-Mentors: 
-
- - @AyanSinhaMahapatra
- - @keshav-space
- - @jyang 
- - @pombredanne
+Code Repositories:
+- https://github.com/nexB/scancode.io
+- https://github.com/nexB/purldb
 
 Description:
 
@@ -145,19 +152,21 @@ the app source and .apk binary is provided as inputs, and we:
 We already have deployment analysis pipelines for the Java/Javascript ecosystem and
 that can be a really nice reference point to start this project.
 
-***
+References:
+- https://github.com/nexB/scancode.io/blob/main/scanpipe/pipelines/deploy_to_develop.py
 
-## SCIO/PurlDB: Create devel-to-deploy analysis pipeline for Python packages
+Priority: Medium
 
-Repository: https://github.com/nexB/scancode.io
+Size: Large
 
-Project code: https://github.com/nexB/scancode.io/blob/main/scanpipe/pipelines/deploy_to_develop.py
+Difficulty Level: Advanced
 
-Size: Medium
-
-Difficulty Level: Intermediate
-
-Tags: [Django], [PostgreSQL], [BinaryAnalysis], [Metadata], [Packages]
+Tags:
+- Django
+- PostgreSQL
+- BinaryAnalysis
+- Metadata
+- Packages
 
 Mentors: 
 
@@ -165,6 +174,15 @@ Mentors:
  - @keshav-space
  - @jyang 
  - @pombredanne
+
+
+***
+
+## SCIO/PurlDB: Create devel-to-deploy analysis pipeline for Python packages
+
+Code Repositories:
+- https://github.com/nexB/scancode.io
+- https://github.com/nexB/purldb
 
 Description:
 
@@ -179,6 +197,29 @@ the source code and python wheels are provided as inputs, and we:
 
 We already have deployment analysis pipelines for the Java/Javascript ecosystem and
 that can be a really nice reference point to start this project.
+
+References:
+- https://github.com/nexB/scancode.io/blob/main/scanpipe/pipelines/deploy_to_develop.py
+
+Priority: Medium
+
+Size: Large
+
+Difficulty Level: Advanced
+
+Tags:
+- Django
+- PostgreSQL
+- BinaryAnalysis
+- Metadata
+- Packages
+
+Mentors: 
+
+ - @AyanSinhaMahapatra
+ - @keshav-space
+ - @jyang 
+ - @pombredanne
 
 ***
 
@@ -198,26 +239,8 @@ There are two main categories of projects for VulnerableCode:
 
 ### VulnerableCode: Process unstructured data sources for vulnerabilities (Category A)
 
-Repository: https://github.com/nexB/vulnerablecode
-
-Reference: https://github.com/nexB/vulnerablecode/issues/251
-
-Size: Large
-
-Difficulty Level: Advanced
-
-Tags: [Python], [Django], [PostgreSQL], [Security], [Vulneribility], [NLP], [AI/ML]
-
-Mentors: 
-
- - @pombredanne
- - @tg1999
- - @keshav-space
- - @Hritik14
- - @AyanSinhaMahapatra
-
-Related Issues:
- - https://github.com/nexB/vulnerablecode/issues/251
+Code Repositories:
+- https://github.com/nexB/vulnerablecode
 
 Description:
 
@@ -252,29 +275,41 @@ We could also start to craft a curation queue and parse as much as we can to mak
 it easy to curate by humans and progressively also improve some mini NLP models and
 classification to help further automate the work.
 
-***
+References: https://github.com/nexB/vulnerablecode/issues/251
 
-### VulnerableCode: Add more data sources and mine the graph to find correlations between vulnerabilities (Category A)
+Priority: Medium
 
-Repository: https://github.com/nexB/vulnerablecode
+Size: Large
 
-Reference: https://github.com/nexB/vulnerablecode/issues?q=is%3Aissue+is%3Aopen+label%3A"Data+collection"
+Difficulty Level: Advanced
 
-Size: Medium/Large
-
-Difficulty Level: Intermediate
-
-Tags: [Django], [PostgreSQL], [Security], [Vulneribility], [API], [Scraping]
+Tags:
+- Python
+- Django
+- PostgreSQL
+- Security
+- Vulneribility
+- NLP
+- AI/ML
 
 Mentors: 
+
  - @pombredanne
  - @tg1999
  - @keshav-space
  - @Hritik14
- - @jmhoran
+ - @AyanSinhaMahapatra
 
 Related Issues:
- - https://github.com/nexB/vulnerablecode/issues?q=is%3Aissue+is%3Aopen+label%3A"Data+collection"
+ - https://github.com/nexB/vulnerablecode/issues/251
+
+
+***
+
+### VulnerableCode: Add more data sources and mine the graph to find correlations between vulnerabilities (Category A)
+
+Code Repositories:
+- https://github.com/nexB/vulnerablecode
 
 Description:
 
@@ -297,26 +332,38 @@ More reference documentation in improvers and importers:
 Note that this is similar to this GSoC 2022 project (a continuation):
  - https://summerofcode.withgoogle.com/organizations/aboutcode/projects/details/7d7Sxtqo
 
-***
 
-### VulnerableCode: On demand live evaluation of packages (Category A)
+References: https://github.com/nexB/vulnerablecode/issues?q=is%3Aissue+is%3Aopen+label%3A"Data+collection"
 
-Repository: https://github.com/nexB/vulnerablecode
+Priority: High
 
-Size: Large
+Size: Medium/Large
 
 Difficulty Level: Intermediate
 
-Tags: [Python], [Django], [PostgreSQL], [Security], [web], [Vulneribility], [API]
+Tags:
+- Django
+- PostgreSQL
+- Security
+- Vulneribility
+- API
+- Scraping
 
 Mentors: 
  - @pombredanne
  - @tg1999
  - @keshav-space
+ - @Hritik14
+ - @jmhoran
 
 Related Issues:
- - https://github.com/nexB/vulnerablecode/issues/1046
- - https://github.com/nexB/vulnerablecode/issues/1008
+ - https://github.com/nexB/vulnerablecode/issues?q=is%3Aissue+is%3Aopen+label%3A"Data+collection"
+
+***
+
+### VulnerableCode: On demand live evaluation of packages (Category A)
+
+Code Repositories: https://github.com/nexB/vulnerablecode
 
 Description:
 
@@ -338,27 +385,38 @@ This is not straightforward as many advisories do not store data by packages,
 as they are not package-first. See specific issues/discussions on these importers
 for more info.
 
+Priority: Medium
+
+Size: Medium/Large
+
+Difficulty Level: Intermediate
+
+Tags:
+- Python
+- Django
+- PostgreSQL
+- Security
+- web
+- Vulneribility
+- API
+
+Mentors: 
+ - @pombredanne
+ - @tg1999
+ - @keshav-space
+
+Related Issues:
+ - https://github.com/nexB/vulnerablecode/issues/1046
+ - https://github.com/nexB/vulnerablecode/issues/1008
+
+
 ***
 
 ### VulnerableCode/Vulntotal: Browser Extension (Category B)
 
-Repository: https://github.com/nexB/vulnerablecode
+Code Repositories: https://github.com/nexB/vulnerablecode
 
-Reference: https://github.com/nexB/vulnerablecode/tree/main/vulntotal
-
-Size: Medium
-
-Difficulty Level: Intermediate
-
-Tags: [Python], [Security], [Web], [Vulneribility], [BrowserExtension], [UI]
-
-Mentors: 
- - @keshav-space
- - @pombredanne
- - @tg1999
-
-Related Issues:
- - https://github.com/nexB/vulnerablecode/issues/1121
+References: https://github.com/nexB/vulnerablecode/tree/main/vulntotal
 
 Description:
 
@@ -369,6 +427,28 @@ The input will be a PURL, similarly as vulntotal.
 - research tools to run python code in a browser (brython/pyscript)
 - implement the browser extension to run vulntotal
 
+Priority: Medium
+
+Size: Medium
+
+Difficulty Level: Intermediate
+
+Tags:
+- Python
+- Security
+- Web
+- Vulneribility
+- BrowserExtension
+- UI
+
+Mentors: 
+ - @keshav-space
+ - @pombredanne
+ - @tg1999
+
+Related Issues:
+ - https://github.com/nexB/vulnerablecode/issues/1121
+
 
 ***
 
@@ -378,22 +458,8 @@ The input will be a PURL, similarly as vulntotal.
 
 ### ScanCode.io: Add ability to store/query downloaded packages
 
-Repository: https://github.com/nexB/scancode.io
-
-Size: Medium
-
-Difficulty Level: Intermediate
-
-Tags: [Python], [Django], [CI], [Security], [Vulneribility], [SBOM]
-
-Mentors: 
- - @tdruez
- - @keshav-space
- - @jyang
- - @pombredanne
-
-Related Issue:
-- https://github.com/nexB/scancode.io/issues/1063
+Code Repositories:
+- https://github.com/nexB/scancode.io
 
 Description:
 
@@ -412,29 +478,37 @@ The specific tasks would be:
 There should be configuration variable to turn this on to enable these
 features, and connect external databases/storage.
 
+Priority: Low
+
+Size: Medium
+
+Difficulty Level: Intermediate
+
+Tags:
+- Python
+- Django
+- CI
+- Security
+- Vulneribility
+- SBOM
+
+Mentors: 
+ - @tdruez
+ - @keshav-space
+ - @jyang
+ - @pombredanne
+
+Related Issues:
+- https://github.com/nexB/scancode.io/issues/1063
+
+
 ***
 
 ### ScanCode.io: Update SCIO/SCTK for use in CI/CD:
 
-Repository: https://github.com/nexB/scancode.io
-
-Reference: https://github.com/nexB/scancode.io/issues/599
-
-Size: Large
-
-Difficulty Level: Intermediate
-
-Tags: [Python], [Django], [CI], [Security], [License], [SBOM], [Compliance]
-
-Mentors: 
- - @pombredanne
- - @tdruez
- - @keshav-space
- - @tg1999
- - @AyanSinhaMahapatra
-
-Related Issue:
-- https://github.com/nexB/scancode.io/issues/599
+Code Repositories:
+- https://github.com/nexB/scancode.io
+- https://github.com/nexB/scancode-action
 
 Description:
 
@@ -472,6 +546,35 @@ There are several types of CI/CD pipelines to choose from potentially:
    - Replaces standard license notices with SPDX license declarations
    - checks and adds ABOUT files for vendored code
 
+References:
+- https://github.com/nexB/scancode.io/issues/599
+
+Priority: High
+
+Size: Large
+
+Difficulty Level: Intermediate
+
+Tags: 
+- Python
+- Django
+- CI
+- Security
+- License
+- SBOM
+- Compliance]
+
+Mentors: 
+ - @pombredanne
+ - @tdruez
+ - @keshav-space
+ - @tg1999
+ - @AyanSinhaMahapatra
+
+Related Issues:
+- https://github.com/nexB/scancode.io/issues/599
+
+
 ***
 
 ## ScanCode Toolkit project ideas
@@ -480,23 +583,8 @@ There are several types of CI/CD pipelines to choose from potentially:
 
 ### Compute summary for all detected packages:
 
-Repository: https://github.com/nexB/scancode-toolkit
-
-Reference: 
-
-Size: Large/Medium
-
-Difficulty Level: Advanced
-
-Tags: [Python], [Summary], [Packages]
-
-Mentors: 
- - @AyanSinhaMahapatra
- - @jyang
- - @pombredanne
-
-Related Issue:
-- https://github.com/nexB/scancode-toolkit/issues/3287
+Code Repositories:
+- https://github.com/nexB/scancode-toolkit
 
 Description:
 
@@ -516,25 +604,35 @@ This is possible now that we are returning which file belong to a package.
 This would make sure all package attributes are properly computed and populated,
 from their respective package files, instead of only having a codebase level summary.
 
+References:
+- https://github.com/nexB/scancode-toolkit/blob/develop/src/summarycode/summarizer.py
+
+Priority: High
+
+Size: Medium
+
+Difficulty Level: Medium
+
+Tags:
+- Python
+- Summary
+- Packages
+
+Mentors: 
+ - @AyanSinhaMahapatra
+ - @jyang
+ - @pombredanne
+
+Related Issues:
+- https://github.com/nexB/scancode-toolkit/issues/3287
+
+
 ***
 
 ### Have variable license sections in license rules:
 
-Repository: https://github.com/nexB/scancode-toolkit
-
-Size: Medium
-
-Difficulty Level: Intermediate
-
-Tags: [Python], [Licenses], [LicenseDetection], [SPDX], [Matching]
-
-Mentors: 
- - @AyanSinhaMahapatra
- - @pombredanne
- - @jyang
-
-Related Issue:
-- https://github.com/nexB/scancode-toolkit/issues/3601
+Code Repositories:
+- https://github.com/nexB/scancode-toolkit
 
 Description:
 
@@ -549,26 +647,34 @@ used to detect licenses earlier.
 3. Support variability in license detection post-processing for `extra-words` case
 4. Add scripts to add variable sections to rules from detection issues (like bsd detections)
 
+Priority: Medium
+
+Size: Medium
+
+Difficulty Level: Intermediate
+
+Tags:
+- Python
+- Licenses
+- LicenseDetection
+- SPDX
+- Matching
+
+Mentors: 
+ - @AyanSinhaMahapatra
+ - @pombredanne
+ - @jyang
+
+Related Issues:
+- https://github.com/nexB/scancode-toolkit/issues/3601
+
 
 ***
 
 ### Mark required phrases for rules automatically using NLP/AI:
 
-Repository: https://github.com/nexB/scancode-toolkit 
-
-Size: Large/Medium
-
-Difficulty Level: Advanced
-
-Tags: [Python], [ML/AI], [Licenses]
-
-Mentors: 
- - @pombredanne
- - @jyang
- - @AyanSinhaMahapatra
-
-Related Issue:
-- https://github.com/nexB/scancode-toolkit/issues/2878
+Code Repositories:
+- https://github.com/nexB/scancode-toolkit 
 
 Description:
 
@@ -587,25 +693,44 @@ still leaves a lot of rules without them.
 - Test required phrase additions, improve and iterate
 - Bonus: Create a minimal UI to review rule updates massively
 
+Priority: Low
+
+Size: Medium
+
+Difficulty Level: Advanced
+
+Tags:
+- Python
+- ML/AI
+- Licenses
+
+Mentors: 
+ - @AyanSinhaMahapatra
+ - @tg1999;nono
+ - @pombredanne
+
+
+Related Issues:
+- https://github.com/nexB/scancode-toolkit/issues/2878
+
+
 ***
 # Our Project ideas 
 
 Here are some project related attributes you need to keep in mind while looking
-into prospective project ideas, see also [finding the right project](https://google.github.io/gsocguides/student/finding-the-right-project) guide:
+into prospective project ideas, see also: [guidance on finding the right project](https://google.github.io/gsocguides/student/finding-the-right-project):
 
 ## Project Priority
 
-1. The repositories/projects are sorted in order of importance, (i.e. PURLdb,
-   vulnerablecode and scancode.io are the most important ones,
-   and then there are all other projects).
+1. The repositories/projects are not sorted in order of importance,
+   instead we have a explicit priority mentioned for each project idea
+   and this can be: Low, Medium or High. 
 
-2. The project ideas within a project are not sorted by priority.
-
-3. This doesn't mean we will always consider a project proposal with a higher priority
+2. This doesn't mean we will always consider a project proposal with a higher priority
    idea over a relatively lower priority one, no matter the merit of the proposal. This
    is only one metric of selection, mostly to prioritize important projects.
 
-4. You can also suggest your own project ideas/discuss changes/updates/enhancements based
+3. You can also suggest your own project ideas/discuss changes/updates/enhancements based
    on the provided ideas, but you need to really know what you are doing here and have lots
    of discussions with the maintainers.
 
@@ -619,20 +744,25 @@ There are three project lengths:
 
 If you are proposing an idea from this ideas list, it should match what is listed here,
 and additionally please have a discussion with the mentors about your proposed length
-and timeline.
+and timeline. Please also open a discussion about the same, if not already present,
+at https://github.com/nexB/aboutcode/discussions/categories/gsoc or discuss this in
+the respective issues.
 
-We have marked our ideas with medium/large but this is tentative and a best guess only.
-In a few cases they are both used to mark a project as it can be both. But still most of these are
-on the larger side, as these are large complex projects and you're likely underestimating
-the complexity (and how much we'll bug you to make sure everything is up to our standards)
-if you're proposing a medium length project anyway. You must discuss your proposal and the
-size of project you are proposing with a mentor as otherwise we cannot consider your proposal
-fairly.
+We have marked our ideas with medium/large based on general estimates, but this could vary.
+In a few cases they are both used to mark a project as it can be both. We have made conscious
+effort to make sure projects are not too large, have clear deliverables and can be finished
+successfully, but still note that these are complex projects and you're likely underestimating
+the complexity (and how much we'll bug you to make sure everything is up to our standards).
+
+You must discuss your proposal and the size of project you are proposing with a mentor
+as otherwise we cannot consider your proposal fairly.
 
 We likely would only select medium/large project ideas only as the small projects are
 too small to get familiar with and contribute meaningfully to any of our projects.
 
-Please also note that there is a difference in the stipend based on what you select also.
+Please also note that there is a difference in the stipend based on what you select,
+and it would not be fair if you're selecting and working on a large project,
+but getting paid for a medium one (or vice-versa).
 
 ## Project Tags
 
@@ -646,18 +776,31 @@ if you only want to look into projects with specific technical background.
 
 ## Project Difficulty Level
 
-We are generally using two level of difficulty to characterize the projects:
+We are generally using three levels of difficulty to characterize the projects:
 
+- Easy
 - Intermediate
 - Advanced
 
 If it is a difficult project it means there is significant domain knowledge required
-to be able to tackle this project successfully, and while this domain knowledge is
-not a hard pre-requirement before you start, you must consult with mentors/maintainers
+to be able to tackle this project successfully, and you must have prior verifiable
+experience on this (in the form of open source contributions, either on the same
+topic in our repos, or elsewhere). You must also consult with mentors/maintainers
 early, ask a lot of domain specific questions and must be ready to research and tackle
-greenfield projects if you choose a project in this difficulty category. 
+greenfield projects in certain cases if you choose a project in this difficulty category. 
 
 Most other intermediate projects do not require this much domain knowledge and
 can easily be acquired during proposal writing/contributing, if you're familiar with
-the tech stack used in the projct.
+the tech stack used in the project. But these are still not straight-forward
+and requires lots of feedback from the mentors. Most projects fall in this
+category.
 
+There are also easy projects which only require honest time and effort
+from the participant, and decent knowledge about the tech stack/problem.
+
+## Questions?
+
+Please feel free to chime in at https://github.com/nexB/aboutcode/discussions/133
+or in our GSoC 2024 chatroom at https://matrix.to/#/#aboutcode-org_gsoc2024:gitter.im
+if you have any questions related to Aboutcode's participation in GSoC
+or anything in this page.
