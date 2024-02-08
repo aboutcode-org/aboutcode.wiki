@@ -7,7 +7,7 @@ Table of Contents
   * [Project Ideas Index](#project-ideas-index)
   * [PURLdb project ideas](#purldb-project-ideas)
   * [vulnerablecode project ideas](#vulnerablecode-project-ideas)
-  * [scancode.io projects ideas](#scancodeio--project-ideas)
+  * [scancode.io projects ideas](#scancodeio-project-ideas)
   * [scancode-toolkit project ideas](#scancode-toolkit-project-ideas)
   * [About our Project Ideas List](#our-project-ideas)
 
@@ -18,11 +18,13 @@ are welcomed too! Please chat about them to get early feedback!
 
 ## Project Ideas Index
 
-[PURLdb](https://github.com/nexB/purldb):
+[PURLdb](https://github.com/nexB/purldb): [project ideas](#purldb-project-ideas)
 
-[Vulnerablecode](https://github.com/nexB/vulnerablecode):
+[Vulnerablecode](https://github.com/nexB/vulnerablecode): [project ideas](#vulnerablecode-project-ideas)
 
-[scancode.io](https://github.com/nexB/scancode.io):
+[scancode.io](https://github.com/nexB/scancode.io): [project ideas](#scancodeio-project-ideas)
+
+[scancode-toolkit](https://github.com/nexB/scancode-toolkit): [project ideas](#scancode-toolkit-project-ideas)
 
 Archived Project Ideas: https://github.com/nexB/aboutcode/wiki/Archived-GSoC-Project-Ideas
 
@@ -452,7 +454,7 @@ Related Issues:
 
 ***
 
-## ScanCode.io  project ideas
+## ScanCode.io project ideas
 
 ***
 
