@@ -11,6 +11,41 @@ Old meeting notes been moved to:
 Here are the running meeting notes:
 
 ================================================
+AboutCode meeting - 2024-02-19 Online on Jitsi
+================================================
+
+**Participants and Agenda**
+
+- Dependency/Packages improvement: Phillipe
+- SCTK planning: Ayan
+- Also present: Jono, Hritik, Tushar, Keshav, Omkar, Jay, Swastik
+
+**Discussion**:
+
+Main points from the discussion on Dependencies issue:
+
+- We will add packages for resolved packages too and
+  dependencies would be foreign key relationships
+- sub-packages could be called as contained similar to spdx
+- design doc needed for implementation details
+  
+
+================================================
+AboutCode meeting - 2024-02-12 Online on Jitsi
+================================================
+
+**Participants and Agenda**
+
+- Dependencies/packages/requirements
+- present: Phillipe, Thomas, Jono, Ayan, tushar, keshav, omkar, swastik, jay
+
+**Discussion**:
+
+See discussion on dependencies/packages summarized at:
+https://github.com/nexB/scancode.io/issues/1066#issuecomment-1946385355
+
+
+================================================
 AboutCode meeting - 2024-02-06 Online on Jitsi
 ================================================
 
