@@ -6,7 +6,7 @@ Table of Contents
 
   * [Project Ideas Index](#project-ideas-index)
   * [PURLdb project ideas](#purldb-project-ideas)
-  * [vulnerablecode project ideas](#vulnerablecode-project-ideas)
+  * [VulnerableCode project ideas](#vulnerablecode-project-ideas)
   * [scancode.io projects ideas](#scancodeio-project-ideas)
   * [scancode-toolkit project ideas](#scancode-toolkit-project-ideas)
   * [About our Project Ideas List](#our-project-ideas)
@@ -20,7 +20,7 @@ are welcomed too! Please chat about them to get early feedback!
 
 [PURLdb](https://github.com/nexB/purldb): [project ideas](#purldb-project-ideas)
 
-[Vulnerablecode](https://github.com/nexB/vulnerablecode): [project ideas](#vulnerablecode-project-ideas)
+[Vulnerablecode](https://github.com/nexB/VulnerableCode): [project ideas](#vulnerablecode-project-ideas)
 
 [scancode.io](https://github.com/nexB/scancode.io): [project ideas](#scancodeio-project-ideas)
 
@@ -30,9 +30,28 @@ Archived Project Ideas: https://github.com/nexB/aboutcode/wiki/Archived-GSoC-Pro
 
 ***
 
+## Abbreviations and acronyms used here
+
+We use these now and then:
+
+- SCIO: ScanCode.io
+- BOM: Bill of Material, same as SBOM
+- SBOM: Software Bill of Material
+- DJCD: DejaCode
+- SCTK: ScanCode-Toolkit
+- VCIO: VulnerableCode
+- NLP: Natural Language Processing
+- VDR: Vulnerability Disclosure Report
+- VEX: Vulnerability Exploitability Exchange
+
+
 ## PURLdb project ideas
 
+
+
 ***
+
+
 
 ## PURLdb: Add improved scan queue with multiple SCIO instances
 
@@ -46,7 +65,7 @@ This project consists mainly of the following:
 
 1. Improved and scalable SCIO instances:
 
-Purldb uses a queue for scanning packages/archives where
+PURLdb uses a queue for scanning packages/archives where
 they are submitted for scanning, and then scanned through
 a SCIO instance. We should add an improved queue which can
 send scans to multiple SCIO instances for scale.
@@ -54,7 +73,7 @@ send scans to multiple SCIO instances for scale.
 2. Improve scan queue handling
 
 This consists of multiple quality of life improvements in
-purldb scan queue like handle exceptions correctly on a
+PURLdb scan queue like handle exceptions correctly on a
 SCIO crash/disconnect, actively look for finished scan
 for indexing, update status properly for submitted scans, etc.
 
@@ -96,13 +115,13 @@ Description:
 
 We already have SBOM export (and import) options in scancode.io supporting SPDX and CycloneDX
 SBOMs, and we can enrich this data using the public https://github.com/ossf/scorecard#public-data
-or the RestAPI at: https://api.securityscorecards.dev/.
+or the Rest API at: https://api.securityscorecards.dev/.
 
 The specific tasks for this project are:
 
 - Research and figure out how best to consume this data
 - Add models to support external data sources/scores on packages
-- store these as package data in purldb (or fetch this by package in SCIO?)
+- store these as package data in PURLdb (or fetch this by package in SCIO?)
 - Add a pipeline in scancode.io to fetch and show this data in the UI
 - Map this data to SPDX/CycloneDX SBOM elements i.e. how it can be exported in a BOM
 
@@ -134,7 +153,7 @@ Related Issues:
 
 ***
 
-## SCIO/PurlDB: Create devel-to-deploy analysis pipeline for Android
+## SCIO/PURLdb: Create devel-to-deploy analysis pipeline for Android
 
 Code Repositories:
 - https://github.com/nexB/scancode.io
@@ -142,16 +161,16 @@ Code Repositories:
 
 Description:
 
-Create a pipeline for deployent analysis in Android apps, where
+Create a pipeline for deployment analysis in Android apps, where
 the app source and .apk binary is provided as inputs, and we:
 
-1. Scan the source/binary for packages and send these to be scanned in purldb
-2. Make sure package assembly in SCTK/package indexing and scanning in purldb works for android packages 
+1. Scan the source/binary for packages and send these to be scanned in PURLdb
+2. Make sure package assembly in SCTK/package indexing and scanning in PURLdb works for android packages 
 2. Map respective source files to their binary files
-3. Match deployed files to packages indexed in the purldb
+3. Match deployed files to packages indexed in the PURLdb
 4. Handle android specific cases and test with some examples of FOSS android apps 
 
-We already have deployment analysis pipelines for the Java/Javascript ecosystem and
+We already have deployment analysis pipelines for the Java/JavaScript ecosystem and
 that can be a really nice reference point to start this project.
 
 References:
@@ -180,7 +199,7 @@ Mentors:
 
 ***
 
-## SCIO/PurlDB: Create devel-to-deploy analysis pipeline for Python packages
+## SCIO/PURLdb: Create devel-to-deploy analysis pipeline for Python packages
 
 Code Repositories:
 - https://github.com/nexB/scancode.io
@@ -191,13 +210,13 @@ Description:
 Create a pipeline for deployent analysis in python projects, where
 the source code and python wheels are provided as inputs, and we:
 
-1. Scan the source/binary for packages and send these to be scanned in purldb
+1. Scan the source/binary for packages and send these to be scanned in PURLdb
 2. Verify and fix package assembly issues in SCTK
 3. Map respective source files to their binary files
-4. Match deployed files to packages indexed in the purldb
+4. Match deployed files to packages indexed in the PURLdb
 5. Handle android specific cases and test with some examples of FOSS android apps 
 
-We already have deployment analysis pipelines for the Java/Javascript ecosystem and
+We already have deployment analysis pipelines for the Java/JavaScript ecosystem and
 that can be a really nice reference point to start this project.
 
 References:
@@ -231,7 +250,7 @@ There are two main categories of projects for VulnerableCode:
 
 - A. COLLECTION: this category is to mine and collect or infer more new and improved data. 
   This includes collecting new data sources, inferring and improving existing data
-  or collecting new primary data (such as finding a fix commit of a vulnetrability)
+  or collecting new primary data (such as finding a fix commit of a vulnerability)
 
 - B. USAGE: this category is about using and consuming the vulnerability database and
   includes the API proper, the GUI, the integrations, and data sharing, feedback and curation.
@@ -290,7 +309,7 @@ Tags:
 - Django
 - PostgreSQL
 - Security
-- Vulneribility
+- Vulnerability
 - NLP
 - AI/ML
 
@@ -347,7 +366,7 @@ Tags:
 - Django
 - PostgreSQL
 - Security
-- Vulneribility
+- Vulnerability
 - API
 - Scraping
 
@@ -369,23 +388,36 @@ Code Repositories: https://github.com/nexB/vulnerablecode
 
 Description:
 
-Currently vulnerablecode runs importers in bulk where all the data from
-advisories are imported and stored to be displayed.
+Currently VulnerableCode runs importers in bulk where all the data from
+advisories are imported (and reimported) at once and stored to be displayed and queried.
 
 The objective of this project is to have another endpoint and API where we
-can:
+can dynamically import available advisories for a single PURL at a time.
 
-- support querying a specific package by PURL
-- we visit advisories/package ecosystem specific vulneribility datasources
-  and query for this specific package
-- this is irrespective of whether data related to this package being present
-  in the db (i.e. both for new packages and refreshing old packages)
-- modify importers to support querying by purl to get advisory data for
-  a specific package.
+At a high level this would mean:
 
-This is not straightforward as many advisories do not store data by packages,
-as they are not package-first. See specific issues/discussions on these importers
-for more info.
+- Support querying a specific package by PURL. This is not for an approximate search but only an exact PURL lookup.
+
+- Visit advisories/package ecosystem-specific vulnerability data sources
+  and query for this specific package. For instance, for PyPi, the vulnerabilities
+  may be available when querying the main API. An example is https://pypi.org/pypi/lxml/4.1.0/json that lists vulnerabilities.
+  In some other cases, we may need to fetch larger datasets, like when doing this in batch.
+
+- This is irrespective of whether data related to this package being present
+  in the db (i.e. both for new packages and refreshing old packages).
+
+- A good test case would be to start with a completely empty database.
+  Then we call the new API endpoint for one PURL, and the vulnerability data is
+  fetched, imported/stored on the fly and the API results are returned live to the caller.
+  After that API call, the database should now have vulnerability data for that one PURL.
+
+- This would likely imply to modify or update importers to support querying by purl to get advisory data for
+  a specific package. The actual low level fetching should likely be done in FetchCode.
+
+This is not straightforward as many advisories data source do not store data keyed by package,
+as they are not package-first, but they are stored by security issue.
+See specific issues/discussions on these importers for more info. See also how things are done
+in vulntotal.
 
 Priority: Medium
 
@@ -399,7 +431,7 @@ Tags:
 - PostgreSQL
 - Security
 - web
-- Vulneribility
+- Vulnerability
 - API
 
 Mentors: 
@@ -423,7 +455,7 @@ References: https://github.com/nexB/vulnerablecode/tree/main/vulntotal
 Description:
 
 Implement a firefox/chrome browser extension which would run vulntotal
-on the client side, and query the vulneribility datasources for comparing them.
+on the client side, and query the vulnerability datasources for comparing them.
 The input will be a PURL, similarly as vulntotal.
 
 - research tools to run python code in a browser (brython/pyscript)
@@ -439,7 +471,7 @@ Tags:
 - Python
 - Security
 - Web
-- Vulneribility
+- Vulnerability
 - BrowserExtension
 - UI
 
@@ -491,7 +523,7 @@ Tags:
 - Django
 - CI
 - Security
-- Vulneribility
+- Vulnerability
 - SBOM
 
 Mentors: 
@@ -527,7 +559,7 @@ There are several types of CI/CD pipelines to choose from potentially:
    - Scan the repo to get all purls: packages, dependencies/requirements
    - Scan repository for package, license and copyrights
    - Query public.vulnerablecode.io for Vulnerabilities by PackageURL
-   - Generate SPDX/CycloneDX SBOMs from them with scan and vulneribility data
+   - Generate SPDX/CycloneDX SBOMs from them with scan and vulnerability data
 
 2. License/other Compliance CI/CD pipelines
    - Scan repo for licenses and check for detection accuracy
@@ -804,5 +836,5 @@ from the participant, and decent knowledge about the tech stack/problem.
 
 Please feel free to chime in at https://github.com/nexB/aboutcode/discussions/133
 or in our GSoC 2024 chatroom at https://matrix.to/#/#aboutcode-org_gsoc2024:gitter.im
-if you have any questions related to Aboutcode's participation in GSoC
+if you have any questions related to AboutCode's participation in GSoC
 or anything in this page.
