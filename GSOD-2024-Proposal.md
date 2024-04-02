@@ -149,6 +149,33 @@ They are [@pombredanne](https://github.com/pombredanne), [@mjherzog](https://git
 
 ## Measuring our project’s success
 
+It is tough measuring success for a privacy first org where we have clear guidelines on not tracking
+any users by google analytics in our documentation pages. But we have come up with other metrics that
+can be used to measure the success of the documentation project.
+
+1. Atleast 80% or more of the issues in purldb and scancode.io on usage questions will be closed by these docs.
+2. Atleast a 20% reduction in the questions about:
+   - various use cases of using purldb and scancode.io from users
+   - using scancode.io and purldb together for users
+   - on setting up purldb/scancode.io individually and together
+   These would be both in our element chatroom: https://matrix.to/#/#aboutcode-org_discuss:gitter.im
+   and other project specific chatrooms.
+3. We will track new contributors (new Issues and Pull Requests) measured monthly
+   for the 5 months in the GSoD project timeline, and compare the number of new
+   contributions/issues gained after the completion of technical writing phase to
+   the number of contributions/issues gained before tech writing started and during the
+   tech writing period. We will consider this project to be a success if we
+   see a 40% or more additional growth in the number of new contributions/issues when
+   compared to the time before the documentation was written.
+4. We will also select 5 first-time contributors from this year follow the use cases
+   and we expect that they will be able to follow and get the same results without
+   asking any additional questions.
+5. We will select additional 5 first-time users who have asked questions about purldb
+   to rate the available documentation on a scale of 1-10 on a couple different metrics like
+   ease-of-use, beginner friendly, detailed docs etc before this project and after this project,
+   and we expect to see atleast a 50% improvement in the scores.
+ 
+
 ## Timeline
 
 
@@ -158,6 +185,38 @@ planning which will be completed before the tech writing period begins.
 See our detailed timeline for GSoD [here](https://github.com/nexB/aboutcode/wiki/GSoD-Technical-Writer-Selection-Process#important-dates).
 
 Here is our rough project timeline, but note that this is subject to change after discussion and planning starts with mentors and the tech writer.
+
+### Technical Writer Hiring
+
+- April 10 - April 27: More Discussion on AboutCode proposed project
+- April 27: Deadline to submit updated Statement of Interest for the selected AboutCode project
+- April 28 - May 10: Interviews with shortlisted candidates
+- May 13: We announce our technical writer selection
+- May 22: Google Season of Docs Technical Writing Hiring Deadline
+
+### Technical Writing Timeline
+
+- May 13 - May 17: Community bonding period and Project Planning
+- May 17: GSoD project starts
+- June 5 - June 12: First monthly evaluation period
+- July 5 - July 29: Second monthly evaluation period
+- September 5 - September 12: Third monthly evaluation period
+- October 22 - October 29: Fourth monthly evaluation period
+- November 22 - December 10: Orgs submit case study and final evaluation
+- December 13: Results announced by Google
+
+### Technical Writing Timeline by goals
+
+| Phases | Dates | Project goals |
+| - | - | - |
+| 0 | 13 May : 17 May | Setting up environments, getting familiar with ecosystem, raising first PR |
+| 1 | 17 May : 12 June | Move README content to RTD, add reference and setup (SCIO and purldb together) docs |
+| 2 | 13 June : 29 July | document the deployment analysis use case |
+| 3 | 1 August : 12 September | document the package/lockfile scan and scan/fetch package data use case |
+| 4 | 13 September : October 29 | document the SBOM use case and other use cases discussed/added during the project |
+| 5 | 1 November : 22 November | buffer time, solve other documentation issues, new sections for purldb |
+| 6 | 22 November : 10 December | Final evaluation and case study creation |
+| 7 | After 13 December | post-gsod follow-up surveys |
 
 
 # Budget
