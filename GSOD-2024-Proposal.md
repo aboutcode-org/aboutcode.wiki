@@ -1,4 +1,5 @@
-Our list of ideas: https://github.com/nexB/aboutcode/wiki/GSOD%E2%80%902024#our-project-ideas
+Our GSoD information page: https://github.com/nexB/aboutcode/wiki/GSOD2024
+Our list of ideas: https://github.com/nexB/aboutcode/wiki/GSOD2024#our-project-ideas
 Our tech writer selection process: https://github.com/nexB/aboutcode/wiki/GSoD-Technical-Writer-Selection-Process
 
 
