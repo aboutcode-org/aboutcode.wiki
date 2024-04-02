@@ -124,7 +124,7 @@ It should have the following minimum sections:
     2. After organizations are announced, please update this statement of interest with the project chosen by the AboutCode team,
        with solution elements, details and a breakdown of the associated tasks with their timeline. (submit before 17 April)
 
-See https://github.com/nexB/aboutcode/wiki/GSOD-2023#our-project-ideas for more details on our project ideas.
+See https://github.com/nexB/aboutcode/wiki/GSOD%E2%80%902024#our-project-ideas for more details on our project ideas.
 
 .. _note:
 
