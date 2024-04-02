@@ -42,7 +42,7 @@ typically receive lots of interest from seasoned tech writers. You are still wel
 and contribute documentation in our projects anytime. We really appreciate all contributions.
 
 Familiarity with Sphinx, ReadTheDocs, git/GitHub
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 You should have experience writing documentation in a Sphinx/reStructuredText environment where
 the documentation is managed side by side with the code in a GitHub project repository. We treat
