@@ -33,6 +33,7 @@ PurlDB and vulnerablecode.
 and automate software composition analysis pipelines, combining all other
 projects in the AboutCode stack, to uncover data about software and FOSS. 
 VulnerableCode and PurlDB are the new and upcoming projects from aboutcode!
+
 [VulnerableCode](https://github.com/nexB/vulnerablecode) is a free and open vulnerability data aggregation database,
 with information about vulnerabilities and the packages affected by them.
 VulnerableCode has data importers for all major vulneribility advisory
@@ -62,6 +63,15 @@ Accepting our project for GSoD to improve better documentation for our
 tools will be extremely useful for attracting more people to use and
 contribute to our projects and making sure open access SCA and
 vulnerability data becomes the standard.
+
+Scanning source code and FOSS third-party packages used in software is
+extremely important to uncover license issues, vulnerabilities, and other
+quality issues. And these tools and the backing data should be open-source
+to make these capabilities available across entire supply chains, to
+safely use FOSS packages. Documentation is a crucial part in supporting
+this adoption and great documentation on using these modular tools together
+would go a long way in supporting aboutcode and the community usage of
+aboutcode tools to inspect FOSS packages.
 
 AboutCode.org was started by nexB Inc. in 2013. We have many contributors
 from a growing FOSS community, including students who have continued
