@@ -1,5 +1,5 @@
 
-See our page on applying for GSoC 2024: https://github.com/nexB/aboutcode/wiki/GSOC-2024
+See our page on applying for GSoC 2025: https://github.com/nexB/aboutcode/wiki/GSOC-2025
 
 Table of Contents
 =================
@@ -554,6 +554,6 @@ from the participant, and decent knowledge about the tech stack/problem.
 ## Questions?
 
 Please feel free to chime in at https://github.com/nexB/aboutcode/discussions/133
-or in our GSoC 2024 chatroom at https://matrix.to/#/#aboutcode-org_gsoc2024:gitter.im
+or in our GSoC 2025 chatroom at https://matrix.to/#/#aboutcode-org_gsoc2025:gitter.im
 if you have any questions related to AboutCode's participation in GSoC
 or anything in this page.
