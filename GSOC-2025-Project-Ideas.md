@@ -1,5 +1,5 @@
 
-See our page on applying for GSoC 2025: https://github.com/nexB/aboutcode/wiki/GSOC-2025
+See our page on applying for GSoC 2025: https://github.com/aboutcode-org/aboutcode/wiki/GSOC-2025
 
 Table of Contents
 =================
@@ -18,15 +18,15 @@ are welcomed too! Please chat about them to get early feedback!
 
 ## Project Ideas Index
 
-[PURLdb](https://github.com/nexB/purldb): [project ideas](#purldb-project-ideas)
+[PURLdb](https://github.com/aboutcode-org/purldb): [project ideas](#purldb-project-ideas)
 
-[vulnerablecode](https://github.com/nexB/VulnerableCode): [project ideas](#vulnerablecode-project-ideas)
+[vulnerablecode](https://github.com/aboutcode-org/VulnerableCode): [project ideas](#vulnerablecode-project-ideas)
 
-[scancode.io](https://github.com/nexB/scancode.io): [project ideas](#scancodeio-project-ideas)
+[scancode.io](https://github.com/aboutcode-org/scancode.io): [project ideas](#scancodeio-project-ideas)
 
-[scancode-toolkit](https://github.com/nexB/scancode-toolkit): [project ideas](#scancode-toolkit-project-ideas)
+[scancode-toolkit](https://github.com/aboutcode-org/scancode-toolkit): [project ideas](#scancode-toolkit-project-ideas)
 
-Archived Project Ideas: https://github.com/nexB/aboutcode/wiki/Archived-GSoC-Project-Ideas
+Archived Project Ideas: https://github.com/aboutcode-org/aboutcode/wiki/Archived-GSoC-Project-Ideas
 
 ***
 
@@ -50,7 +50,7 @@ We use these now and then:
 
 ### PURLdb - DeadCode: track End-Of-Life code
 
-Code Repositories: https://github.com/nexB/purldb
+Code Repositories: https://github.com/aboutcode-org/purldb
 
 Description:
 
@@ -94,7 +94,7 @@ Related Issues:
 
 ### PURLdb - PopularCode - Find and track actually used and most popular open source code
 
-Code Repositories: https://github.com/nexB/purldb
+Code Repositories: https://github.com/aboutcode-org/purldb
 
 Description:
 
@@ -160,7 +160,7 @@ There are two main categories of projects for VulnerableCode:
 ### VulnerableCode: Process unstructured data sources for vulnerabilities (Category A)
 
 Code Repositories:
-- https://github.com/nexB/vulnerablecode
+- https://github.com/aboutcode-org/vulnerablecode
 
 Description:
 
@@ -195,7 +195,7 @@ We could also start to craft a curation queue and parse as much as we can to mak
 it easy to curate by humans and progressively also improve some mini NLP models and
 classification to help further automate the work.
 
-References: https://github.com/nexB/vulnerablecode/issues/251
+References: https://github.com/aboutcode-org/vulnerablecode/issues/251
 
 Priority: Medium
 
@@ -221,7 +221,7 @@ Mentors:
  - @AyanSinhaMahapatra
 
 Related Issues:
- - https://github.com/nexB/vulnerablecode/issues/251
+ - https://github.com/aboutcode-org/vulnerablecode/issues/251
 
 
 ***
@@ -229,15 +229,15 @@ Related Issues:
 ### VulnerableCode: Add more data sources and mine the graph to find correlations between vulnerabilities (Category A)
 
 Code Repositories:
-- https://github.com/nexB/vulnerablecode
+- https://github.com/aboutcode-org/vulnerablecode
 
 Description:
 
-See https://github.com/nexB/vulnerablecode#how for background info. We want to 
+See https://github.com/aboutcode-org/vulnerablecode#how for background info. We want to 
 search for more vulnerability data sources and consume them.
 
 There is a large number of pending tickets for data sources. 
-See https://github.com/nexB/vulnerablecode/issues?q=is%3Aissue+is%3Aopen+label%3A"Data+collection"
+See https://github.com/aboutcode-org/vulnerablecode/issues?q=is%3Aissue+is%3Aopen+label%3A"Data+collection"
 
 Also see tutorials for adding new importers and improvers:
 
@@ -253,7 +253,7 @@ Note that this is similar to this GSoC 2022 project (a continuation):
  - https://summerofcode.withgoogle.com/organizations/aboutcode/projects/details/7d7Sxtqo
 
 
-References: https://github.com/nexB/vulnerablecode/issues?q=is%3Aissue+is%3Aopen+label%3A"Data+collection"
+References: https://github.com/aboutcode-org/vulnerablecode/issues?q=is%3Aissue+is%3Aopen+label%3A"Data+collection"
 
 Priority: High
 
@@ -277,13 +277,13 @@ Mentors:
  - @jmhoran
 
 Related Issues:
- - https://github.com/nexB/vulnerablecode/issues?q=is%3Aissue+is%3Aopen+label%3A"Data+collection"
+ - https://github.com/aboutcode-org/vulnerablecode/issues?q=is%3Aissue+is%3Aopen+label%3A"Data+collection"
 
 ***
 
 ### VulnerableCode: On demand live evaluation of packages (Category A)
 
-Code Repositories: https://github.com/nexB/vulnerablecode
+Code Repositories: https://github.com/aboutcode-org/vulnerablecode
 
 Description:
 
@@ -339,8 +339,8 @@ Mentors:
  - @keshav-space
 
 Related Issues:
- - https://github.com/nexB/vulnerablecode/issues/1046
- - https://github.com/nexB/vulnerablecode/issues/1008
+ - https://github.com/aboutcode-org/vulnerablecode/issues/1046
+ - https://github.com/aboutcode-org/vulnerablecode/issues/1008
 
 
 ***
@@ -353,7 +353,7 @@ Related Issues:
 ### ScanCode.io: Create file-system tree view for project scans
 
 Code Repositories:
-- https://github.com/nexB/scancode.io
+- https://github.com/aboutcode-org/scancode.io
 
 Description:
 
@@ -403,7 +403,7 @@ Related Issues:
 ### ScanCode.io: Add ability to store/query downloaded packages
 
 Code Repositories:
-- https://github.com/nexB/scancode.io
+- https://github.com/aboutcode-org/scancode.io
 
 Description:
 
@@ -443,7 +443,7 @@ Mentors:
  - @pombredanne
 
 Related Issues:
-- https://github.com/nexB/scancode.io/issues/1063
+- https://github.com/aboutcode-org/scancode.io/issues/1063
 
 
 ***
@@ -451,8 +451,8 @@ Related Issues:
 ### ScanCode.io: Update SCIO/SCTK for use in CI/CD:
 
 Code Repositories:
-- https://github.com/nexB/scancode.io
-- https://github.com/nexB/scancode-action
+- https://github.com/aboutcode-org/scancode.io
+- https://github.com/aboutcode-org/scancode-action
 
 Description:
 
@@ -491,7 +491,7 @@ There are several types of CI/CD pipelines to choose from potentially:
    - checks and adds ABOUT files for vendored code
 
 References:
-- https://github.com/nexB/scancode.io/issues/599
+- https://github.com/aboutcode-org/scancode.io/issues/599
 
 Priority: High
 
@@ -516,7 +516,7 @@ Mentors:
  - @AyanSinhaMahapatra
 
 Related Issues:
-- https://github.com/nexB/scancode.io/issues/599
+- https://github.com/aboutcode-org/scancode.io/issues/599
 
 
 ***
@@ -528,7 +528,7 @@ Related Issues:
 ### Have variable license sections in license rules:
 
 Code Repositories:
-- https://github.com/nexB/scancode-toolkit
+- https://github.com/aboutcode-org/scancode-toolkit
 
 Description:
 
@@ -562,7 +562,7 @@ Mentors:
  - @jyang
 
 Related Issues:
-- https://github.com/nexB/scancode-toolkit/issues/3601
+- https://github.com/aboutcode-org/scancode-toolkit/issues/3601
 
 
 ***
@@ -570,7 +570,7 @@ Related Issues:
 ### Mark required phrases for rules automatically using NLP/AI:
 
 Code Repositories:
-- https://github.com/nexB/scancode-toolkit 
+- https://github.com/aboutcode-org/scancode-toolkit 
 
 Description:
 
@@ -607,7 +607,7 @@ Mentors:
 
 
 Related Issues:
-- https://github.com/nexB/scancode-toolkit/issues/2878
+- https://github.com/aboutcode-org/scancode-toolkit/issues/2878
 
 
 ***
@@ -641,7 +641,7 @@ There are three project lengths:
 If you are proposing an idea from this ideas list, it should match what is listed here,
 and additionally please have a discussion with the mentors about your proposed length
 and timeline. Please also open a discussion about the same, if not already present,
-at https://github.com/nexB/aboutcode/discussions/categories/gsoc or discuss this in
+at https://github.com/aboutcode-org/aboutcode/discussions/categories/gsoc or discuss this in
 the respective issues.
 
 We have marked our ideas with medium/large based on general estimates, but this could vary.
@@ -696,7 +696,7 @@ from the participant, and decent knowledge about the tech stack/problem.
 
 ## Questions?
 
-Please feel free to chime in at https://github.com/nexB/aboutcode/discussions/133
+Please feel free to chime in at https://github.com/aboutcode-org/aboutcode/discussions/133
 or in our GSoC 2025 chatroom at https://matrix.to/#/#aboutcode-org_gsoc2025:gitter.im
 if you have any questions related to AboutCode's participation in GSoC
 or anything in this page.
