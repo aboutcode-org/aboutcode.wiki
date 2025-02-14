@@ -135,8 +135,6 @@ Mentors:
  - @AyanSinhaMahapatra
 
 
-
-
 ***
 
 
@@ -343,6 +341,57 @@ Related Issues:
 ***
 
 ## ScanCode.io project ideas
+
+
+***
+
+### ScanCode.io: Create file-system tree view for project scans
+
+Code Repositories:
+- https://github.com/nexB/scancode.io
+
+Description:
+
+When large packages/containers are scanned in scancode.io it is useful to have
+a tree-view to explore thorugh the file-tree for that package/container to look
+into scan data for a particular subset of the file-tree/directory or to research
+more into detections and detection issues.
+
+This would be something similar to what we have at scancode-workbench for example:
+https://scancode-workbench.readthedocs.io/en/develop/ui-reference/directory-tree.html
+
+I.e. we need the following features:
+- To be able to toggle showing the directory contents from the directory icon
+- Show nested directory contents in a tree like structure
+- Have this view ideally in a pane left to the table-view of resources
+- Show only info from the selected directory in the table-view of resources
+
+Note that we do have a ProjectCodebaseView in the projects page currently in scancode.io
+but this is fairly limited as it only lets you browse through the codebase one directory
+at a time (only shows the files/directories in one directory), and lets you navigate to
+directories in the current directory or the parent directory from there.
+
+Priority: High
+
+Size: Large
+
+Difficulty Level: Intermediate
+
+Tags:
+- Python
+- Django
+- UI/UX
+- File-system
+- Navigation
+
+Mentors: 
+ - @tdruez
+ - @pombredanne
+ - @AyanSinhaMahapatra
+
+Related Issues:
+- https://github.com/aboutcode-org/scancode.io/issues/697
+
 
 ***
 
