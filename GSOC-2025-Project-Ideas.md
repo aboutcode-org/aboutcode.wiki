@@ -56,10 +56,14 @@ Description:
 
 Eventually old code goes unmaintained and dies. The goal of this project are:
 - To add data structures, models, and APIs in purldb to track end-of-life code and in general package and projects activities
+- To improve purl coverage at endoflife.date, see https://github.com/endoflife-date/endoflife.date/issues/763
 - To import and sync data from projects such as https://github.com/endoflife-date/endoflife.date
-- To design a module that can detect when a project is turning end-of-life or unmaintained
+- To design a module that can detect when
+   - a project is turning end-of-life (using the above)
+   - a project is unmaintained (use metrics from scorecard/other tools)
 
-References: https://github.com/aboutcode-org/vulnerablecode/issues/722
+Note that on the endoflife.date side, we need to help improve PURL coverage of the
+database there, as this would be key to integrate with purldb. There 
 
 Priority: High
 
@@ -72,17 +76,18 @@ Tags:
 - Django
 - PostgreSQL
 - EOL
-- End of lide
-- NLP
-- AI/ML
+- End of life
 
 Mentors: 
 
  - @pombredanne
  - @JonoYang
+ - @AyanSinhaMahapatra
 
 Related Issues:
+ - https://github.com/aboutcode-org/purldb/issues/42
  - https://github.com/aboutcode-org/vulnerablecode/issues/722
+ - https://github.com/endoflife-date/endoflife.date/issues/763
 
 ***
 
