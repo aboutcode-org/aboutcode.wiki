@@ -87,7 +87,53 @@ Related Issues:
 ***
 
 
-### PURLdb - PouplarCode - Find and track actually used and most popular code
+### PURLdb - PopularCode - Find and track actually used and most popular open source code
+
+Code Repositories: https://github.com/nexB/purldb
+
+Description:
+
+There are between 100 and 200 million open source projects and repos out there. Not all of them are equal. Some are much more useful than others, and some could be safely ignored. For instance, the linux kernel is more important, used and popular than a 1st year computer student school assignment project. The goal of this project is to determine when a project is popular and what are the most popular projects.
+If we do not know what code is used, we can spend a lot of resources to index less used code.
+
+There are some simple approaches to this, using available statistics for downloads or Github stars, but that is not satisfying alone.
+
+An idea would be to consider multiple factors to rank popularity and usage.
+- For instance: create a (current and updated) graph of dependencies and compute something like a pagerank but for packages
+- Then create  with a metric on the freshness of the code like when last release and how much downloaded or based on git activity (excluding bots). This would grow for used code and decay for declining packages 
+- Then combine this with the dependencies "connectedness" 
+
+Or, just a use the graph connections and no download stats, just a giant graph on top of purldb
+
+Or something like this:
+- Finding strongly connected components
+- Relate packages ignoring versions 
+- Find most connected
+- Discount distant connections, boost closest
+- Apply decay based on version freshness or git activity
+
+The approach would be to start small with a single ecosystem as PoC and then extend this to all packages types.
+
+Ideally, this should be exposed in PurlDB API and integrated in data collection operations.
+
+Priority: High
+
+Size: Large
+
+Difficulty Level: Advanced
+
+Tags:
+- Python
+- Django
+- PostgreSQL
+- Popularity
+
+Mentors: 
+
+ - @pombredanne
+ - @JonoYang
+ - @AyanSinhaMahapatra
+
 
 
 
