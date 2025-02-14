@@ -474,7 +474,8 @@ There are several types of CI/CD pipelines to choose from potentially:
 2. License/other Compliance CI/CD pipelines
    - Scan repo for licenses and check for detection accuracy
    - Scan repo for licenses and check for license clarity score
-   - Scan repo for licenses and check compliance with specified license policy 
+   - Scan repo for licenses and check compliance with specified license policy
+   - Check for OpenSSF scorecard data and specified policy on community health metrics 
    - The jobs should pass/fail based on the scan results of these specific cases,
      so we can have:
      - a special mode to fail with error codes
@@ -490,8 +491,13 @@ There are several types of CI/CD pipelines to choose from potentially:
    - Replaces standard license notices with SPDX license declarations
    - checks and adds ABOUT files for vendored code
 
+We have an initial CI runner at https://github.com/nexB/scancode-action
+but we need to improve this with more functions, specially checking against
+predefined policies and failing/successful CI based on that.
+
 References:
 - https://github.com/aboutcode-org/scancode.io/issues/599
+- https://github.com/aboutcode-org/scancode.io/issues/1582
 
 Priority: High
 
@@ -560,6 +566,7 @@ Mentors:
  - @AyanSinhaMahapatra
  - @pombredanne
  - @jyang
+ - @DennisClark
 
 Related Issues:
 - https://github.com/aboutcode-org/scancode-toolkit/issues/3601
@@ -582,6 +589,10 @@ detection.
 We are marking required phrases automatically based on what
 is present in other rules and license attributes, but this
 still leaves a lot of rules without them.
+See https://github.com/aboutcode-org/scancode-toolkit/pull/3924
+where we are also adding a script to add required phrases as
+individual rules if applicable and also adding required phrases
+added to other rules.
 
 - research and choose a model pre-trained on code (StarCoder?)
 - use the dataset of current SCTK rules to train a model
@@ -589,7 +600,7 @@ still leaves a lot of rules without them.
 - Test required phrase additions, improve and iterate
 - Bonus: Create a minimal UI to review rule updates massively
 
-Priority: Low
+Priority: Medium
 
 Size: Medium
 
@@ -602,7 +613,7 @@ Tags:
 
 Mentors: 
  - @AyanSinhaMahapatra
- - @tg1999;nono
+ - @tg1999
  - @pombredanne
 
 
