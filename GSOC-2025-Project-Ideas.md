@@ -6,7 +6,7 @@ Table of Contents
 
   * [Project Ideas Index](#project-ideas-index)
   * [PURLdb project ideas](#purldb-project-ideas)
-  * [VulnerableCode project ideas](#vulnerablecode-project-ideas)
+  * [vulnerablecode project ideas](#vulnerablecode-project-ideas)
   * [scancode.io projects ideas](#scancodeio-project-ideas)
   * [scancode-toolkit project ideas](#scancode-toolkit-project-ideas)
   * [About our Project Ideas List](#our-project-ideas)
@@ -20,7 +20,7 @@ are welcomed too! Please chat about them to get early feedback!
 
 [PURLdb](https://github.com/nexB/purldb): [project ideas](#purldb-project-ideas)
 
-[Vulnerablecode](https://github.com/nexB/VulnerableCode): [project ideas](#vulnerablecode-project-ideas)
+[vulnerablecode](https://github.com/nexB/VulnerableCode): [project ideas](#vulnerablecode-project-ideas)
 
 [scancode.io](https://github.com/nexB/scancode.io): [project ideas](#scancodeio-project-ideas)
 
@@ -46,6 +46,49 @@ We use these now and then:
 
 
 ## PURLdb project ideas
+
+
+### PURLdb - DeadCode: track End-Of-Life code
+
+Code Repositories: https://github.com/nexB/purldb
+
+Description:
+
+Eventually old code goes unmaintained and dies. The goal of this project are:
+- To add data structures, models, and APIs in purldb to track end-of-life code and in general package and projects activities
+- To import and sync data from projects such as https://github.com/endoflife-date/endoflife.date
+- To design a module that can detect when a project is turning end-of-life or unmaintained
+
+References: https://github.com/aboutcode-org/vulnerablecode/issues/722
+
+Priority: High
+
+Size: Large
+
+Difficulty Level: Advanced
+
+Tags:
+- Python
+- Django
+- PostgreSQL
+- EOL
+- End of lide
+- NLP
+- AI/ML
+
+Mentors: 
+
+ - @pombredanne
+ - @JonoYang
+
+Related Issues:
+ - https://github.com/aboutcode-org/vulnerablecode/issues/722
+
+***
+
+
+### PURLdb - PouplarCode - Find and track actually used and most popular code
+
 
 
 ***
