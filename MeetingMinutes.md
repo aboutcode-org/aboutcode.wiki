@@ -4,8 +4,8 @@
 
 Here are the running meeting notes:
 
-================================================
-AboutCode meeting - 2024-02-19 Online on Jitsi
+
+ AboutCode meeting - 2024-02-19 Online on Jitsi
 ================================================
 
 **Participants and Agenda**
