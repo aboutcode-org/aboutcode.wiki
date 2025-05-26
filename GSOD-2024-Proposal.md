@@ -1,6 +1,6 @@
-* Our GSoD information page: https://github.com/nexB/aboutcode/wiki/GSOD2024
-* Our list of ideas: https://github.com/nexB/aboutcode/wiki/GSOD2024#our-project-ideas
-* Our tech writer selection process: https://github.com/nexB/aboutcode/wiki/GSoD-Technical-Writer-Selection-Process
+* Our GSoD information page: https://github.com/aboutcode-org/aboutcode/wiki/GSOD2024
+* Our list of ideas: https://github.com/aboutcode-org/aboutcode/wiki/GSOD2024#our-project-ideas
+* Our tech writer selection process: https://github.com/aboutcode-org/aboutcode/wiki/GSoD-Technical-Writer-Selection-Process
 
 
 # Proposal Title
@@ -29,14 +29,14 @@ they help everyone use more open source software!
 The focus for GSoD 2024 is on end-to-end scenarios using scancode.io, 
 PurlDB and vulnerablecode.
 
-[scancode.io](https://github.com/nexB/scancode.io) is a server to script
+[scancode.io](https://github.com/aboutcode-org/scancode.io) is a server to script
 and automate software composition analysis pipelines, combining all other
 projects in the AboutCode stack, to uncover data about software and FOSS. 
 VulnerableCode and PurlDB are the new and upcoming projects from aboutcode!
 
-[VulnerableCode](https://github.com/nexB/vulnerablecode) is a free and open vulnerability data aggregation database,
+[VulnerableCode](https://github.com/aboutcode-org/vulnerablecode) is a free and open vulnerability data aggregation database,
 with information about vulnerabilities and the packages affected by them.
-VulnerableCode has data importers for all major vulneribility advisory
+VulnerableCode has data importers for all major vulnerability advisory
 publishers, tools for version range parsing and resolving, bots for
 data consistency check and improvements, and comparison tools for other
 vulnerability databases (Supports CVEs). We also have an instance
@@ -52,9 +52,9 @@ package metadata from package managers) and more.
 
 We at aboutcode have also created and maintained a lot of other open-source
 projects like:
-- [scancode-toolkit](https://github.com/nexB/scancode-toolkit): a widely used static code scanner for getting
+- [scancode-toolkit](https://github.com/aboutcode-org/scancode-toolkit): a widely used static code scanner for getting
   license, copyright, package and other data out of code, scancode.io
-- [python-inspector](https://github.com/nexB/python-inspector), [nuget-inspector](https://github.com/nexB/nuget-inspector): dependency resolvers for dynamic
+- [python-inspector](https://github.com/aboutcode-org/python-inspector), [nuget-inspector](https://github.com/aboutcode-org/nuget-inspector): dependency resolvers for dynamic
   code analysis.
 
 ## Why select us?
@@ -100,7 +100,7 @@ PurlDB in their SCA workflows.
 
 ## Project scope
 
-[Add end-to-end use cases for code scanning using purldb and scancode.io](https://github.com/nexB/aboutcode/wiki/GSOD%E2%80%902024#add-end-to-end-use-cases-for-code-scanning-using-purldb-and-scancodeio) 
+[Add end-to-end use cases for code scanning using purldb and scancode.io](https://github.com/aboutcode-org/aboutcode/wiki/GSOD%E2%80%902024#add-end-to-end-use-cases-for-code-scanning-using-purldb-and-scancodeio) 
 
 - Add end to end softwore composition analysis use cases in the
   AboutCode stack, using purldb and scancode.io together, with
@@ -127,8 +127,8 @@ PurlDB in their SCA workflows.
 
 URLs:
 
-- https://github.com/nexB/purldb
-- https://github.com/nexB/purldb#readme 
+- https://github.com/aboutcode-org/purldb
+- https://github.com/aboutcode-org/purldb#readme 
 - https://purldb.readthedocs.io/en/stable/ (just placeholder for now, have to update with docs)
 
 Primary Mentors:
@@ -144,7 +144,7 @@ We already have 8 prospective candidates who have shown interest in our
 organization and shared their experience and previous technical writing
 experience with us at [our public chat](https://matrix.to/#/#aboutcode-org_discuss:gitter.im).
 
-According to [our timeline](https://github.com/nexB/aboutcode/wiki/GSoD-Technical-Writer-Selection-Process#important-dates) we have
+According to [our timeline](https://github.com/aboutcode-org/aboutcode/wiki/GSoD-Technical-Writer-Selection-Process#important-dates) we have
 started receiving draft statements of interests, but will start the
 process of tech writer selection only after we are selected as an
 organization for GSoD 2024.
@@ -190,9 +190,9 @@ can be used to measure the success of the documentation project.
 
 
 The project will take approximately 4 months to complete, including a buffer time of another month
-reserved for unforseen circumstances/challenges. This also excludes orientation and
+reserved for unforeseen circumstances/challenges. This also excludes orientation and
 planning which will be completed before the tech writing period begins.
-See our detailed timeline for GSoD [here](https://github.com/nexB/aboutcode/wiki/GSoD-Technical-Writer-Selection-Process#important-dates).
+See our detailed timeline for GSoD [here](https://github.com/aboutcode-org/aboutcode/wiki/GSoD-Technical-Writer-Selection-Process#important-dates).
 
 Here is our rough project timeline, but note that this is subject to change after discussion and planning starts with mentors and the tech writer.
 
@@ -251,7 +251,7 @@ timeline of 4 months with key deliverables set for each month. We would also
 disburse funds to the technical writer once after hiring the writer and
 thereafter monthly over the 4 months based on completing agreed upon
 deliverables (divided from the first org payment), and the rest upon project
-completion, from the final payment to the organisation.
+completion, from the final payment to the organization.
 
 The amount decided for the project is based on payments and working hours
 from the GSoC program, for both the tech writer and the mentors, so this
