@@ -352,7 +352,7 @@ support continuous integration.
 
 Since we were working with an experienced tech writer, and the
 hiring and admin work was entirely on us, we learnt a lot through
-this process and the feedback is deocumented [here](https://aboutcode.readthedocs.io/en/latest/archive/gsod/reports/2021/scancode_io_hanan.html#process-feedback-to-google).
+this process and the feedback is documented [here](https://aboutcode.readthedocs.io/en/latest/archive/gsod/reports/2021/scancode_io_hanan.html#process-feedback-to-google).
 
 Our years on experience in GSoC mentoring successful projects
 and also 2 years of extensive GSoD experience puts us in a
