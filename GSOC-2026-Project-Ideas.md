@@ -186,53 +186,53 @@ Related Issues:
 
 ***
 
-### ScanCode.io: Create file-system tree view for project scans
+### ScanCode.io: migrate to fetching advisories data from vulnerablecode 
 
 Code Repositories:
 - https://github.com/aboutcode-org/scancode.io
+- https://github.com/aboutcode-org/vulnerablecode
 
 Description:
 
-When large packages/containers are scanned in scancode.io it is useful to have
-a tree-view to explore thorugh the file-tree for that package/container to look
-into scan data for a particular subset of the file-tree/directory or to research
-more into detections and detection issues.
+We recently completed a large refactoring in vulnerablecode where
+we moved from a vulnerability first approach to a advisories based
+approach in [v37.0.0](https://github.com/aboutcode-org/vulnerablecode/releases/tag/v37.0.0).
 
-This would be something similar to what we have at scancode-workbench for example:
-https://scancode-workbench.readthedocs.io/en/develop/ui-reference/directory-tree.html
+See the following issues/PRs for reference:
+- https://github.com/aboutcode-org/vulnerablecode/pull/1866
+- https://github.com/aboutcode-org/vulnerablecode/issues/1882
+- https://github.com/aboutcode-org/vulnerablecode/pull/1966
 
-I.e. we need the following features:
-- To be able to toggle showing the directory contents from the directory icon
-- Show nested directory contents in a tree like structure
-- Have this view ideally in a pane left to the table-view of resources
-- Show only info from the selected directory in the table-view of resources
 
-Note that we do have a ProjectCodebaseView in the projects page currently in scancode.io
-but this is fairly limited as it only lets you browse through the codebase one directory
-at a time (only shows the files/directories in one directory), and lets you navigate to
-directories in the current directory or the parent directory from there.
+We need to implement the following:
+- Refactor the [vulnerablecode](https://github.com/aboutcode-org/scancode.io/blob/main/scanpipe/pipes/vulnerablecode.py) pipe
+  functions to fetch the data from the new API at public.vulnerablecode.io
+- Refactor the data models, processing and storing functions so we use the new advisory model  
+- Refactor the find_vulnerbilities pipeline to get data from the new API
+- Implement any UI/other changes if required for the update
 
 Priority: High
 
-Size: Large
+Size: Medium
 
 Difficulty Level: Intermediate
 
 Tags:
 - Python
 - Django
-- UI/UX
-- File-system
-- Navigation
+- API
+- Security
+- Vulnerability
+- Advisories 
+- Refactoring
 
 Mentors: 
  - @tdruez
- - @pombredanne
- - @AyanSinhaMahapatra
+ - @tg1999
+ - @keshav-space 
 
 Related Issues:
-- https://github.com/aboutcode-org/scancode.io/issues/697
-
+- https://github.com/aboutcode-org/scancode.io/issues/2002
 
 
 ***
