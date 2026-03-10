@@ -10,11 +10,11 @@ Table of Contents
   * [scancode.io projects ideas](#scancodeio-project-ideas)
   * [scancode-toolkit project ideas](#scancode-toolkit-project-ideas)
   * [About our Project Ideas List](#our-project-ideas)
+  * [Your project ideas](#your-project-ideas)
 
 ***
 
-Here is a list of candidate project ideas for your consideration. Your own ideas
-are welcomed too! Please chat about them to get early feedback!
+Here is a list of candidate project ideas for your consideration.
 
 ## Project Ideas Index
 
@@ -381,3 +381,31 @@ Please feel free to chime in at https://github.com/aboutcode-org/aboutcode/discu
 or in our GSoC 2026 chatroom at https://matrix.to/#/#aboutcode-org_gsoc2026:gitter.im
 if you have any questions related to AboutCode's participation in GSoC
 or anything in this page.
+
+***
+
+# Your Project ideas 
+
+Your own project ideas are welcomed too!
+Please chat about them to get early feedback!
+
+Note that we might or might not accept these project ideas based
+on:
+
+- if the project idea makes sense
+- this has some positive impact
+- aligns with the general direction of our projects/roadmap
+- has to be something we are comfortble with maintaining
+- has enough work to be considered a GSoC project
+- is modular and have clear deliverables
+- is not too urgent/critical as GSoC projects take some time
+
+If you have a project idea you want to propose:
+
+- Open a public discussion about this at https://github.com/orgs/aboutcode-org/discussions/categories/gsoc
+- Do try to join our community call and discuss the project idea with
+  potential mentors so you get some direct feedback
+- If this is early enough, we might add this project idea to the list for everyone esle too!
+- Add all the details for the project similar to what we have on this list
+- Make sure you share your project proposal draft early so mentors can
+  take a detailed look for feedback.
