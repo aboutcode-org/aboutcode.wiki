@@ -180,6 +180,50 @@ Related Issues:
  - https://github.com/aboutcode-org/vulnerablecode/issues/251
 
 ***
+### VulnerableCode: VulnerableCode Insights (Category B)
+
+Code Repositories:
+- https://github.com/aboutcode-org/vulnerablecode
+
+Description:
+
+The project aims to provide insights about our data and compare data across various data sources, creating charts 
+This analysis will help us identify importer bugs and design a more curated data pipeline
+
+Some chart ideas: 
+- it could be interesting to split advisories data by severity types, years, ecosystem (purl), or reference domains.
+- Number of advisories collected per year, month, day
+- EPSS Trends: EPSS history and delta (new-old) score changes for advisories
+- CVSSv3/CVSSv4 scores range / EPSS score / KEV  aggregated by package or advisories
+
+
+References: https://github.com/aboutcode-org/vulnerablecode/issues/1276
+
+Priority: Medium
+
+Size: Medium
+
+Difficulty Level: Intermediate
+
+Tags:
+- Python
+- Django
+- PostgreSQL
+- Security
+- Vulnerability
+
+Mentors: 
+
+ - @pombredanne
+ - @tg1999
+ - @keshav-space
+ - @Hritik14
+ - @AyanSinhaMahapatra
+ - @ziadhany
+
+Related Issues:
+ - https://github.com/aboutcode-org/vulnerablecode/issues/2231
+***
 
 ## ScanCode.io project ideas
 
