@@ -225,6 +225,59 @@ Related Issues:
  - https://github.com/aboutcode-org/vulnerablecode/issues/2231
 ***
 
+### VulnerableCode: Add more data sources and mine the graph to find correlations between vulnerabilities (Category C)
+
+Code Repositories:
+- https://github.com/aboutcode-org/vulnerablecode
+
+Description:
+
+We want to search for more vulnerability data sources and consume them.
+
+There is a large number of pending tickets for data sources. 
+
+See [https://github.com/aboutcode-org/vulnerablecode/issues?q=is%3Aissue+is%3Aopen+label%3A"Data+collection"](https://github.com/aboutcode-org/vulnerablecode/issues?q=is%3Aissue+is%3Aopen+label%3A%22Data+collection%22)
+
+Also see tutorials for adding new importers and improvers:
+
+- https://vulnerablecode.readthedocs.io/en/latest/tutorial_add_importer_pipeline.html
+- https://vulnerablecode.readthedocs.io/en/latest/tutorial_add_improver_pipeline.html
+
+More reference documentation in improvers and importers:
+
+- https://vulnerablecode.readthedocs.io/en/latest/reference_importer_overview.html
+- https://vulnerablecode.readthedocs.io/en/latest/reference_improver_overview.html
+
+Note that this is similar to this GSoC 2024 project (a continuation):
+ - https://summerofcode.withgoogle.com/organizations/aboutcode/projects/details/O745WFKh
+
+Priority: Medium
+
+Size: Medium/Large
+
+Difficulty Level: Intermediate
+
+Tags:
+- Django
+- PostgreSQL
+- Security
+- Vulnerability
+- API
+- Scraping
+
+Mentors: 
+ - @pombredanne
+ - @tg1999
+ - @keshav-space
+ - @Hritik14
+ - @jmhoran
+ - @ziadhany
+
+Related Issues:
+ - [https://github.com/aboutcode-org/vulnerablecode/issues?q=is%3Aissue+is%3Aopen+label%3A"Data+collection"](https://github.com/aboutcode-org/vulnerablecode/issues?q=is%3Aissue+is%3Aopen+label%3A%22Data+collection%22)
+
+***
+
 ## ScanCode.io project ideas
 
 
