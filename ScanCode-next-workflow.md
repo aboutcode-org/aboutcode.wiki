@@ -1,0 +1,2 @@
+We are doing and end of year push to fix many pending issues across ScanCode toolkit and ScanCode.io and their related and sub-repos.
+This is tracked in this project board https://github.com/orgs/aboutcode-org/projects/52/views/49
